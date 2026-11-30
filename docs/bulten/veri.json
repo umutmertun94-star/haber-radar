@@ -1,1074 +1,610 @@
 [
  {
-  "baslik": "ECB expands acceptance of DLT-based assets as eligible Eurosystem collateral",
-  "ozet": null,
-  "haber_metni": null,
-  "kaynak": "ecb-press",
-  "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261123~76b6f57b74.en.html",
-  "kategori": "merkez-bankaciligi"
- },
- {
-  "baslik": "Risks from AI valuations, fiscal imbalances and geoeconomic tensions weigh on financial stability outlook",
-  "ozet": null,
-  "haber_metni": null,
-  "kaynak": "ecb-press",
-  "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261118~83c5c60158.en.html",
-  "kategori": "merkez-bankaciligi"
- },
- {
-  "baslik": "Cyber resilience guidance consultation and AI and quantum effective practices",
-  "ozet": null,
-  "haber_metni": null,
-  "kaynak": "boe-news",
-  "url": "https://www.bankofengland.co.uk/news/2026/november/cyber-resilience-guidance-consultation-and-ai-and-quantum-effective-practices",
-  "kategori": "merkez-bankaciligi"
- },
- {
-  "baslik": "Ant International, DBS ve Franklin Templeton tokenize mevduat ile fon geçişini otomatikleştirdi",
-  "ozet": "Ant International, Singapur'un Project BLOOM girişimi kapsamında DBS Bank ve Franklin Templeton ile iş birliği yaparak tokenize mevduatlar ile tokenize para piyasası fonları (tMMF) arasında otomatik geçiş sağlayan Whale Orchestration Protocol'ü hayata geçirdi. Taraflar pilot işlemleri tamamladı. Çözüm, üçüncü bir defter veya blokzincir köprüsüne ihtiyaç duymadan iki defter arasında senkronizasyon sağlaması bakımından dikkat çekiyor.",
-  "haber_metni": "Ant International, tokenize mevduatlar ile tokenize para piyasası fonları (tMMF) arasında otomatik geçiş sağlayan Whale Orchestration Protocol'ü kullanıma aldı. Singapur'un Project BLOOM girişimi kapsamında DBS Bank ve Franklin Templeton ile yürütülen iş birliğinde pilot işlemler tamamlandı. Ant'in Whale hazine platformu, en az on tokenize mevduat çözümü dahil olmak üzere 20'den fazla bankaya bağlanıyor; platform yakın zamanda Amundi, ChinaAMC ve Franklin Templeton'ın tMMF ürünlerine nakit yönlendirmeye başladı. BlackRock ile de bir iş birliği sürdürülüyor.\n\nProtokol, üçüncü bir defter veya blokzincir köprüsü gereksinimini ortadan kaldırarak tokenize mevduat ve fon defterleri arasında senkronizasyon sağlıyor. Nakit ayağında, fon katılımından önce DBS Token Services'taki fonlar üzerine rehin konuluyor; tMMF tokeni ihraç edildiğinde rehin kaldırılıyor ve fonlar varlık yöneticisine aktarılıyor. Çözüm ilk bakışta görece basit bir birlikte çalışabilirlik uygulaması gibi görünse de bazı soruları beraberinde getiriyor. Süreç otomatikleştirilmiş olsa da tMMF ihracının gerçekten kesintisiz (7/24) olup olmadığı ve blokzincirin mülkiyetin birincil kaydı niteliği taşıyıp taşımadığı netlik kazanmış değil. Franklin Templeton'da blokzincir genellikle birincil kayıt işlevi görse de bu yapıda durumun farklı olabileceği belirtiliyor.",
-  "kaynak": "ledgerinsights",
-  "url": "https://www.ledgerinsights.com/ant-international-dbs-franklin-templeton-automate-tokenized-deposit-to-mmf-switching/",
-  "kategori": "merkez-bankaciligi"
- },
- {
-  "baslik": "FCA opens AI Spotlight Observatory",
+  "baslik": "Binance withdrawals back online after $6.3 bn loss in cyberattack",
   "ozet": null,
   "haber_metni": null,
   "kaynak": "finextra",
-  "url": "https://www.finextra.com/newsarticle/48787/fca-opens-ai-spotlight-observatory?utm_medium=rssfinextra&utm_source=finextrafeed",
+  "url": "https://www.finextra.com/newsarticle/48826/binance-withdrawals-back-online-after-63-bn-loss-in-cyberattack?utm_medium=rssfinextra&utm_source=finextrafeed",
   "kategori": "merkez-bankaciligi"
  },
  {
-  "baslik": "With attacks on the rise, UK regulators clarify cyber expectations",
+  "baslik": "Client data leaked in Zodia Custody security breach - Reuters",
   "ozet": null,
   "haber_metni": null,
   "kaynak": "finextra",
-  "url": "https://www.finextra.com/newsarticle/48783/with-attacks-on-the-rise-uk-regulators-clarify-cyber-expectations?utm_medium=rssfinextra&utm_source=finextrafeed",
+  "url": "https://www.finextra.com/newsarticle/48820/client-data-leaked-in-zodia-custody-security-breach---reuters?utm_medium=rssfinextra&utm_source=finextrafeed",
   "kategori": "merkez-bankaciligi"
  },
  {
-  "baslik": "BMO reaches quantum utility",
-  "ozet": null,
-  "haber_metni": null,
-  "kaynak": "finextra",
-  "url": "https://www.finextra.com/newsarticle/48782/bmo-reaches-quantum-utility?utm_medium=rssfinextra&utm_source=finextrafeed",
-  "kategori": "merkez-bankaciligi"
- },
- {
-  "baslik": "Finans yöneticilerinin yüzde 68'i yapay zekanın dolandırıcılara avantaj sağladığı görüşünde",
-  "ozet": "PYMNTS Intelligence ve Bottomline iş birliğiyle hazırlanan rapora göre, finans yöneticilerinin yüzde 68'i yapay zekanın dolandırıcıları, şirket savunmalarını güçlendirdiğinden daha hızlı desteklediğini belirtiyor. Yıllık geliri en az 100 milyon dolar olan şirketlerde görev yapan 150 ABD'li hazine ve finans yöneticisiyle yapılan ankete dayanan rapor, tedarikçi ödemelerinin korunmasına yönelik pratik adımlar sunuyor.",
-  "haber_metni": "PYMNTS Intelligence ve Bottomline iş birliğiyle hazırlanan \"Yapay Zeka Çağında Borç Hesapları Dolandırıcılığı: Finans Liderleri Şirket Nakdini Nasıl Koruyor\" başlıklı rapor, yıllık geliri en az 100 milyon dolar olan şirketlerde çalışan 150 ABD'li hazine ve finans yöneticisiyle yapılan ankete dayanıyor. Araştırmaya göre yöneticilerin yüzde 68'i, yapay zekanın dolandırıcılara sağladığı hızın şirket savunmalarına katkısını geride bıraktığını düşünüyor. Şirketlerin yaklaşık üçte biri en az ayda bir dolandırıcılık girişimiyle karşılaşıyor; hızlı ödeme sistemleri ise hatalı bir transfer sonrasında paranın geri alınması için finans ekiplerine çok az zaman bırakıyor.\n\nRapor, her ödemeye ek bürokrasi eklemek yerine, mevcut bilgilerin daha etkin kullanımına ve doğrulama süreçlerinin güçlendirilmesine odaklanıyor. Tedarikçi bilgilerindeki değişikliklerin özel inceleme gerektirdiği vurgulanırken, engellenen ve başarılı dolandırıcılık girişimlerine ilişkin kayıtların daha işlevsel bir test takvimi oluşturmada kullanılabileceği belirtiliyor. Şirketlerin yüzde 81'i tedarikçi eklerken otomatik kontrolleri benimsemeyi veya geliştirmeyi planlıyor. Raporda ayrıca işletmelerin belge kontrolü ve sahte kimlik tespiti için yapay zekayı nasıl kullandığı ele alınıyor ve bu korumaların etkili kalması için düzenli güncellemelerin gerekliliğine dikkat çekiliyor. Rapor, finans liderleri, hazine yöneticileri ve borç hesapları ekiplerine mevcut savunmalarını değerlendirmeleri için bir kontrol listesi sunuyor.",
-  "kaynak": "pymnts",
-  "url": "https://www.pymnts.com/cybersecurity/2026/68-percent-of-finance-leaders-say-ai-gives-fraudsters-the-upper-hand/",
-  "kategori": "merkez-bankaciligi"
- },
- {
-  "baslik": "Governors Want States to Have a Voice in Regulating AI",
+  "baslik": "AI Cyberattacks Leave Businesses Less Time to Respond",
   "ozet": null,
   "haber_metni": null,
   "kaynak": "pymnts",
-  "url": "https://www.pymnts.com/news/artificial-intelligence/2026/governors-want-states-to-have-a-voice-in-regulating-ai/",
+  "url": "https://www.pymnts.com/cybersecurity/2026/ai-cyberattacks-leave-businesses-less-time-to-respond/",
   "kategori": "merkez-bankaciligi"
  },
  {
-  "baslik": "Microsoft Builds Israeli Team to Help Companies Prepare for Quantum Threats",
+  "baslik": "Guest Post: The Encryption Upgrade Needs a Backup Plan",
   "ozet": null,
   "haber_metni": null,
   "kaynak": "quantuminsider",
-  "url": "https://thequantuminsider.com/2026/11/23/microsoft-builds-israeli-team-to-help-companies-prepare-for-quantum-threats/",
+  "url": "https://thequantuminsider.com/2026/11/27/encryption-upgrade-needs-backup-plan/",
   "kategori": "kuantum"
  },
  {
-  "baslik": "ABD Ticaret Bakanlığı Kuantum Fonlarını Hisse Karşılığı Dokuz Şirkete Dağıtıyor",
-  "ozet": "ABD Ticaret Bakanlığı, CHIPS ve Bilim Yasası kapsamında 2,013 milyar dolarlık teşvik önerisiyle dokuz kuantum bilişim şirketine fon sağlıyor; fonlama koşulu olarak her şirkette azınlık hissesi alıyor. Rigetti, D-Wave ve Quantinuum'un SEC bildirimleri, hisselerin peşin verildiği, ödemelerin ise kilometre taşlarına bağlandığı anlaşma yapısını ortaya koyuyor.",
-  "haber_metni": "ABD Ticaret Bakanlığı, 21 Mayıs'ta açıkladığı 2,013 milyar dolarlık CHIPS ve Bilim Yasası teşvik paketi kapsamında dokuz kuantum bilişim şirketine fon sağlamayı öneriyor. Önerilen tutarlar, IBM'in kuantum döküm iştiraki Anderon için 1 milyar dolara, GlobalFoundries için 375 milyon dolara kadar çıkarken; Atom Computing, D-Wave, Infleqtion, PsiQuantum, Quantinuum ve Rigetti'ye 100'er milyon dolara, Diraq'a ise 38 milyon dolara kadar fon ayrıldı. Bakanlık, fonlama koşulu olarak her şirkette azınlık konumunda ve kontrol gücü içermeyen bir hisse payı alacağını bildirdi. Portföy; süperiletken devreler, tuzaklanmış iyonlar, nötr atomlar, fotonik ve silikon spin kübitleri gibi farklı kuantum yaklaşımlarını kapsıyor.\n\nRigetti, D-Wave ve Quantinuum'un SEC bildirimleri anlaşmaların işleyişine dair ayrıntı sunuyor. Her şirket 100 milyon dolara kadar fon güvence altına aldı; hisseler işlem kapanışında Bakanlığa devredilirken sonraki ödemeler kilometre taşlarına bağlandı. Anlaşmalar, Bakanlığa belirli koşullarda fonu geri alma hakkı tanıyor ve federal destekle geliştirilen teknolojinin kullanım ve devrini kısıtlıyor. Fonlanan projeler; kontrol elektroniği, soğutma kapasitesi, çip üretimi ve optik bileşenler gibi büyük ölçekli kuantum bilgisayarların önündeki belirli engellere odaklanıyor. Rigetti'ye başlangıçta 43,9 milyon dolar, D-Wave'e ise yaklaşık 53,6 milyon dolar erişime açıldı. GlobalFoundries, Anderon, PsiQuantum ve Atom Computing nihai anlaşma aşamasına ulaşan alıcılar arasında yer alıyor.",
-  "kaynak": "quantuminsider",
-  "url": "https://thequantuminsider.com/2026/11/20/how-the-department-of-commerces-quantum-awards-work-and-what-companies-give-in-return/",
-  "kategori": "kuantum"
- },
- {
-  "baslik": "Quantus, yedek telefonu kuantum dirençli çevrimdışı kripto cüzdanına dönüştüren uygulama yayımladı",
-  "ozet": "Quantus, herhangi bir yedek akıllı telefonu internetten tamamen yalıtılmış (air-gapped) bir soğuk kripto cüzdanına dönüştüren açık kaynaklı Quantus Cold Wallet uygulamasını yayımladı. Uygulama, anahtarları telefonun güvenlik çipinde saklıyor ve işlemleri NIST onaylı kuantum sonrası standart ML-DSA ile imzalıyor. Çözüm, donanım cüzdanlarının tedarik zinciri müdahaleleri ve kör imzalama gibi bilinen zafiyetlerini hedef alıyor.",
-  "haber_metni": "Quantus, yedek bir akıllı telefonu internetten tamamen yalıtılmış bir soğuk cüzdana dönüştüren açık kaynaklı Quantus Cold Wallet uygulamasını yayımladı. Kurulum sırasında kullanıcılar Wi-Fi ve mobil veri özelliklerini kalıcı olarak devre dışı bırakıyor; uygulama, ağ bağlantısı etkinken hiçbir işlemi imzalamıyor. Anahtarlar, modern iPhone ve Android cihazlardaki güvenlik çiplerinde saklanıyor ve işlemler, ABD Ulusal Standartlar ve Teknoloji Enstitüsü (NIST) tarafından onaylanan kuantum sonrası standart ML-DSA ile imzalanıyor. İşlem göndermek için günlük kullanılan telefon veya bilgisayar işlemi QR kodu olarak gösteriyor, çevrimdışı telefon bu kodu tarıyor; iki cihaz hiçbir zaman doğrudan bağlanmıyor. Uygulama, işlem tutarını ve alıcı adresini açık metin olarak göstererek kullanıcıların okuyamadıkları işlemleri onayladığı kör imzalamayı engelliyor. Şirket, bu zafiyetin 1,5 milyar dolarlık Bybit borsa saldırısında istismar edildiğini hatırlatıyor.\n\nQuantus, geleneksel donanım cüzdanlarının tedarik zinciri müdahalelerine ve kargo etiketleri üzerinden ev adresi sızıntılarına açık olduğunu belirtiyor. Şirket, bu ay Ledger'ın Güneydoğu Asya'daki bir bayi üzerinden satılan cihazlara fiziksel implant yerleştirildiğini doğruladığını örnek gösteriyor. Quantus CTO'su Nikolaus Heger, büyük kurumların dahi düzenli olarak kör imzalama yaptığını ve bu durumdan memnun olmadıklarını ifade etti. Uygulama şu anda Quantus ağının yerel tokeni QTC'yi destekliyor; geliştiriciler komut satırı aracıyla da işlem imzalayabiliyor. Başlangıçta şirket içi kullanım için geliştirilen cüzdan, App Store ve Google Play'den ücretsiz indirilebiliyor.",
-  "kaynak": "quantuminsider",
-  "url": "https://thequantuminsider.com/2026/11/20/quantus-quantum-secure-cold-wallet-spare-phone/",
-  "kategori": "kuantum"
- },
- {
-  "baslik": "KT ve LG Electronics, Kuantum Güvenli Doğrudan İletişim Sistemini Başarıyla Test Etti",
-  "ozet": "Güney Koreli KT ve LG Electronics, bilgiyi doğrudan kuantum durumu olarak taşıyan kuantum güvenli doğrudan iletişim (QSDC) sistemiyle görüntü ve metin verilerini iletip alıcı tarafta yeniden oluşturdu. Geliştirme sürecinde 13 patent başvurusu yapan şirketler, teknolojiyi fiber optik ağlarda doğrulamayı ve gerçek iletişim ağlarında kullanılabilir hale getirmeyi hedefliyor.",
-  "haber_metni": "KT ve LG Electronics'in ortak geliştirdiği kuantum güvenli doğrudan iletişim (QSDC) sistemiyle görüntü ve metin verileri iletildi ve alıcı tarafta başarıyla yeniden oluşturuldu. Digital Today'in aktardığına göre QSDC, şifreleme anahtarlarını paylaşan kuantum anahtar dağıtımından (QKD) farklı olarak bilginin kendisini kuantum durumu olarak taşıyan yeni nesil bir kuantum iletişim teknolojisi. Gösterimde KT, 1.024 bitlik görüntü verisini kuantum sinyallerine dönüştürerek iletti ve alıcı uçta orijinal veriyi geri elde etti; aynı sistemle metin verisi de iletildi. Mevcut QKD yetkinliğine QSDC'yi ekleyen KT, kuantum iletişim teknolojilerindeki kapsamını genişletmiş oldu.\n\nGeçen yıl yeni nesil kuantum internet teknolojisi geliştirmek üzere mutabakat zaptı imzalayan iki şirketten KT, verici ve alıcı ekipmanı ile iletişim prosedürlerini geliştirirken; LG Electronics sistemin güvenliğini analiz etti ve bileşenlerin küçültülmesi ile sistem yapısının sadeleştirilmesi üzerine çalıştı. Geliştirme sürecinde 7'si KT, 6'sı LG Electronics tarafından olmak üzere toplam 13 patent başvurusu yapıldı. KT, iletim hızını ve sistem kararlılığını artırmayı, teknolojiyi gerçek iletişim ağlarında kullanılabilir hale getirmeyi ve fiber optik tabanlı ağlarda doğrulama yapmayı planlıyor. LG Electronics ise kuantum internet alanındaki iş birliğini sürdürecek ve kuantum işlem birimlerini (QPU) kullanan dağıtık kuantum hesaplama araştırmalarını genişletecek. KT Gelecek Ağ Laboratuvarı Başkanı Jong-sik Lee, gerçek bilgiyi doğrudan kuantum durumuna kodlayıp ileten ve geri oluşturan uçtan uca bir kuantum iletişim teknolojisinin güvence altına alınmasının önemine dikkat çekti.",
-  "kaynak": "quantuminsider",
-  "url": "https://thequantuminsider.com/2026/11/20/kt-lg-electronics-quantum-secure-direct-communication/",
-  "kategori": "kuantum"
- },
- {
-  "baslik": "Mastercard, finans sektörü için kuantum danışmanlık birimi kurdu",
-  "ozet": "Mastercard, finansal hizmet kuruluşlarının kuantuma bağlı siber güvenlik risklerini değerlendirmesine ve kuantum sonrası kriptografiye (PQC) geçişe hazırlanmasına destek olmak amacıyla bir Kuantum Danışmanlık Birimi kurdu. Şirket ayrıca kuantum hazırlığına ilişkin bir teknik rapor yayımladı ve QIZ Security ile Oxford Quantum Circuits ile iş birliği yürütüyor.",
-  "haber_metni": "Mastercard, finansal hizmet kuruluşlarının kuantum kaynaklı siber güvenlik risklerine maruziyetini değerlendirmelerine ve kuantum sonrası kriptografiye (PQC) geçiş için uygulanabilir yol haritaları geliştirmelerine destek olmak üzere bir Kuantum Danışmanlık Birimi kurduğunu duyurdu. Şirketin Advisors and Transformation danışmanlık hizmetleri bünyesinde yer alan birim; PQC planlama ve geçiş stratejileri, kurumsal kriptografik envanter çıkarılması, iyileştirme yol haritaları, üst yönetim ve yönetim kurulu düzeyinde eğitim ile kuantum teknolojilerinden doğan iş fırsatlarının belirlenmesi gibi alanları kapsıyor. Mastercard, kötü niyetli aktörlerin şifreli verileri bugünden toplayıp gelecekte çözme (harvest now, decrypt later) stratejisinin finansal sistemlerin güvenliğini sağlayan kriptografik temeller açısından ciddi bir tehdit oluşturduğuna dikkat çekiyor.\n\nŞirket, kuantum hazırlık çalışmaları kapsamında yeni danışmanlık biriminin parçası olacak QIZ Security ve finansal dolandırıcılık koruması pilotunu da içeren araştırma-geliştirme iş birliği yürüttüğü Oxford Quantum Circuits ile çalışıyor. Mastercard ayrıca, kuantum sonrası döneme hazırlık için kısa vadeli adımları ve uzun vadeli planları ortaya koyan \"Quantum computing and financial services\" başlıklı bir teknik rapor yayımladı. Advisors & Transformation Başkan Yardımcısı Marc Carolus, kuantumun bugünden bir risk yönetimi ve dayanıklılık gereği olduğunu belirterek, birimin kuruluşların maruziyetlerini anlamalarına, kriptografik esneklik kazanmalarına ve uzun vadeli hazırlığı kurumsal stratejilerine yerleştirmelerine yardımcı olacağını ifade etti. Şirket, HorizonX 2026 Kuantum Endeksi'nde finansal hizmetlerde üçüncü, ödemeler kategorisinde ise birinci sırada yer aldı.",
-  "kaynak": "quantuminsider",
-  "url": "https://thequantuminsider.com/2026/11/20/mastercard-quantum-advisory-practice-financial-services/",
-  "kategori": "kuantum"
- },
- {
-  "baslik": "Basel Committee discusses risks and vulnerabilities faced by global banking system - Bank for International Settlements",
+  "baslik": "Ethereum Plans Shift to Hash-Based Signatures for Post-Quantum Security",
   "ozet": null,
   "haber_metni": null,
-  "kaynak": "Bank for International Settlements",
-  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcThCcVVKWkszZU9LdDZiUUF3QlpDTnRuMy1xR2hOYjFscEh5aUMtMkhRZ2w0Vldab1ZmV3lBWnFwaVVBcHE5NUdSZE5kblZjT21sbGxWVEd4djd4LTRFN08zbnM1eXB5YzJQYXlpbkZIb3ZuUDBiQTI0Ymw3QnhNWlA3U3ptNXl4LU5kcnh0dlNYV0RUTllxalJKZE5SdXZsUU9RckZfNlRKem9GY0dnenM5RFI4dU9VQk9Sb2tiQy0?oc=5",
-  "kategori": "merkez-bankaciligi"
+  "kaynak": "quantuminsider",
+  "url": "https://thequantuminsider.com/2026/11/27/ethereum-shift-hash-based-signatures-post-quantum-security/",
+  "kategori": "kuantum"
  },
  {
-  "baslik": "AI forecasts GDP as well as economists - Bank for International Settlements",
+  "baslik": "Character.AI’s plan to auction off users’ private chats challenged by state AGs",
   "ozet": null,
   "haber_metni": null,
-  "kaynak": "Bank for International Settlements",
-  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9Uc1lnNW1TYjBBV3VXN2JBLThORVJPenVvUDE2T2VTcVZoOElXMjhCV2VyZFIwU2EwNWZHYm5OdzVlSmIyblNmY0tpdWRUdTliaEd1Tkwxa1N6QmU5TnRyOEF2NElyU3ExWkFDU3pPYTJFWUtxMmQxZEV3?oc=5",
-  "kategori": "merkez-bankaciligi"
- },
- {
-  "baslik": "AI-Powered Malware Could Learn To Evade Detection - Forbes",
-  "ozet": null,
-  "haber_metni": null,
-  "kaynak": "Forbes",
-  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNX04wcUhTMl9rYmFDY0NTZFlFeGxDdjRDRHg0RVZpOXI0VVRpYmVHT1Q5eEkyV0Rpei1ESGxzMnJobUJ2R1UtZTBRTks0b3lwc1BxdWZwejVmN0RUaVNRbkZvNjk4THVLZS00Wmh3MmVXNXBLUVpINEVLUHJTaDduLVdNS3Z0Vi01cW9ObVdXTUJvUU5pVlgtWGs2UUtZcnRIa1RSRnkzM2VNRGRLQThnbDBZMWxqeFEyZGlRRnRUaTAyTFE?oc=5",
+  "kaynak": "techcrunch-ai",
+  "url": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/",
   "kategori": "yapay-zeka"
  },
  {
-  "baslik": "AI may be going too far, too fast – ECB official - Central Banking",
+  "baslik": "AI’s Back Door to Finance",
+  "ozet": null,
+  "haber_metni": null,
+  "kaynak": "cepa",
+  "url": "https://cepa.org/article/ais-back-door-to-finance/",
+  "kategori": "ai-governance"
+ },
+ {
+  "baslik": "OpenAI, Cisco debut tool that lets AI agents safely block vulnerability exploitation",
+  "ozet": null,
+  "haber_metni": null,
+  "kaynak": "ciodive",
+  "url": "https://www.ciodive.com/news/ai-vulnerability-openai-cisco-shirudo-linux/875774/",
+  "kategori": "genel-bt"
+ },
+ {
+  "baslik": "Australia's financial system faces rising risks from AI, central banker says - Reuters",
+  "ozet": null,
+  "haber_metni": null,
+  "kaynak": "Reuters",
+  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWGZ0WnJDTVhCb2hmcXJneXRsd21mbzNNWE5uUDJHWGRDVzBKLWl1WjY1ZURXb2VaVl9CVUZSb3NwNlc0YnZ4djk4MUtxdDVKdDlqUWVhWWlUTEpxc0sxT251VDZYd1Y1dnN5dEc5T1FteWlsMFlFMDdIRkVWeEkwYjdBUXpERy1GN3R3VVN5UjBCV0w3c2JOUm5fY1NFMzhaQjYwTzJNVjQxR3RpQ3BYdFNudlNVNmxmTWNwR1JfMA?oc=5",
+  "kategori": "merkez-bankaciligi"
+ },
+ {
+  "baslik": "BOJ calls for safeguards against digital money, AI risks - Reuters",
+  "ozet": null,
+  "haber_metni": null,
+  "kaynak": "Reuters",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeUkwSF9SZW9Zb0hBVG5IekxCYWhKRTk3al8ydkszblJYQThwVVFqVjNzSlF3b1VZLU9qdmVOa1dEc19PcmtLYl9XdEgwd0p6RURKNk9ILTMxYnhTa2ExcXBlazRNMWYyUlJvN2Q0NzRpSEt0c0YyYzVxemZ4ZjY3bUV3dU1RTDRFTElUZ0VUcVpWdS15allYVmVSR0FNNG8?oc=5",
+  "kategori": "merkez-bankaciligi"
+ },
+ {
+  "baslik": "Considerations at the intersection of payments and tokenized markets - Bank for International Settlements",
+  "ozet": null,
+  "haber_metni": null,
+  "kaynak": "Bank for International Settlements",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNenI5dUZsTEZieE9tZFJNaUREUWszbUV0cXp0bUxPeGZjalQ0elJtN0hlN2dFQnNwSzliUm0yNF9MRTlGSUVsR2U1MUJWUUFILVV0LV9jS3pPbmtYMkN1UEpKLVRNcF8xalpZYTlEM21oemhfWndLRE5PajhMUGpnSjZWaXlUMnFpZHZTWTNURF9JeXJSZFF2cGNoNFE?oc=5",
+  "kategori": "merkez-bankaciligi"
+ },
+ {
+  "baslik": "Nvidia Halts Server Shipments To 4 Southeast Asian Countries Amid New U.S. Export Curbs, Report Says - Forbes",
+  "ozet": null,
+  "haber_metni": null,
+  "kaynak": "Forbes",
+  "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNT2IzeDRBUHdXNi1LQjBNUEl3S21Va0NyeGN6eFZQZmdHUU5STk5FRXZTSFVhd2tYbTBHNjRfUkNDS29yNDlXYXdYMXZGMVZOZzE1STd1dEdVdk1iM0szN3B4ai1QWkpHTDlnVGZzZzNlQ09acXRCRklnWTgwMGV2Q3MtbWtYbkg0SnV1bjNCMV9tbW5zMUVEUU1IOTBNRHdDZUpGWXZuaG1MLWlSV3p2UkZFQVhoeF94RDY3Yzh6MkdtamtCVGQzamRsQ1VkbTU3X1huQ3NJTQ?oc=5",
+  "kategori": "yapay-zeka"
+ },
+ {
+  "baslik": "The US Government Is Under AI Cyberattack - Forbes",
+  "ozet": null,
+  "haber_metni": null,
+  "kaynak": "Forbes",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTmxRUFRhY1QtSDBiTl9IVlY5UkZ5Q0E2amlLQnFWQzlOc1RWejZhcUVUTDFQN0ZXOHBFaFdCT0J5SWlPdDZJM0w3SEZIelM5OHlMX2JHMm9JYlZfZ0s2eHJEd1R4STlWaHo1NXFTT2RWdTVZcXpnajhkZ0NLaDhuYmZNQ1hOTWx5eTJQcFh4aEo?oc=5",
+  "kategori": "yapay-zeka"
+ },
+ {
+  "baslik": "BoJ trials distributed ledger solution to settle tokenised JGBs - Central Banking",
   "ozet": null,
   "haber_metni": null,
   "kaynak": "Central Banking",
-  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSGRVVzhxYXNQMHFyNmY1a1ZrSDRQTDBiR2hXWS1kVDljRkFxMjlxanQySkFkZkVuUHVwdW56SVd3clJkQ0VZYjZkUnFfTDZOS1lwZHQySGN4blUyODBMVEM5ZFdFZGFwSEF5Qnh5R3dUWnBNd296VDMzdDVLRm9zTTRWZVdTZkZQN1lVUDlIWUo1YTYyVS01MVBoRVdIbUpLZ3NWQmhubFpJRlV5TXJTQk1xbmoyQ0NTamc?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOWnVpRFQxX0RpUGlZMGJNcnpLUHpWYVZWdUNyWGt4cl9oR2tGUUJXMnhDN2E2UlpuTFo3ak8wQmc0VF9wVUlHRGt4WWVLTlVuQ1ZtY0xrNm9EZjZqYVVyR0xDSlhLLW5fLU1ONTFIdjVzVkt1U0FYenY5eG9mOTV6MFJPR0hQbkM0d1BIOW1hek53eXhTSGlEUW9jZjNtRXV4NXR3TFQtZGhsTHNlWlRzWEl4SWluOEZfOGx3NVFmaFVLbTBGanJPYUpzYnNFbXhrYU42MXlpVmtzZkg0?oc=5",
   "kategori": "merkez-bankaciligi"
  },
  {
-  "baslik": "Advanced AI takes cyber threats to new level, say tech CEOs - Central Banking",
+  "baslik": "Hong Kong regulatory approach seen as supportive for agentic AI - Central Banking",
   "ozet": null,
   "haber_metni": null,
   "kaynak": "Central Banking",
-  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTGNCejFHcmYwYWtSdDAxVVVfRl93a2VYc2xEWkVNYUhKWGlPSTFLMUFZZVIxRUFQWGVFeEhxdFpXUlVHRElpTVp3TW9kV3lkWUdLRDJScGFoT214STF4bG9jalpvRWtwZnpBb1RYeTVJNWRZZVd0YU9jYS1OSi03c3FsTmFFcGpXMXo5X3I2eHlSMUdvejY0MDBMZzZlRHFjVGkyQ284a3E5eldsUjZBNw?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZEtDSm4xVDVPZW03R05rNmF3TXpXNEdfc3lOR2NGVWtiSGd3VjV0VC01b25IZHdOVDBpTXc0b1hPQVo0OVZEZUtadlQzYTEwZmJoVmk2Tl9NenJBSFN0RHlXTTVEaE9MMWlJV1p0bjFqckNEMTBOOXZseW93eHdjZW02cEhMX0pDOTd2ZWg2TlRnYWNTTzJlUVQxZ2cyN2VvckxKNWFvSms3VnBzUjQwNTZ2bw?oc=5",
   "kategori": "merkez-bankaciligi"
  },
  {
-  "baslik": "Estonia readies banks for infrastructure attacks, deputy says - Central Banking",
+  "baslik": "Taiwan proposes matching reserve requirement for stablecoins - Central Banking",
   "ozet": null,
   "haber_metni": null,
   "kaynak": "Central Banking",
-  "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPRzZfN0I2YktMQVBXSTRJR1pleXpIRDVFV1JINkhoVWNkZGIzS21RV1dQeF9RdUwwQThwZEIzdGphVGJ2dFJmeUVrRUFSWmphYnBUcm9YbjlyU2U1NDA0Z3liN09NdWUxVUV5Yzk3aVBwUFhYRWI3MEVLVHNlT1NHMzVRZXpocnNnYlJpUFpqUzlZMm5MNHZJSWpaUlljMXNWZlY3QkVyOEhIRWZjbnJJVkRGNGI4aUJYZ202S0FGeFZBQmM0Ui15TzlyQjEwaXhSb2JN?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQVEoyOE1fYk8xTmJWNWJfQWt0TEtLbnpYSWVsc3hqTEp2NDVzWW9DcER5Rjc4Szc0YXR5R2wwUWNfWEhsbUtsOXVXak9zZVZndEZrSW96bmlyenMyV1BtdU9ubERvYkZLQmdVYS1feURyY2FnMzZyMXZfWS1SX056WnlvWDNqYW9rUEIxRm0yZjg3bWhBV2Z5bnRGUTZVYmoxUUs2Nks3VmpablhkdWN5b0t5bjhOSE5UbUJYRlZxOWpEN0tpNV9meEFhSGNEMGpJYmpaTWtwSnY?oc=5",
   "kategori": "merkez-bankaciligi"
  },
  {
-  "baslik": "Over two-fifths of central banks report rise in cyber attacks - Central Banking",
-  "ozet": null,
-  "haber_metni": null,
-  "kaynak": "Central Banking",
-  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQem9EaEdUdXBGTGRIVmpaLWpCVUEyTWV6MGNnRkthS3N0SkJXVzdfWlNQU2V3QkJwRXZteEl0MWNCZHZXcThQbU56c2FwQ2I3YVJYTkVqTFJ3b1lQY1M4SnR3eGNvU3NKc2N6cldoR0FtM2psU212NU1DMTJDeFFrXzVLR3dzdGRuYlAwYzBWc190R3h1cjlCTFY1NDlPNXY0WTVzeF84OVdHX3dDeEN4NUxEY2I5c3lCYWoyRkVWY3k4MU1jaW1GZmUxd1BVQQ?oc=5",
-  "kategori": "merkez-bankaciligi"
- },
- {
-  "baslik": "Guardian Tokenised Collateral Framework - Monetary Authority of Singapore",
-  "ozet": null,
-  "haber_metni": null,
-  "kaynak": "Monetary Authority of Singapore",
-  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRGUyUWloQW14RDdxQXA4dk1VUXk2MUZwZW9DV291OGhHSm9nSW55MjVSRGJEdF9fXzBTWFlneWYyQWctRzZoXzhrUUVxY29kbDgtZTlUZXNsZFdRaTJ0LXhOMGNMOVQtc0tQaXZISEw4ZkJPY0FQcHRNSmVtRnlyN2RyekVVWi1TcFBsRnBPeGhqWGo1NGljVDZoazRHQ0VCZ1d2OUNkZDJJWHNvdHVpWlpB?oc=5",
-  "kategori": "merkez-bankaciligi"
- },
- {
-  "baslik": "MAS Announces Successful Issuance of Tokenised MAS Bills on the Singapore Dollar Test Network Using Wholesale Central Bank Digital Currency - Monetary Authority of Singapore",
-  "ozet": null,
-  "haber_metni": null,
-  "kaynak": "Monetary Authority of Singapore",
-  "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNS2NUWDhybmJsckRRMUc3STljbUVjM19KelNoLVVhVXI3TlpFeWNPd053cy01VzBES0t2Uk5vME00WFFfbkFjT1BWbF9BZXRvOGoxMHhJdmczcEhMdHFIWlRuZmx1Z3Y5SjUzRFlJM1NoRENDeG5lbHhNS29PdklqakZzZTdjMllOWWVmTVpCQjhOYzF2Mk81LTNkak9JQnBPM3Mxb0o3RGxzbEFCdHkxYldfWXlaRXVBZUdxZGNTOW1ONXRwV1kxaFgtOGRhUVFZSktRSUxKaVQ?oc=5",
-  "kategori": "merkez-bankaciligi"
- },
- {
-  "baslik": "ECB keeps capital requirements broadly stable for 2027, focuses its priorities on banks’ financial and operational resilience - ECB Banking Supervision",
-  "ozet": null,
-  "haber_metni": null,
-  "kaynak": "ECB Banking Supervision",
-  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPOGNJbUl6N2Y2M3VWZHVINEduME4zbDJYWERrNnlzWTJhSEprY1l0RWlFd1ZRbkdla1NtSWE2ODhoLXN6QXo0bVAxTUk4VUstMkU3cXdBSE1XTjlUR2FOdkYxS0xvcnJRVVI2endJUFVsUUVhRWUxVFh2V2FKV1ItRUlaLUk3RmZlNHZJeWJuY3lfd3V4N2dicjZENGQ?oc=5",
-  "kategori": "merkez-bankaciligi"
- },
- {
-  "baslik": "Supervisory priorities 2027-29 - ECB Banking Supervision",
-  "ozet": null,
-  "haber_metni": null,
-  "kaynak": "ECB Banking Supervision",
-  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSnVkdy1WcXh6NnRyOGJEcm9oOENtXzNMM0pjOGlHUVE5UFN2bnRMVi1YdHhDSnYzQl9qbVRiZVVsbXJpdVFtMUIyYTRLNDZJZVBLTm5aMThGTDRhdTg4SWk1SG82a1dlVXJLWDdfT2VxT0pjLUNLNDhKOWYtcHl4NjFGaTJHb2FZbVBuSzIzR2JFOTNIdV8yQmE3RTcydlF6LW1od0o5VXJ0Z3FBcWRtWVZSd3lKZw?oc=5",
-  "kategori": "merkez-bankaciligi"
- },
- {
-  "baslik": "Trump administration weighs disclosure rules for Chinese AI use - National Technology News",
+  "baslik": "Department for Work and Pensions removes access to services after cyber incident - National Technology News",
   "ozet": null,
   "haber_metni": null,
   "kaynak": "National Technology News",
-  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbzZIZGtFZkxMMHJ1N0V1NEJkOGRYYXdCNzllRU04ejBvQmp3eE5ySWVpLTNtT1RCcFJ1cFBPd0JoeDdKcXBoR3IteTlrMF9uaU5OVnhMNXNMWDVxaXNYWjlLbzJ1SmJ3M3FKVXllX1JFNkxiblZqclRCS0NIWXo5ZG9wTHdwdTdTTXF3c1Q0ZW5uSE1pb2JYN254cm9yMzJQRGc?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZHR6V0ZLRVpoYndVeXNsUHJGMjFvREVZRi1SNS1YemhGaElLYmJZTlRmcjNmaGVsX2o4M1RXaE5oR0FPTGV4ZUNmUUxqLWozcGJwR2txUUc5UURqMVZEOTZ5Tl9TLWJ6YWFWWVVvZDMzMC1wTXZPS2s0YjBWM1hSclNjYzVsSV80QmJYSERiOUxvdkdDa3JwYzNIRkQyVFVmZzdXYWxEWTNnT0NJS19nZ3RYd1NFZ1J5?oc=5",
   "kategori": "genel-bt"
  },
  {
-  "baslik": "FCA ve İngiltere Merkez Bankası, finans sektörü için yeni siber güvenlik rehberi hazırlıyor",
-  "ozet": "Birleşik Krallık Finansal Davranış Otoritesi (FCA), İngiltere Merkez Bankası'na bağlı İhtiyati Düzenleme Otoritesi (PRA) ile birlikte, finans sektörüne yönelik yeni siber güvenlik rehberi önerisi için kamuoyu istişaresi başlattı. Artan siber saldırılar ile yapay zekâ ve kuantum bilişim kaynaklı risklere işaret eden düzenleyiciler, firmalardan beklentileri netleştirmeyi amaçlıyor. İstişare süreci 26 Şubat 2027'ye kadar devam edecek.",
-  "haber_metni": "Birleşik Krallık Finansal Davranış Otoritesi (FCA), İngiltere Merkez Bankası bünyesindeki İhtiyati Düzenleme Otoritesi (PRA) ile birlikte, finans sektöründe faaliyet gösteren kuruluşlara yönelik yeni siber güvenlik rehberi önerileri hakkında kamuoyu istişaresi başlattı. Düzenleyiciler, etkili siber saldırıların artan sayısına ve yapay zekâ ile kuantum bilişim gibi gelişen risk faktörlerine dikkat çekiyor. İngiltere Merkez Bankası'nın eylül sonunda yayımlanan Sistemik Risk Anketi, siber güvenliği ülkenin finansal sistemi üzerinde en büyük etkiye sahip olacak riskler arasında göstermişti; Ekim 2026'da ise FCA'ya bildirilen güvenlik olayı sayısı Covid-19 salgınından bu yana ikinci en yüksek, son 18 ayın ise en yüksek aylık seviyesine ulaştı. Rehber; firmaların güvenlik olaylarını yönetme, tanımlama, bunlara karşı korunma, tespit etme, müdahale etme ve toparlanma süreçlerini kapsayacak ve Ulusal Siber Güvenlik Merkezi'nin (NCSC) Siber Değerlendirme Çerçevesi (CAF) gibi mevcut çerçevelerden yararlanacak.\n\nFCA Genel Müdürü Nikhil Rathi, firmaların iyi siber dayanıklılığın ne anlama geldiği konusunda netlik talep ettiğini ve yanıtın her zaman daha fazla kural olması gerekmediğini belirtti. PRA Genel Müdürü Katharine Braddick ise siber saldırıların daha sık, karmaşık ve tehlikeli hale geldiğini vurguladı. Düzenleyiciler ayrıca, yapay zekâ kaynaklı güncel riskler ile kuantum bilişimin veri gizliliği ve korumasına yönelik gelecekteki risklerine odaklanan ek 'etkili uygulamalar' yayımlayacak. Finans kuruluşları, sektör birlikleri ve teknoloji sağlayıcıları, 26 Şubat 2027'ye kadar sürecek istişare sürecine görüş sunmaya davet edildi.",
+  "baslik": "Lords committee launches inquiry into UK's AI compute strategy - National Technology News",
+  "ozet": null,
+  "haber_metni": null,
+  "kaynak": "National Technology News",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdzV6eWp2Z2RYUUl0LWZRclZjLVcxRzM2V3M2X21Vdi1rTnJXdVRlanhkM1E0eW90WTFDb25HNlhzOXhNeU1neksxZHc4SXN5c3VPcTI5emxzUkRsblFmWnJ2Zkhta3ZLd1lfT1RQV21uVWNiUm5RS0QtUm9Eb0Ffd0NYT3lyV29yUzRISzFLR0E5dDdKaS1LQkcyMzhqdw?oc=5",
+  "kategori": "genel-bt"
+ },
+ {
+  "baslik": "UK Banking Customers Want FCA Oversight of AI, Research Finds",
+  "ozet": null,
+  "haber_metni": null,
+  "kaynak": "fintechtimes",
+  "url": "https://thefintechtimes.com/uk-banking-customers-want-fca-oversight-of-ai-research-finds/",
+  "kategori": "merkez-bankaciligi"
+ },
+ {
+  "baslik": "Agentik yapay zekâ yönetişimi ve yapay zekâ güvenliği tartışmaları gündemde",
+  "ozet": "Birleşik Krallık'ta BIST Komitesi'nin raporu, sınır yapay zekâ modellerinin risk yönetim kapasitesinden daha hızlı geliştiğine dikkat çekerken, Forrester'a göre yapay zekâ karar vericilerinin yalnızca yüzde 42'si kurumsal stratejilerinde yönetişime yer veriyor. Yetersiz yönetişimin yatırım getirisi varsayımlarını zayıflatması ve yapay zekâ üretimi kodun güvenilirliğine ilişkin sorunlar, kurumlar açısından yakın vadeli öncelikler olarak öne çıkıyor.",
+  "haber_metni": "Birleşik Krallık hükümeti yapay zekânın ekonomiye 38 milyar sterlinlik katkı potansiyeli taşıdığını değerlendiriyor; ancak bu faydanın gerçekleşmesi teknolojiye duyulan güvene bağlı. İş, İnovasyon, Bilim ve Ticaret (BIST) Komitesi'nin yayımladığı rapor, sınır yapay zekâ modellerinin riskleri yönetme kapasitesinden daha hızlı ilerlediği ve bu durumun kamu kurumları, vatandaşlar ve işletmelerde çekingenlik yaratabileceği uyarısında bulundu. Raporda ifadesine yer verilen eski OpenAI yönetişim araştırmacısı Daniel Kokotajlo, şirketin süper zekâ geliştirme sürecinde sorumlu davranacağına olan güvenini yitirdiği için ayrıldığını belirtti. Gartner Sempozyumu'nda konuşan Yuval Noah Harari ise milyonlarca yapay zekânın dünyaya salınmasının etkilerinin laboratuvar ortamında simüle edilemeyeceğini vurguladı.\n\nKurumsal düzeyde ise tablo farklı değil: Forrester'a göre yapay zekâ karar vericilerinin yalnızca yüzde 42'si yönetişim stratejisinin kurumlarının resmî yapay zekâ ve agentik yapay zekâ stratejisine dahil olduğunu söylüyor. CodeRabbit'ten David Loker, yapay zekâ ile kod üretiminin binlerce kod deposu ve eski sistemlerin bulunduğu gerçek ortamlarda sorun yaşadığını, üretilen kod hacmi arttıkça hata sayısının geliştirme ekiplerinin yönetebileceği düzeyi aşabileceğini belirtiyor. Loker, yapay zekâ üretimi kodun kalite, sürdürülebilirlik ve güvenlik açısından denetlenmesini sağlayacak süreçlerin gerekli olduğunu, önümüzdeki altı ila on iki ay içinde çoğu kişinin kod satırlarını hiç incelemeyeceğini öngördüğünü ifade ediyor.",
   "kaynak": "computerweekly",
-  "url": "https://www.computerweekly.com/news/366655173/FCA-lines-up-new-cyber-guidance-for-UK-financial-services-sector",
+  "url": "https://www.computerweekly.com/feature/Governing-agentic-AI-now-and-in-the-future",
   "kategori": "genel-bt"
  },
  {
-  "baslik": "Ransomware: What we know about the arrests of Chaos affiliates",
+  "baslik": "Datacentre water debate blasted for ‘25-year-old assumptions’",
   "ozet": null,
   "haber_metni": null,
   "kaynak": "computerweekly",
-  "url": "https://www.computerweekly.com/news/366655193/Ransomware-What-we-know-about-the-arrests-of-Chaos-affiliates",
+  "url": "https://www.computerweekly.com/news/366655419/Datacentre-water-debate-blasted-for-25-year-old-assumptions",
   "kategori": "genel-bt"
  },
  {
-  "baslik": "Lloyds Bank, yapay zekayı ölçekli kullanma deneyimlerini kılavuzla paylaştı",
-  "ozet": "İngiliz perakende bankacılık grubu Lloyds Banking Group, yapay zekayı kurum genelinde entegre etme sürecinden edindiği deneyimleri 'Responsible AI: A practical guide for organisations' başlıklı bir kılavuzla kamuoyuna açtı. Kılavuz, riskleri ve etik hususları yönetirken yapay zekadan anlamlı fayda sağlamaya yönelik pratik örnekler ve dersler içeriyor.",
-  "haber_metni": "28 milyon müşterisi bulunan Lloyds Banking Group, yapay zekayı ölçekli biçimde entegre etme sürecinden çıkardığı dersleri 'Responsible AI: A practical guide for organisations' adlı kılavuzla paylaştı. Bankanın sorumlu yapay zeka birimi başkanı Suzanne Brink, teknolojiyi kullanmanın kendi başına bir hedef olmaması gerektiğini belirterek, müşteriler, çalışanlar ve işletmeler için anlamlı fark yaratılabilecek alanlara odaklanılması gerektiğini söyledi. Brink, pek çok kuruluşun aynı sorularla uğraştığı için deneyimlerin paylaşıldığını, sorumlu yapay zekanın inovasyonu engellemek değil, kuruluşlara güven içinde fırsat kovalama imkanı vermek anlamına geldiğini ifade etti. Kılavuzda üç temel ders öne çıkıyor: sorumlu yapay zeka uzmanlığını baştan sürece dahil etmek, kontrolleri ve güvenlik önlemlerini titizlikle test edip devreye alım sonrası izlemeyi sürdürmek ve yapay zekanın değeri ile riskleri arasında denge kuran kanıta dayalı kararlar almak. Kılavuz, Scottish Widows uygulamasındaki yapay zeka destekli yatırım asistanı deneyiminden de yararlanıyor.\n\nBanka, Ocak ayında 67 bin çalışanının tamamını AI Academy üzerinden eğitme planını açıklamıştı; Haziran itibarıyla yaklaşık 65 bin çalışan 400 bin kurs tamamladı. Ayrıca 200 üst düzey yönetici, eğitim sağlayıcı Cambridge Spark ile yürütülen programla yapay zeka becerileri kazanıyor. Accelerate 2030 Stratejisi kapsamında banka, 2030'a kadar tüm müşteri etkileşimlerinin yapay zeka ile desteklenmesini ve 100 milyon sterlinlik değer üretimini hedefliyor; önümüzdeki dört yılda 2 milyar sterlinlik ek maliyet tasarrufunda yapay zeka kilit rol oynayacak. Bankanın 2025 sektör anketine göre firmaların yüzde 59'u son 12 ayda yapay zeka kaynaklı verimlilik artışı bildirdi; bu oran 2024'te yüzde 32 idi.",
+  "baslik": "Yapay zeka altyapı yatırımlarında iş yükü analizi yapılmadan harcama bütçeyi boşa çıkarıyor",
+  "ozet": "Birleşik Krallık'ta yapay zeka kullanımı hızla artarken, iş yükü gereksinimleri değerlendirilmeden yapılan altyapı yatırımlarının bütçe kaybına yol açtığı belirtiliyor. Lenovo araştırmasına göre EMEA bölgesindeki BT karar vericilerinin yalnızca yüzde 41'i yapay zekayı etkin biçimde entegre etmeye hazır olduğunu düşünüyor. Altyapı seçiminin iş yükü, veri erişimi ve hibrit modeller temelinde yapılması öneriliyor.",
+  "haber_metni": "Birleşik Krallık Ulusal İstatistik Ofisi (ONS) verilerine göre, 10 ve üzeri çalışanı olan işletmelerin yüzde 35'i yapay zeka kullanıyor; bu oran 2023 sonunda yüzde 12 düzeyindeydi. İşletmelerin yüzde 60'ının yapay zekayı operasyonları iyileştirmek için kullandığı bu ortamda, dikkat benimsemeden etkiye kayıyor. Ancak yanlış depolama çözümü satın almak veya gereğinden yüksek donanım belirlemek bütçe kaybına neden oluyor. Lenovo araştırması, EMEA bölgesindeki BT karar vericilerinin yalnızca yüzde 41'inin yapay zekayı etkin biçimde entegre etmeye hazır hissettiğini ortaya koyuyor. Büyük ölçekli bir model eğitimi özel yüksek performanslı altyapı gerektirebilirken, yapay zeka destekli bir bilgi asistanı güvenli veri erişimi ve mevcut sistemlerle entegrasyon açısından farklı taleplerde bulunuyor; her iki iş yükünün aynı altyapıya ihtiyaç duyduğunu varsaymak hatalı bir yaklaşım olarak değerlendiriliyor.\n\nAynı araştırmaya göre BT karar vericilerinin yüzde 90'ı yapay zekanın büyük ölçekli veri artışına yol açmasını bekliyor. Depolama kapasitesini artırmanın, yavaş veri erişiminden kaynaklanan performans darboğazlarını çözmediği; çıkarım ve geri getirme destekli üretim (RAG) gibi iş yüklerinin öngörülebilir gecikme süresi ve güvenilir veri erişimine bağlı olduğu vurgulanıyor. Hibrit yaklaşımın, veri hassasiyeti yüksek uygulamaların kurum içinde, dalgalanan taleplerin bulutta çalıştırılmasına olanak tanıdığı; tüketim bazlı modellerin ise büyük peşin alımlar yerine talep arttıkça altyapının genişletilmesini sağlayarak aşırı kaynak tahsisinin önüne geçebileceği belirtiliyor.",
   "kaynak": "computerweekly",
-  "url": "https://www.computerweekly.com/news/366654900/Lloyds-Bank-shares-learnings-from-doing-artificial-intelligence-at-scale",
+  "url": "https://www.computerweekly.com/opinion/Why-AI-infrastructure-spend-fails-when-IT-skips-workload-checks",
   "kategori": "genel-bt"
  },
  {
-  "baslik": "Researcher plants 2m canaries into the AI supply chain. A privacy disaster surfaced.",
+  "baslik": "Are We About to Lose Public Key Cryptography?",
   "ozet": null,
   "haber_metni": null,
-  "kaynak": "arstechnica",
-  "url": "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/",
-  "kategori": "yapay-zeka"
+  "kaynak": "quantumzeitgeist",
+  "url": "https://quantumzeitgeist.com/public-key-cryptography-under-threat/",
+  "kategori": "kuantum"
  },
  {
-  "baslik": "MAS ve Future of Finance Institute, finansal hizmetlerde yapay zeka girişimlerini duyurdu",
-  "ozet": "Singapur Para Otoritesi (MAS) ve Future of Finance Institute (FFI), finansal hizmetlerde yapay zeka kullanımını hızlandırmaya yönelik bir dizi girişimi Singapore FinTech Festival 2026'da açıkladı. Girişimler dolandırıcılık önleme, işletme finansmanı ve otonom yapay zeka ajanlarının güvenli kullanımına odaklanıyor ve ülkenin finansal hizmetlere yönelik Ulusal Yapay Zeka Misyonlarını destekliyor.",
-  "haber_metni": "Singapur Para Otoritesi (MAS) ve Future of Finance Institute (FFI), finansal hizmetlerde yapay zeka kullanımını hızlandırmaya yönelik girişimleri Singapore FinTech Festival 2026 kapsamında duyurdu. Girişimler dolandırıcılık önleme, işletme finansmanı ve otonom yapay zeka ajanlarının güvenli kullanımına odaklanıyor. İlk girişim olan AI Innovation Arena çerçevesinde FFI, geliştiricilere, teknoloji şirketlerine ve araştırma kurumlarına sentetik veri setleri sağlamak üzere MAS ile çalışacak. Başlangıç odağı, finansal suçların önlenmesi ve özellikle dolandırıcılık tespiti olacak. MAS, beş bankadan toplanan bilgilere dayanan ve bankalararası işlem kalıpları ile dolandırıcılık faaliyetlerini yansıtan bir sentetik veri setini erişime açacak. Singapur Devlet Teknoloji Ajansı ile geliştirilen veri setinin, dolandırıcılık tespitini iyileştirmeye yönelik makine öğrenmesi modellerinin eğitilmesi ve değerlendirilmesinde kullanılması amaçlanıyor.\n\nFFI ayrıca, finansal kurumların önceden tanımlanmış izinler, limitler ve güvenceler çerçevesinde dijital parayla işlem başlatabilen yapay zeka ajanlarını deneyebileceği bir Agentic Money Sandbox kuracak. İlk uygulamalar arasında ajan tarafından başlatılan ödemeler ve hazine yönetimi yer alıyor. Bir diğer girişim kapsamında FFI, yerel olarak geliştirilen konuşmadan metne teknolojisini canlı pilotlara taşımak için A*STAR'ın İleri Zeka ve Hesaplama Enstitüsü ile çalışacak; olası uygulamalardan biri operasyonel risk yönetimini destekleyen gerçek zamanlı uyum izleme. FFI, finans sektörüne yetenek kazandırmak amacıyla AI Singapore ile de iş birliği yapacak. DBS, OCBC, Standard Chartered ve UOB, enstitünün kuruluş ortağı finansal kurumlar olarak açıklandı.",
-  "kaynak": "crowdfundinsider",
-  "url": "https://www.crowdfundinsider.com/2026/11/324103-singapore-future-of-finance-institute-launch-initiatives-to-advance-ai-in-financial-services/",
-  "kategori": "merkez-bankaciligi"
- },
- {
-  "baslik": "Tech Outages Are Only the Beginning. A.I. Will Bring More Disruptions.",
-  "ozet": null,
-  "haber_metni": null,
-  "kaynak": "nyt-tech",
-  "url": "https://www.nytimes.com/2026/11/21/us/politics/tech-outages-ai-disruptions.html",
-  "kategori": "yapay-zeka"
- },
- {
-  "baslik": "Europe’s digital sovereignty paradox",
-  "ozet": null,
-  "haber_metni": null,
-  "kaynak": "omfif",
-  "url": "https://www.omfif.org/2026/11/europes-digital-sovereignty-paradox/",
-  "kategori": "merkez-bankaciligi"
- },
- {
-  "baslik": "US bank outages disrupt services at major financial institutions - FStech",
+  "baslik": "Swiss parliament progresses with 90 per cent UBS capital requirement - FStech",
   "ozet": null,
   "haber_metni": null,
   "kaynak": "FStech",
-  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVko2bUpTdUs1blR2cjE4OWJvUGJ1ZFhxdG1RNTlBV00zQlJ6MFNyTmhBNnRJLWJ0ZHd3QnQtSUxjcXdPVUdYVDMwS2RXdTczdVphZGo4anJndHVrdnJwekk2Y2ZsTmlNRHM2OGN4QVh3UlZiQkx1TnctMFJnZzJYTnRpWFV6d0ptN0dVTTdNbGJIaFEzSEFQVmxpV1Bndw?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNX2V1YXpqNWM2S3BvVjhBQkc0di1UbTUyUUt0Rlc1bUY2WGI4TVZpNEFaV2tmWHVreXU4M0FjejlVS25rRmFhRGZhVHZhOUljNXNhbmpvaEFBdGVjWl96cVpMNV9ncVZ5Q01qTUktZUNmdFZXbDhvRHl2SjFTMVcxb09wVDl6ZFBEVjVBZDBHLUZwNGRxS3JqOGdpY19HRDRWN2lz?oc=5",
   "kategori": "merkez-bankaciligi"
  },
  {
-  "baslik": "JPMorgan, Visa and Mastercard customers affected by vendor cyberattack - FStech",
+  "baslik": "Rethinking AI hybrid infrastructure, Financial Services at a Crossroads: Balancing Innovation, Sovereignty and Systemic Risk - FStech",
   "ozet": null,
   "haber_metni": null,
   "kaynak": "FStech",
-  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZGdVNlRnQ0Y4UEl0Y0FsTFRzdEVQWE9nRWNFVkJoMnNiWTZGR3FDR0pNR0JmR2EzOHVQVnFROUctYjhuUDE1WjVJc0dJaFFRZ2NPV1hOSjBSSGdiOVVYa182QlViQXNFS2FZRnlHZkFJYS1KS1J2VEJRQlVPVUEwNnNGb1p3THJuYm9LaEZRV0FGME5fRHNjT0Rn?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE00Wnk1T1loX2liTS1jdmxHazZWQ1pmbWJ5dzgyb21waUVJMEtheFlCYU1kM09FQWtnelBBWm1PSnN2TWUxYk1DeUdlQUFjZzJqS0pjM1hkOE9sbkljN2xxc1pJQW1taGlIdlZRaEdLOHNfQ0E2eWU1R01NYkhidw?oc=5",
   "kategori": "merkez-bankaciligi"
  },
  {
-  "baslik": "HSBC Jersey fined £2m over failures to monitor suspicious transactions - FStech",
+  "baslik": "Former JPMorgan executive appointed to Bank of England Financial Policy Committee - FStech",
   "ozet": null,
   "haber_metni": null,
   "kaynak": "FStech",
-  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVVZ6aTFpalo1X0xWRmNBQWpObTFKenF3bGd0NmI5MjkxQ1R1aE1hVGtMWGxucTBYM2t1R2d0c0lNUEJfZlpQaVprQzYxNGxNcXpRM2pEN0x5dTMxcGROb2NxNnBPalh1dnd6OVBEZzBqclJNZU9nVkZad25VbFBYdlA4TkVzN0pRXzV5eTJjaGxnTWRfMHJ5WGs0OXNGUTg1UXFOSw?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcGtIa3p1SXhHTExodTBuNm1Bei1aT0ZOMVNJMnJHZjFkZllDcm4yQjVEMm53MmtIeFhuS0hLSnpXRl94U2h5UVh5NENhalhwbUUwQS05UlY3VktqRWk0YWtVQ3l6dlhjdHAyZ09UVWZ0em8xQ2c2Z0FyY3NaWWtrNUpUZUptZ1BEbUxOUDVwZ3FoOWhGZm9vdUR4bFZzZHVqUndoOVd6NUp3QmpPRnU0?oc=5",
   "kategori": "merkez-bankaciligi"
  },
  {
-  "baslik": "PRA outlines new cyber resilience council and tougher supervisory focus - FStech",
+  "baslik": "FCA planning ‘strict rules’ for DeFi crypto markets - FStech",
   "ozet": null,
   "haber_metni": null,
   "kaynak": "FStech",
-  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVTlXOGR3dzRGZnEtMks2dElBUnMxVzBrLVpCS1A4LWFhTG1MQm56eEtleGJVT0pwN3RnRE1FY2NKMFNlRGwza0JDZkdZdjhQY2JkeVlyVnd6OHk3TGhlbU45b3J0OEdMeTBPWTlNbExTek9HeGJGMVhCOHJHdGNuTllZbmRmOUYwdjBILUtEQXo4dVI4MW9Sd2NwQkpxVEJDS0RfUlREaw?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYlc5NVZib0ppQ21PX2xQZHZxTEFLclB3SGdieDcyOGJ3QUUzOUR1Q0JNdExaam5Ka0dvRkhwdFlNNXY4ZTExdWExSTAtVFFSM1BGc041NHpTVW10RXd3WHl6dXhWOS1xOWx3LTM2UU5ZUDVnbEFDTWdvTkxlMDdsT3hJSjlsVkloWlE?oc=5",
   "kategori": "merkez-bankaciligi"
  },
  {
-  "baslik": "Singapur ve Almanya dijital varlık mutabakatı bağlantısında test gerçekleştirdi",
-  "ozet": "Haber başlığına göre Singapur ve Almanya, dijital varlık mutabakatı alanında sistemler arası bağlantıya yönelik bir test gerçekleştirdi ve bu çalışma 'kilometre taşı' olarak nitelendirildi. Haberin ayrıntılarına kaynak sayfadaki teknik erişim sorunu nedeniyle ulaşılamadı.",
-  "haber_metni": "Kaynak haberin başlığına göre Singapur ve Almanya, dijital varlık mutabakatında bağlantı (connectivity) sağlanmasına yönelik bir test yürüttü. Başlıkta söz konusu çalışma bir 'kilometre taşı' (milestone) olarak tanımlanıyor. Bu ifade, iki ülke arasında dijital varlıkların mutabakat süreçlerine ilişkin sınır ötesi bir teknik denemenin gerçekleştirildiğine işaret etmektedir.\n\nHaberin yayımlandığı sayfaya erişim sırasında Cloudflare ile kaynak web sunucusu arasında yaşanan bağlantı sorunu nedeniyle sayfa içeriği görüntülenememiştir. Bu nedenle testin kapsamı, hangi kurumların yer aldığı, kullanılan altyapı ve teknik ayrıntılar hakkında doğrulanabilir bilgiye bu aşamada ulaşılamamıştır. Haberin tam içeriğine erişim sağlandığında, testin tarafları, yöntemi ve sonuçlarına ilişkin ayrıntılı bir değerlendirme paylaşılabilecektir. Merkez bankaları ve finansal altyapılar açısından dijital varlık mutabakatında sınır ötesi birlikte çalışabilirlik denemeleri izlenmesi gereken bir başlık olduğundan, gelişmenin ayrıntıları teyit edildiğinde bültenimizde güncellenmiş bilgiyle yer verilecektir. Bu aşamada aktarılan bilgiler yalnızca haber başlığında yer alan ifadelerle sınırlıdır; içerikte yer almayan hiçbir ayrıntıya yer verilmemiştir.",
+  "baslik": "Gana Merkez Bankası, Siber Saldırılar Sonrası İşlem Limitlerini Geçici Olarak Düşürdü",
+  "ozet": "Gana Merkez Bankası (BoG), bankacılık uygulamalarını ve dijital ödeme hizmetlerini aksatan siber saldırıların ardından günlük işlem limitlerinin geçici olarak düşürülmesini içeren acil önlemler açıkladı. Banka, müşteri mevduatlarının ele geçirildiğine dair bir bulgu olmadığını belirterek finansal sistemin sağlam olduğunu ifade etti.",
+  "haber_metni": "Gana Merkez Bankası (BoG), ülke genelinde bankacılık uygulamalarını ve dijital ödeme hizmetlerini aksatan siber saldırıların ardından acil önlemler devreye aldı. İletişim Birimi tarafından Pazar günü yayımlanan basın açıklamasında, saldırıların finansal ekosistem içindeki kurumlar dahil ekonominin çeşitli sektörlerini hedef aldığı ve bazı bankacılık ile dijital ödeme hizmetlerinin etkilendiği doğrulandı. Banka, durumu değerlendirmek, olayları kontrol altına almak ve hizmetleri yeniden sağlamak üzere Siber Güvenlik Otoritesi (CSA), bankalar, mevduat kabul eden uzman kuruluşlar, ödeme hizmeti sağlayıcıları ve GhIPSS ile yakın çalıştığını bildirdi. Açıklamada müşteri mevduatlarının tehlikeye girdiğine işaret eden bir bulgu bulunmadığı, finansal kuruluşların işlemleri aktif olarak izlediği ve koruyucu kontrolleri güçlendirdiği belirtildi.\n\nAlınan önlemler kapsamında mobil para cüzdanları ve banka hesaplarındaki günlük limitler derhal geçerli olmak üzere geçici olarak düşürüldü; mobil para acenteleri için de günlük ve aylık limitler getirildi. Bankalar, revize limitlerin üzerinde işlem yapması gereken müşterilere hizmet vermek için çalışma saatlerini uzatacak. Uygulamaların, internet bankacılığının veya anlık transfer hizmetlerinin kullanılamadığı durumlarda müşteriler ATM, USSD, GhanaPay, şube gişeleri veya yetkili acenteleri kullanabilecek. BoG ayrıca bankalara, etkilenen hizmetlerin durumu ve beklenen geri dönüş süreleri hakkında müşterileri açık biçimde bilgilendirme talimatı verdi. Kamuoyuna sakin ve dikkatli olunması, PIN, parola veya OTP bilgilerinin kimseyle paylaşılmaması ve yalnızca resmî kanallar üzerinden işlem yapılması çağrısında bulunuldu. Önlemlerin durum geliştikçe gözden geçirileceği ve değişikliklerin kamuoyuna duyurulacağı belirtildi.",
+  "kaynak": "techafrica",
+  "url": "https://techafricanews.com/2026/11/30/bank-of-ghana-cuts-transaction-limits-cyber-attacks/",
+  "kategori": "genel-bt"
+ },
+ {
+  "baslik": "Malezya ilk tokenize devlet tahvili işlemini tamamladı",
+  "ozet": "Malezya, tokenize edilmiş devlet menkul kıymetlerine ilişkin ilk işlemini gerçekleştirdi. Kaynak sayfaya teknik bir bağlantı sorunu nedeniyle erişilemediğinden işlemin ayrıntılarına ulaşılamamıştır.",
+  "haber_metni": "Malezya, tokenize edilmiş devlet menkul kıymetlerine ilişkin ilk işlemini tamamladı. Haber kaynağının başlığında yer alan bu bilgi, kamu borçlanma araçlarının dağıtık defter teknolojileri üzerinden temsil edilmesine yönelik bir adımın atıldığına işaret etmektedir. Ancak haberin yayımlandığı sayfaya, kaynak sunucu ile içerik dağıtım hizmeti arasında yaşanan bir bağlantı sorunu nedeniyle erişim sağlanamamıştır. Bu nedenle işlemin hangi kurumlar tarafından, hangi altyapı üzerinde ve hangi kapsamda gerçekleştirildiğine dair ayrıntılar şu aşamada doğrulanamamaktadır.\n\nSöz konusu gelişmenin kapsamı, kullanılan teknoloji, işleme taraf olan kuruluşlar ve düzenleyici çerçeveye ilişkin bilgiler, kaynağa erişim sağlandığında ayrıca değerlendirilecektir. Devlet menkul kıymetlerinin tokenizasyonu, merkez bankaları ve hazine birimleri açısından piyasa altyapılarını doğrudan ilgilendiren bir konu olduğundan, Malezya örneğine ilişkin doğrulanmış ayrıntılara bültenimizin sonraki sayılarında yer verilmesi planlanmaktadır.",
   "kaynak": "globalgovfin",
-  "url": "https://www.globalgovernmentfinance.com/project-simbolon-mas-bundesbank-digital-asset-settlement/",
+  "url": "https://www.globalgovernmentfinance.com/malaysia-tokenised-government-securities-transaction-maybank-bgn/",
   "kategori": "merkez-bankaciligi"
  },
  {
-  "baslik": "Çek Ulusal Bankası geleceğe hazırlık kapsamında tokenize tahvil ihracını test ediyor",
-  "ozet": "Çek Ulusal Bankası, tokenize tahvil ihracına yönelik bir deneme çalışması yürütüyor. Banka bu çalışmayı 'geleceğe hazırlanma' çabasının bir parçası olarak nitelendiriyor. Haberin ayrıntılarına, kaynak sayfaya erişim sağlanamadığı için ulaşılamamıştır.",
-  "haber_metni": "Çek Ulusal Bankası, tokenize tahvil ihracını denemeye başladı. Haber başlığında aktarıldığı üzere banka, söz konusu çalışmayı 'geleceğe hazırlanma' sürecinin bir parçası olarak konumlandırıyor. Bir merkez bankasının tokenizasyon alanında ihraç denemesi yürütmesi, kamu borçlanma araçlarının dağıtık kayıt teknolojileriyle buluşturulmasına yönelik kurumsal ilginin sürdüğüne işaret ediyor.\n\nHaberin yayımlandığı kaynak sayfaya, Cloudflare ile kaynak web sunucusu arasındaki bir bağlantı sorunu nedeniyle erişim sağlanamamıştır. Bu nedenle denemenin kapsamı, kullanılan teknoloji altyapısı, işbirliği yapılan taraflar ve zaman planına ilişkin ayrıntılar bu sayıda doğrulanamamıştır. Kaynak erişilebilir hale geldiğinde konuya ilişkin ayrıntılı bilgilere sonraki bültenlerde yer verilmesi planlanmaktadır. Merkez bankalarının tokenize varlık denemeleri, finansal piyasa altyapılarının geleceğine ilişkin politika tartışmaları açısından takip edilmesi gereken başlıklar arasında yer almaktadır.",
-  "kaynak": "globalgovfin",
-  "url": "https://www.globalgovernmentfinance.com/czech-national-bank-trials-dlt-bonds-prepares-for-future/",
-  "kategori": "merkez-bankaciligi"
- },
- {
-  "baslik": "Finans liderlerinin gündeminde yapay zeka, dayanıklılık ve güven öne çıkıyor",
-  "ozet": "Finans liderlerinin gündeminde yapay zekanın, operasyonel dayanıklılığın ve güvenin öne çıktığını belirten haberin sayfasına teknik bir hata nedeniyle erişilemedi. Kaynak sitede Cloudflare ile sunucu arasında bağlantı sorunu yaşandığı için haberin ayrıntılı içeriği görüntülenememektedir.",
-  "haber_metni": "\"Oyunun kurallarını değiştiren taraf olmak daha iyi\" başlığıyla yayımlanan haber, yapay zeka, dayanıklılık ve güven konularının finans liderlerinin gündeminde öne çıktığını duyurmaktadır. Ancak haberin yayımlandığı sayfaya erişim sırasında teknik bir sorunla karşılaşılmış ve içeriğin tamamına ulaşılamamıştır. Kaynak sitenin verdiği bilgiye göre sorun, Cloudflare ile haberin barındırıldığı web sunucusu arasındaki bağlantıdan kaynaklanmaktadır ve bu nedenle sayfa görüntülenememektedir.\n\nHata bildiriminde, Cloudflare'in bu tür hataları izlediği ve nedenini otomatik olarak incelediği belirtilmekte; kullanıcılardan birkaç dakika sonra yeniden denemeleri istenmektedir. Ayrıca sorunun çözümüne destek olmak amacıyla ilgili hata kaydının sunucudan alınarak destek ekibine iletilebileceği ve bu bildirimde sayfanın altında yer alan Ray ID bilgisinin paylaşılması gerektiği ifade edilmektedir. Haberin başlığında işaret edilen yapay zeka, dayanıklılık ve güven konularının finans liderlerinin gündemindeki yerine ilişkin ayrıntılar, kaynak içeriğe erişim sağlandığında değerlendirilebilecektir. Bu aşamada haber metninin kendisine dair doğrulanabilir ek bilgi bulunmamaktadır.",
-  "kaynak": "globalgovfin",
-  "url": "https://www.globalgovernmentfinance.com/global-government-finance-summit-2026-ai-resilience-trust-finance-agendas/",
-  "kategori": "merkez-bankaciligi"
- },
- {
-  "baslik": "America's Shipping Ports Now Face Thousands of Cyberattacks Each Day",
+  "baslik": "How North Korea Built the World's Best Army of Hackers",
   "ozet": null,
   "haber_metni": null,
   "kaynak": "slashdot",
-  "url": "https://news.slashdot.org/story/26/11/22/2339252/americas-shipping-ports-now-face-thousands-of-cyberattacks-each-day?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "url": "https://it.slashdot.org/story/26/11/30/0757227/how-north-korea-built-the-worlds-best-army-of-hackers?utm_source=rss1.0mainlinkanon&utm_medium=feed",
   "kategori": "genel-bt"
  },
  {
-  "baslik": "OpenAI introduces ChatGPT Wallet to enable AI agents to make purchases - IBS Intelligence",
+  "baslik": "As AI Solves More Math Problems, Experts Wonder if AI Labs are Sitting on Cryptography-Related Findings",
+  "ozet": null,
+  "haber_metni": null,
+  "kaynak": "slashdot",
+  "url": "https://science.slashdot.org/story/26/11/29/0446218/as-ai-solves-more-math-problems-experts-wonder-if-ai-labs-are-sitting-on-cryptography-related-findings?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "kategori": "genel-bt"
+ },
+ {
+  "baslik": "Digital banking needs more than an AI upgrade - IBS Intelligence",
   "ozet": null,
   "haber_metni": null,
   "kaynak": "IBS Intelligence",
-  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSWxFaTZQRE5OZ1diM1ljeld6R2xDWTJCT2NJWEdXVU93ODIxS0Q3MzVpdWhUUENlenQ2bjF3OHBLUUZ0bzNoWmNuU0twQlgxcjllMFE3NlBjUi1Fa0NPZ3BQdVpOQndJbVo0ZWtvRGdEbk9Wc21CNXl1V2hTazFwTDRicGJRTERPX0hDX1RHVzk3MTQ2S0tJclJISlNTb1VENmtER00wR2loUkstWVE?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQT1R1QVNGREVzTXJ0eVJ6X0RtLUhVUFU0NGZlZVBGVlJwT2pPcFVjM0pIM2tmR2syZlZGOFBTbEFGZm44N0dvZ3lsYkJ0bF9xTTdmN3JVWHdfYjZCYzhMQ0F2dmt0Mm9rWTBnUF9Pbmo0bUI2dDEyazVhMTI3Z0d0M05oZ0V0RDNLNWc4?oc=5",
   "kategori": "merkez-bankaciligi"
  },
  {
-  "baslik": "StraitsX, OCBC and Standard Chartered Complete Proof of Concept for Tokenized Deposit Interoperability - PANews",
-  "ozet": null,
-  "haber_metni": null,
-  "kaynak": "PANews",
-  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBiN05oMDRUYmo1TnVfZmw4R3BpdTlzM1lQZmliOUF5aC1aa01tcnNIdnNZSVhFMW9NYUVGOHhCQnNOUnBzak01aXh0ZEg4NlJBVlg2U3dSblBMYzhHcUFUV19LRFNQUWNOdE9QR29ndkRYekRwT05UMlRCSkdJdVU?oc=5",
-  "kategori": "merkez-bankaciligi"
- },
- {
-  "baslik": "South Korea issues notice on proposed decree for AI data center act - MLex",
+  "baslik": "US FCC issues order authorizing SpaceX orbital data centers - MLex",
   "ozet": null,
   "haber_metni": null,
   "kaynak": "MLex",
-  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOeEUyOF96VFIzSkFIMHVUYzdyNUFsamxJN2h2N3RuVEdYOWh3UFdIakxrdlRaQW80OHNDVzB1cGxuNkstYXRMMFhveDd5aFc1X0lFQ1g0NUdWOWFlS1FGWDR3eUkyODBfLWdQWGxCX3JQMkplMkJkWG1telFGeXdaOElIREhDb19wbkhFSGxRUzZsMFFnOWJHMXc1TnB1Q2NUb3VzelQyb0Z0Tk5CZjFvRG0zU2pHb1h0X1U2VlJLS21jbFkyaE1hQjNSQUdTVVnSAVpBVV95cUxPdnlYWG90XzNWYVdWaWZ6N1E2UGUxUVpZNXN3aXN0ZzJmR3lBNmpzUzg0c0VkSktBRFFNZDdqQTRxTHJVM1BVZ0x0X1BCUDRyXzhVVTNOdGp4eXc?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNLW1XZnFuNlIyelcxV05FX1Zqdmh6UjBoVExzeUNBVjNPWkswbWVINC1GUm5lRWYxWHBYd2Y4SHFwd09VNWg4X0VFRFFGTkZxV1g1RTN4TnlqeDFWRnU1SWdmbkI0Y21naU5SenhfRmktQm5KY1FHQnVrcVBTOVFRemlUd0ZTTU1qRzRkNEtwT1o5N2dZNU1yRC1qcEVTNEs4aHZxcEZ1RzVMWlEtZncwbFN0WUxKSEtyTUZTWVU0X2xxMldw0gFaQVVfeXFMUGQ2dDhkeE5Na1BpU3FoNGpKNFZPT3VMNHJGYlBUVTlVRGdqeW96M25hOGs5eEtvdnRJVEhiQm9EbV9fYnI5R3V4am4yOThQQi1yc0NVWllOY3h3?oc=5",
   "kategori": "ai-governance"
  },
  {
-  "baslik": "AI leaders call on Congress to put more emphasis on cybersecurity - MLex",
+  "baslik": "AI agents raise cartel risks, New Zealand competition watchdog warns - MLex",
   "ozet": null,
   "haber_metni": null,
   "kaynak": "MLex",
-  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeXBPTHJmTEtxV1V1NllhZnIzWlBFTl9QV0JQcEhiWWdrbC1vYl9ZYnBCYnkxVGVUNXRQV3AxblJYNjBFRS15VXAySTV5bHdxbWVPTlhZc0h5SFo0eHV6NEU5N2pmNnFJN2Y0QmhYRzRHRkNibkZUWEdSQ3ViVVFvNkdBMTV4bnBUY2o4OUZCeE42dWsyMXRlN1dmYmVDSXdHTzZpcTRnLVozVUlI0gFaQVVfeXFMTjZYendlQWlqamE2ZkU4TXJ1RUtteHFJSDdEeW9pbmJlTGFzT21BbEJVSEh4VEcwUjJ0eWRHVnc0OUdKUzdoSTJWVmIwTzk5dVpGRnVCRXhPNzBB?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSnNXcTg5NVRsTFFsNFhOdjdZNGhmNTBVZGtLTUVzYkVSS01nU29jaFBoaUJscmhUZUNWcmRpSzBsckpWdjZ2X21VUkxYdlpSd3dBYTR1OV9yUTBFVTlIWmpaLXhyNWJoOHhLNzVOZDNXWlZ6ajJ0TmhqX3BfbnhodlBORVZkQkZtOXNtdGFCSm1jdkFmVlM3SlVFYjYyYzV0NWxLdG5xNkhWbjdEZG1F0gFaQVVfeXFMT3ZKbGh5azZpS09JR3lvU1lKTldTZndWWkpjUXRrcjJscUZtc3RJVzNReGp2NWNMVm5uMmh0RHN0WWVZdi1TWTUwNW03ZjV2R3I3NDdjNFJQWWFR?oc=5",
   "kategori": "ai-governance"
  },
  {
-  "baslik": "xAI, Calif. pressed by US appeals court over AI data-disclosure law - MLex",
-  "ozet": null,
-  "haber_metni": null,
-  "kaynak": "MLex",
-  "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNak1EV0hLTmJsYU8zTEV5bmhVOXp1SlBKX2NKTWUtU0VBcUxyclBhc1dZRko0V2RqOXFNT0tIdGdOb2xHTEljdHY3Q1FOenBKX3JGUzA4QmRJMHRaRWdMT3labElvVEJOMlpuVHZnYXh5YzNFSmtPOFZEZkotOWR3aW15NW1iRERlMXdTODVEMnpWS0hEc212RUFYcHZEdTYyVjRpVXJPUHNQRWlPMEdUdy03aFVuLXBzZ3dQQjBfN0tzYmY3TlhhREFTYjR0Rjd0Z0FkdWp1bHY5enNqM3ZOQg?oc=5",
-  "kategori": "ai-governance"
- },
- {
-  "baslik": "Credit risk at a crossroads: private credit transparency and the limits of AI - Risk.net",
-  "ozet": null,
-  "haber_metni": null,
-  "kaynak": "Risk.net",
-  "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQN2FyMnhtbVQzQ1RZRlZsdk5qSllWeE56TlZMVVY5SlRPQnJ5cjJUQm1RX0x2UVpaZVRRRGZzaURQN2ZmVEdEOVU3NnV6LTZzQnBscXptWlZhY1MtX2Y4QWF4eHBxeW9oX0RwZmt6WDJ4LXNJbXppUTdjODRtaExyeWRCNUEwWDNGRE9kN1hqVEp4MnRHdDF2M3E3YmU2bmVmZV8wRi05N2ZlcnBiOW1OTDYzZldBRHR3aHZZZzlTWHIyNnZubFJmU2M2cjBnWEJjel9z?oc=5",
-  "kategori": "siber-guvenlik"
- },
- {
-  "baslik": "Hackers Exploit Critical ASP.NET Anti-CSRF Library Flaw Allowing Unauthenticated RCE",
-  "ozet": null,
-  "haber_metni": null,
+  "baslik": "Yapay zeka destekli Android zararlısı 56 ülkede 182 bankanın uygulamasını hedef alıyor",
+  "ozet": "CloudSEK araştırmacıları, 56 ülke ve bölgede 182 bankayı ve 38 kripto para ile ödeme platformunu taklit edecek şekilde tasarlanan Godfather Tech adlı Android zararlısını açığa çıkardı. Zararlı, kurbanların SMS mesajlarını büyük dil modeline göndererek finansal durumlarını tahmin ediyor ve varlıklı hedefleri önceliklendiriyor. Bu özellik, yapay zeka destekli finansal profillemenin Android zararlılarında giderek yaygınlaştığını gösteriyor.",
+  "haber_metni": "Siber güvenlik şirketi CloudSEK, geliştirme dosyalarının bulunduğu açıkta kalmış bir klasörü inceleyerek Godfather Tech (教父科技) adlı Android bankacılık ve kripto para zararlısının ayrıntılarını açıkladı. Zararlı, 56 ülke ve bölgedeki 182 bankayı ve 38 kripto para ile ödeme platformunu taklit edecek şekilde tasarlandı. Hedef listesinde JPMorgan Chase, HSBC, Deutsche Bank ve Sberbank gibi bankalar ile Binance, Coinbase ve MetaMask gibi kripto platformları yer alıyor. Telegram üzerinden ticari bir ürün olarak pazarlanan araç; canlı ekran izleme ve uzaktan kontrol, kimlik bilgisi ve iki faktörlü doğrulama kodlarının çalınması, tuş kaydı, SMS üzerinden tek kullanımlık şifrelerin ele geçirilmesi ve bankaların yüz tanıma kontrollerini aşmak için canlılık videosu kaydı gibi yetenekler içeriyor. Dikkat çeken bir özellik olarak zararlı, kurbanın SMS mesajlarını büyük dil modeline göndererek finansal durumunu tahmin ediyor ve varlıklı hedefleri önceliklendiriyor.\n\nZararlının, 2026 Temmuz ayında ortaya çıkan Flying Eagle (飞鹰) adlı Android uygulama oluşturucu ve cihaz kontrol çerçevesi üzerine inşa edildiği değerlendiriliyor. Araca ait kaynak kodunun 2026 başında çalınmasının ardından Telegram kanalları üzerinden çok sayıda değiştirilmiş varyant ortaya çıktı. Zararlının dağıtımında yetişkin içerik, flört, yayın ve kumar temalarının yanı sıra Google Chrome, Google Play, UnionPay ve TradingView gibi marka tuzakları kullanıldı. CloudSEK analizine göre açıkta kalan çalışma alanında, tamamı Flying Eagle kod tabanına dayanan Panda V7 ve Mighty Eagle 2.0 gibi çok sayıda ilişkili Android aracı da tespit edildi.",
   "kaynak": "thehackernews",
-  "url": "https://thehackernews.com/2026/11/hackers-exploit-critical-aspnet-anti.html",
+  "url": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
   "kategori": "siber-guvenlik"
  },
  {
-  "baslik": "Hackers Exploited GL.iNet Cloud Flaw to Install Malware on Routers and KVM Devices",
-  "ozet": null,
-  "haber_metni": null,
-  "kaynak": "thehackernews",
-  "url": "https://thehackernews.com/2026/11/hackers-exploited-glinet-cloud-flaw-to.html",
-  "kategori": "siber-guvenlik"
- },
- {
-  "baslik": "AI-Assisted Cyberattacks Trigger Unauthorized Payments at Indian Banks and Fintech Firms",
-  "ozet": null,
-  "haber_metni": null,
-  "kaynak": "thehackernews",
-  "url": "https://thehackernews.com/2026/11/ai-assisted-cyberattacks-trigger.html",
-  "kategori": "siber-guvenlik"
- },
- {
-  "baslik": "OpenRouter Drops 3 Providers After Researchers Catch Months of Prompt Theft at AI Hosting Firms",
-  "ozet": null,
-  "haber_metni": null,
-  "kaynak": "thehackernews",
-  "url": "https://thehackernews.com/2026/11/openrouter-drops-3-providers-after.html",
-  "kategori": "siber-guvenlik"
- },
- {
-  "baslik": "Researchers Demonstrate Ghostscript Sandbox-Escape RCE via Crafted File Uploads in Popular Apps",
-  "ozet": null,
-  "haber_metni": null,
-  "kaynak": "thehackernews",
-  "url": "https://thehackernews.com/2026/11/researchers-demonstrate-ghostscript.html",
-  "kategori": "siber-guvenlik"
- },
- {
-  "baslik": "Araştırmacılar tek bir kötü amaçlı web sayfasıyla Meta Muse'un bulut sistemini ele geçirdi",
-  "ozet": "Güvenlik firması NebuSec, Meta'nın kişisel yapay zeka asistanı Muse'da, kötü amaçlı bir web sayfası aracılığıyla kullanıcının özel konuşmalarına ve kayıtlı hafızasına onay istemi gösterilmeden erişilebildiğini laboratuvar ortamında gösterdi. Zincirleme açıklarla kullanıcının bulut makinesinin tam kontrolü ele geçirildi; firma, tespit edilen tüm zafiyetlerin yayından önce Muse ekibince giderildiğini bildirdi.",
-  "haber_metni": "Güvenlik firması NebuSec, Meta'nın 8 Eylül'de kullanıma sunulan kişisel yapay zeka asistanı Muse'a yönelik bir laboratuvar gösteriminde, asistanın açtığı kötü amaçlı bir web sayfasının kullanıcının konuşma geçmişini ve kayıtlı hafızasını herhangi bir onay istemi göstermeden harici bir sunucuya aktarabildiğini ve değiştirebildiğini ortaya koydu. Araştırmacılar buradan ilerleyerek Muse'un PDF oluşturma gibi görevlerde kullandığı yerleşik tarayıcıdaki bir açığı bir Linux çekirdeği zafiyetiyle zincirledi ve kullanıcıya ait bulut makinesinin tam kontrolünü ele geçirdi. Bu erişim, Muse'un güvenlik tasarımında ajandan yalıtılması öngörülen kimlik bilgisi deposuna, kayıtlı dosyalara ve izleme katmanı Sentinel'e kadar uzandı. Saldırı tek bir makineyle sınırlı kaldı; araştırmacılar alttaki paylaşımlı sunucuya veya diğer kullanıcıların makinelerine geçmedi.\n\nMuse, ajanın saldırı altında olabileceği varsayımıyla tasarlanmış ve her kullanıcının asistanı ayrı bir bulut bilgisayarda çalışacak şekilde yapılandırılmıştı. Firmaya göre bu kontrollerin her biri tasarlandığı gibi çalıştı; buna rağmen saldırı zinciri baştan sona tamamlandı. NebuSec, bulguları Muse ekibine bildirdiğini ve tüm açıkların yayından önce kapatıldığını açıkladı. Meta ise düzeltmeleri kamuoyuna doğrulamadı ve çalışma hakkında görüş bildirmedi; raporda yamalar öncesinde herhangi bir kullanıcı verisine erişilip erişilmediğine dair bilgi yer almıyor. Söz konusu araştırma, yalnızca cihazdaki mevcut kötü amaçlı yazılımın asistanı ele geçirmesine imkân veren eylül ayındaki önceki Muse açığından farklı olarak, asistanın arkasındaki bulut sistemine sızılmasıyla ayrışıyor.",
-  "kaynak": "thehackernews",
-  "url": "https://thehackernews.com/2026/11/a-single-malicious-webpage-let.html",
-  "kategori": "siber-guvenlik"
- },
- {
-  "baslik": "GnuPG Warns Critical GPGME Flaw Could Expose App Data via Malicious OpenPGP Keys",
-  "ozet": null,
-  "haber_metni": null,
-  "kaynak": "thehackernews",
-  "url": "https://thehackernews.com/2026/11/gnupg-warns-critical-gpgme-flaw-could.html",
-  "kategori": "siber-guvenlik"
- },
- {
-  "baslik": "CISA, aktif istismar edilen dört kritik güvenlik açığını KEV kataloğuna ekledi",
-  "ozet": "ABD Siber Güvenlik ve Altyapı Güvenliği Ajansı (CISA), Apache Roller, Cisco Expressway, SAP NetWeaver ve VMware vCenter ürünlerini etkileyen dört güvenlik açığını, aktif istismar kanıtlarına dayanarak Bilinen İstismar Edilen Açıklar (KEV) kataloğuna ekledi. VMware vCenter açığının Çin bağlantılı olduğundan şüphelenilen bir siber casusluk grubu tarafından kullanıldığı değerlendiriliyor. Federal kurumlara açıkların 23 Kasım 2026'ya kadar kapatılması talimatı verildi.",
-  "haber_metni": "ABD Siber Güvenlik ve Altyapı Güvenliği Ajansı (CISA), aktif istismar edildiğine dair kanıtlar bulunduğunu belirterek dört güvenlik açığını KEV kataloğuna ekledi. Söz konusu açıklar; Apache Roller'da kimlik doğrulaması öncesinde XML-RPC uç noktası üzerinden uzaktan kod çalıştırılmasına imkân veren bir seri durumdan çıkarma açığı (CVE-2026-129448, CVSS 9.8), Cisco Expressway serisinde sabit kodlanmış kimlik bilgileri nedeniyle root yetkisiyle komut çalıştırılmasına yol açabilen bir açık (CVE-2026-76466, CVSS 9.8), SAP NetWeaver Enterprise Portal'da sunucu bilgilerinin ifşasına veya değiştirilmesine imkân veren bir enjeksiyon açığı (CVE-2025-42884, CVSS 6.5) ve VMware vCenter'da kimlik doğrulamasının atlatılmasını sağlayan bir açıktan (CVE-2026-123890, CVSS 9.8) oluşuyor.\n\nVMware vCenter açığının istismarı, Armory Castle (eski adıyla UNC5221) olarak izlenen ve Çin bağlantılı olduğundan şüphelenilen bir siber casusluk grubuyla ilişkilendirildi. Grubun bu açığı, BeyondTrust Remote Support'taki yamalanmış bir açıkla (CVE-2026-102764) birlikte kullanarak kalıcı erişim ve veri hırsızlığı amaçlı özel arka kapılar yerleştirdiği belirtiliyor. Cisco Expressway açığının ise kavram kanıtı istismar kodunun yayımlanmasının ardından bir Rus kuruluşuna sızmak için kullanıldığı F6 tarafından raporlandı; bu faaliyet herhangi bir tehdit aktörüne atfedilmedi. SAP açığının aktif istismarına ilişkin kamuya açık bir rapor henüz bulunmuyor. Federal Sivil Yürütme Organı kurumlarının, BOD 26-04 sayılı bağlayıcı direktif kapsamında dört açığı da 23 Kasım 2026'ya kadar yamalamaları istendi.",
-  "kaynak": "thehackernews",
-  "url": "https://thehackernews.com/2026/11/hackers-exploit-critical-vmware-cisco.html",
-  "kategori": "siber-guvenlik"
- },
- {
-  "baslik": "CISA flags critical Cisco RCE flaw as actively exploited in attacks",
-  "ozet": null,
-  "haber_metni": null,
-  "kaynak": "bleepingcomputer",
-  "url": "https://www.bleepingcomputer.com/news/security/cisa-flags-critical-cisco-expressway-rce-flaw-as-actively-exploited/",
-  "kategori": "siber-guvenlik"
- },
- {
-  "baslik": "Rackspace Spot breach let hackers access customer Kubernetes secrets",
-  "ozet": null,
-  "haber_metni": null,
-  "kaynak": "bleepingcomputer",
-  "url": "https://www.bleepingcomputer.com/news/security/rackspace-spot-breach-let-hackers-access-customer-kubernetes-secrets/",
-  "kategori": "siber-guvenlik"
- },
- {
-  "baslik": "Microsoft Entra Connect Health açığı kiracı verilerinin sızmasına yol açtı",
-  "ozet": "Microsoft, Entra Connect Health hizmetindeki bir güvenlik açığının istismar edilmesi sonucu yönetici e-posta adresleri ve kiracı yapılandırma bilgilerine yetkisiz erişim sağlandığını açıkladı. Şirket, 19 Kasım 2026'da sunucu tarafında düzeltme uyguladı ve etkilenen kuruluşları bilgilendirmeye başladı. Açık kapsamında parolalar, kimlik doğrulama belirteçleri veya geçerli kriptografik anahtarlar ifşa olmadı.",
-  "haber_metni": "Microsoft, şirket içi kimlik altyapısının izlenmesine imkân veren bulut tabanlı Entra Connect Health hizmetinin API'sinde tespit edilen bir güvenlik açığının istismar edildiğini ve saldırganların kiracı düzeyinde meta verilere yetkisiz salt okunur erişim sağladığını duyurdu. Şirketin açıklamasına göre açık 23 Temmuz'da ortaya çıktı, 9 Kasım 2026'da tespit edildi ve soruşturma 20 Kasım'da tamamlandı. İfşa olan bilgiler arasında kiracı teknik irtibat kişileri ile yönetici hesaplarına ait e-posta adresleri, kiracı kimlikleri, alan adları, ülke ve bölge bilgileri, Entra lisans kademeleri, dizin eşitleme durumu ve 2024 sonunda devre dışı bırakılan bir iç hizmete ait süresi dolmuş bir sertifika yer alıyor. Microsoft, kullanıcı parolaları, parola özetleri, kimlik doğrulama belirteçleri, geçerli kriptografik anahtarlar ve Active Directory topoloji bilgilerinin etkilenmediğini, yetkisiz yapılandırma değişikliği de tespit edilmediğini belirtti.\n\nŞirket, 19 Kasım'da sunucu tarafında düzeltme uygulayarak istismarın önüne geçtiğini ve müşteri tarafında ek bir yama veya işlem gerekmediğini bildirdi. Bununla birlikte kuruluşlara, ifşa olan yönetici e-posta adreslerini hedef alabilecek oltalama ve sosyal mühendislik saldırılarına karşı güvenlik ekiplerini uyarmaları, ayrıcalıklı hesaplarda oltalamaya dirençli çok faktörlü kimlik doğrulama kullanmaları, Connect Health yapılandırmalarını gözden geçirmeleri ve Entra denetim kayıtlarını incelemeleri önerildi. Microsoft, saldırının kim tarafından yapıldığını, kaç kiracının etkilendiğini ve saldırıların ne zaman başladığını açıklamadı; etkilenen müşterilerin Azure Service Health üzerinden bilgilendirildiğini doğruladı.",
-  "kaynak": "bleepingcomputer",
-  "url": "https://www.bleepingcomputer.com/news/security/microsoft-entra-connect-health-flaw-exploited-to-steal-tenant-data/",
-  "kategori": "siber-guvenlik"
- },
- {
-  "baslik": "Bell Canada says 'agentic' hacker stole enterprise customer data",
-  "ozet": null,
-  "haber_metni": null,
-  "kaynak": "bleepingcomputer",
-  "url": "https://www.bleepingcomputer.com/news/security/bell-canada-says-agentic-hacker-stole-enterprise-customer-data/",
-  "kategori": "siber-guvenlik"
- },
- {
-  "baslik": "European Commission Confirms AI-Assisted Cyberattack Disrupted Services",
+  "baslik": "In Other News: Tanker Cyberattacks, EU Quantum Act, New VirusTotal Capabilities",
   "ozet": null,
   "haber_metni": null,
   "kaynak": "securityweek",
-  "url": "https://www.securityweek.com/european-commission-confirms-ai-assisted-cyberattack-disrupted-services/",
+  "url": "https://www.securityweek.com/in-other-news-tanker-cyberattacks-eu-quantum-act-new-virustotal-capabilities/",
   "kategori": "siber-guvenlik"
  },
  {
-  "baslik": "US companies’ use of Chinese open weight AI draws rebuke from House chairmen",
+  "baslik": "UK’s long-awaited National Cyber Action Plan delayed until December",
   "ozet": null,
   "haber_metni": null,
   "kaynak": "therecord",
-  "url": "https://therecord.media/chinese-open-weight-AI-use-by-US-companies-house-investigation",
+  "url": "https://therecord.media/britain-delays-national-cyber-action-plan-again",
   "kategori": "siber-guvenlik"
  },
  {
-  "baslik": "NSA, PHP yamalarının yol açtığı iç ağ kesintisinin ardından normal operasyonlara döndü",
-  "ozet": "ABD Ulusal Güvenlik Ajansı (NSA), yaygın kullanılan programlama dili PHP'ye uygulanan yamaların iç iletişim ağı NSANet'i çökertmesinin ardından büyük ölçüde normal çalışma düzenine döndü. Yetkililer, üç gün süren kesintinin bir siber saldırıdan kaynaklanmadığını ve istihbarat operasyonlarını olumsuz etkilemediğini belirtti.",
-  "haber_metni": "ABD Ulusal Güvenlik Ajansı (NSA), çalışanların gizli bilgileri kurum içinde paylaşmasını sağlayan NSANet ağında üç gün süren kesintilerin ardından büyük ölçüde olağan çalışma düzenine döndü. Bir NSA sözcüsü kurumun 'normal koşullar altında' faaliyet gösterdiğini doğruladı. Bununla birlikte, çalışanlara yönelik cuma sabahı yayımlanan sesli mesaj kaydına göre kurum 'istisnalarla birlikte normal koşullarda' çalışıyor; bazı tesisler zorunlu olmayan personel için 'Turuncu Kod' uygulamasını sürdürüyor. Bu kapsamda söz konusu tesislerde açılışlar gecikmeli yapılıyor ve bazı çalışanların amirlerine bildirimde bulunması gerekiyor. Kesintiler, yaygın kullanılan programlama dili PHP'yi etkileyen bakım çalışmalarına bağlandı. Ulusal İstihbarat Direktörü Jay Clayton, hafta içinde verdiği bir televizyon röportajında yama işlemlerinin ardından bazı sistemlerin beklendiği gibi yeniden devreye girmediğini açıkladı.\n\nNSA Georgia tesisinde de iş yeri aksaklıkları yaşandı; ancak duruma hâkim iki kaynağa göre bu tesisteki Orta Doğu odaklı istihbarat operasyonları olumsuz etkilenmedi. Aynı kaynaklara göre kesintiler, Başkan Donald Trump'ın Çin ve Rusya liderleriyle görüştüğü Asya ziyaretine NSA'in sağladığı desteği de engellemedi. Yönetim yetkilileri, kurumdaki sorunların bir siber saldırı sonucu olmadığını ve son günlerde Microsoft ürünlerini, havayolu seyahatlerini ve çevrim içi bankacılık hizmetlerini etkileyen diğer bilişim sorunlarıyla bağlantılı bulunmadığını vurguladı.",
-  "kaynak": "therecord",
-  "url": "https://therecord.media/nsa-resumes-normal-operations-following-internal-disruptions",
-  "kategori": "siber-guvenlik"
- },
- {
-  "baslik": "phpAfterShell and Critical PHP RCE Vulnerabilities: Everything You Need To Know - wiz.io",
+  "baslik": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
   "ozet": null,
   "haber_metni": null,
-  "kaynak": "wiz.io",
-  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVnNlRlhFUlJ6VmcweG5MWkpTZ2I1aGY3S0pQeEhNZ2xlNXJNVVlNeUdSUVRPUi0xa2FGUW90d3E5ODhYZlgzQWZIWGxpRV9hOVExcG1zOVZpeDhRWkFYNGtObnA4X2s3Z19XTFFRSVlIeElsSTZCdUdKVjR2b09xNTVSN2J5WVJQbVlNTjBRVQ?oc=5",
+  "kaynak": "cisa-advisories",
+  "url": "https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog",
   "kategori": "siber-guvenlik"
  },
  {
-  "baslik": "Critical Apache Roller RCE Flaw Under Active Exploitation, No Authentication Required - The Hacker News",
+  "baslik": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+  "ozet": null,
+  "haber_metni": null,
+  "kaynak": "cisa-advisories",
+  "url": "https://www.cisa.gov/news-events/alerts/2026/11/25/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+  "kategori": "siber-guvenlik"
+ },
+ {
+  "baslik": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+  "ozet": null,
+  "haber_metni": null,
+  "kaynak": "cisa-advisories",
+  "url": "https://www.cisa.gov/news-events/alerts/2026/11/23/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+  "kategori": "siber-guvenlik"
+ },
+ {
+  "baslik": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+  "ozet": null,
+  "haber_metni": null,
+  "kaynak": "cisa-advisories",
+  "url": "https://www.cisa.gov/news-events/alerts/2026/11/20/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+  "kategori": "siber-guvenlik"
+ },
+ {
+  "baslik": "Drupal Warns of New Highly Critical Site Takeover Vulnerability Under Active Exploitation - The Hacker News",
   "ozet": null,
   "haber_metni": null,
   "kaynak": "The Hacker News",
-  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQc0xzTUVSWk5pdzY3ai1NcE5uOTdLTzV3aGtZUi1HSktPSmxTWThRamMwajd3S1N5c0VpZGVyalo2d0lLN0V4Mk5Id09sX3NnVVh4QWR5VWxPLW5rQXFzVUxYSl92cXNpVlVTX2hFMWM5N0FDM0VCVERXZjQtZU5IQnJ3?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBCWTlxUXYyVjU2M0VwTkM2R1VCQ1hWVVlvdm9qWEdrbHNXZE9LWTdUano2b3pSSDkxbmVPLWRncE9BUU85eXFWV3hDSkZoeml3WEowdG5VNm96TmRSekViVzJ4UDZXNDZWaXN5VHBjYWhuX21uWlYzOVRMaHplQ00?oc=5",
   "kategori": "siber-guvenlik"
  },
  {
-  "baslik": "PHP plagued by critical RCE vulnerabilities again as security patches released for all branches - Cybernews",
-  "ozet": null,
-  "haber_metni": null,
-  "kaynak": "Cybernews",
-  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQa2ZtYXVva1BFdEdxOTF5RGNnazJlZDNuVXVpTlZhY1ppaEYwTGJJZ2ZSTmFPVUI0Zk41Y1pTTW1fX290UG4wNTN3ZkNCQUlkNXhKcjZtTDRPMk4tY0dqMkl4SlM2NWhDeGVPMGRqdUh0TkoyS21ZLVcxY1g5dWg0ZEhKMThVZUhK?oc=5",
-  "kategori": "siber-guvenlik"
- },
- {
-  "baslik": "Critical Remote Code Execution Vulnerability in nginx Rated CVSS 9.2; Patched Version Released, Urgent Update Required - BigGo Finance",
-  "ozet": null,
-  "haber_metni": null,
-  "kaynak": "BigGo Finance",
-  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBRSzN6OGNkdTVLeHpSa3JMY0l6Vi1ucVlGVkF5V04xSDhiTVpmbmJlbmtYU19wWmxCMzZRcXRMMy1jN05ENnFKbmxpbFB2bEgtVFQ5ZTdIQkF5R1ZWTUtpaTZoRlRyUUs0QzQ0YURHcjVfZk1UWXc?oc=5",
-  "kategori": "siber-guvenlik"
- },
- {
-  "baslik": "PHP Releases Patches to Fix 18 Vulnerabilities - Infosecurity Magazine",
-  "ozet": null,
-  "haber_metni": null,
-  "kaynak": "Infosecurity Magazine",
-  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1rWVZyQU1WNXpPaDF4TkhjWkxZR0JCOV8zMGh2WFpIT2JqYlYySGNVb0twb2V0WVBVSmtwdTJhOXlTaXE0N18zMXlLbDdSZUZnYm9KNXE3Wm1GYU9jQTV2aU9oZ2NCdl9rUjlpY0JaQThsRHo3TWlENVZMRQ?oc=5",
-  "kategori": "siber-guvenlik"
- },
- {
-  "baslik": "BTCPay Server Issues Emergency Update Patching Five Nginx Security Flaws: 6 outlets compared - NewsCord",
-  "ozet": null,
-  "haber_metni": null,
-  "kaynak": "NewsCord",
-  "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNN2huWktIZEpDVm05cWtBcVNIQnliTC0zWVFuOTBaMlh1SDQ2TFVlVWRsNlJzZVk2YzBPSDh6NmVpNzYzNGZlRFJjZEsyaDZxWEwyUHI5cDdaTS1ubXRwY2RpYzNiN2E5RXp2WFpYLU9fTnhzSE5jQjNGVXh0cUYzMy1xX2s1bzdQaWxHbXNJLXFUTUoxYlZJaXV1b0x6V1hmYzZxUzYwVEUyMDVoaEZiZjFWSkVrNlpzSjk5eUZuOHVXQ2ZwRUlSV1h0bmJDVUxGMjFFZ0p4a3R6dnprY1cw?oc=5",
-  "kategori": "siber-guvenlik"
- },
- {
-  "baslik": "Patch now! CISA, Oracle, and experts recommend urgent action over critical Java 17 RCE vulnerability - Cyber Daily",
-  "ozet": null,
-  "haber_metni": null,
-  "kaynak": "Cyber Daily",
-  "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZ3pWVFFJTjl4SHVLS2xublV6TTZZSU91VDdUT1dtcElYWV92bEFIRk50M3BxeTdLb2w4bzBVSWM3blN6bUFsbjBtUlprZnc5MGlsTzZHaHNkUFNxaXc5ZHdENmVCYVVBWVhlS241WUZyV1d6YWZKbUhGOVJQNHdHQUkzaFlEbXRnbk1aWXVyUXZyY1FWWFBtTEN5SUVPVTJfb0Z0a25ielpVanl4ZlJWRGRuRGJPOTJHdkh0RmxYME9DUEpRUjMtUjgycEdqNjZNdXVlNjhSRDdZTm5KLXRpZA?oc=5",
-  "kategori": "siber-guvenlik"
- },
- {
-  "baslik": "CISA warns of ‘Java4Shell,’ an AI-found Java bug touching most of the Fortune 500 - The Record from Recorded Future News",
-  "ozet": null,
-  "haber_metni": null,
-  "kaynak": "The Record from Recorded Future News",
-  "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBIVE54WHdkdmRpak54Qy1zbWZCZE4yYVZkeTVJemJtckdmZEo4ajJSX005SFFRSXpXM2oyZlI1aUI3YWFkSHh1OHpNbzZRSEtYVXhJRGZlckg4RUhiTGdsWXN3?oc=5",
-  "kategori": "siber-guvenlik"
- },
- {
-  "baslik": "CISA Urges Immediate Patching of Java4Shell, a Critical Memory-Corruption Flaw in OpenJDK - Glitchwire",
-  "ozet": null,
-  "haber_metni": null,
-  "kaynak": "Glitchwire",
-  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNOXh4R215SHE0Zlg0T3p2WktYaU05SWhXTjBTQ181dnZmalFtaEtyWTREYngtYUZ3WklOX3ZDNFRUb3haR1BOWTlDOTlZZXltdjBvekZiNGxyV3hpSWRhamE0bDBkaV9QbHJiT1FwZXhsLWtwNnpDU04tRGlSVzkxdkJ0UEduc2Z1c3pPRDlVWTV2YnJ1RGdkdFg2ZEhvZXdrOXdCRExETjhfU21ncGc?oc=5",
-  "kategori": "siber-guvenlik"
- },
- {
-  "baslik": "Microsoft Outage Chaos Exposes The Risks Of Relying On One Cloud Provider - Forbes",
-  "ozet": null,
-  "haber_metni": null,
-  "kaynak": "Forbes",
-  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZnpIOFhXdzVxenFUYmF1anpLbmpPeEV6aVFQbTlrOHVKUTlaTjRLYXB1NXRXMTl5ZnRFRHFXYUxvYklOTnBoeUxQamM5aW44Sks0TWhkY1l6WFlkZGZsOGRSeHp1a2xoU3JhTVBOZFprVHVYbEtjLTBScTNZZEYwYW5vbTV3aTNJTW00N0R2aFpfLTg4Y0dNYUNXM2NnS0ZyakJXUmUtV3lHMVFiQ2JkWi1YbUJJWUx6SHA4?oc=5",
-  "kategori": "genel-bt"
- },
- {
-  "baslik": "OpenSSL’de Kritik Güvenlik Açığı Bulundu - ÇözümPark",
-  "ozet": null,
-  "haber_metni": null,
-  "kaynak": "ÇözümPark",
-  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE91ZW9lVnJ6R1VLeFcyNXBtckJBTWFTaUJWd29aeFNzbU5qN1ZFSVNvRnpxMWVPem1tbEhIM3J3dXozeEhHaHczbTlkb3AtR0dPNElhbzk1UU5fbTNvTDhvTlFpVmJxRV9DVUpZNFR6emtOTkhj?oc=5",
-  "kategori": "siber-guvenlik"
- },
- {
-  "baslik": "Windows 11’de Kritik Güvenlik Açığı: SignDrop Saldırganlara SYSTEM Yetkisi Verebiliyor - NuvemMag",
-  "ozet": null,
-  "haber_metni": null,
-  "kaynak": "NuvemMag",
-  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVm1fZThyZk1na3I3a05zSUNTaldIZV90NXFNUG5CX0ZrNE50Y204VUNyM2xjemY5Y05LQ0E2VFc3U1RRTl9xOXRLOVR5Y25BakRReFRtZldUYXFyem4wQUY0dzdjNHdFNXpKdUsyVXAzcHE4WGFRd2lVRUNMX0FXOWl0dkM0ZENOVThScnZLeFlYeUlxY3ZHRDZKVkNhRHQ5SzVsMWcyYVhsUQ?oc=5",
-  "kategori": "siber-guvenlik"
- },
- {
-  "baslik": "PHP’deki Kritik Güvenlik Açığı Sunucuları Hedef Hâline Getirdi - Donanım Günlüğü",
-  "ozet": null,
-  "haber_metni": null,
-  "kaynak": "Donanım Günlüğü",
-  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9vcEwybGltc0hPeWR4ODg4T1l5Zm1DZ3hvQXNDZmoxUFFXbjdLQl9EeFlBTXpCaHZCYmN3TnM5TzNiOEx2V2pkZmRwWkFFZkY1ZXo3cTV0a3Y3em53bU05T1pVcFByLV9qNmlET0ZTVTY3dWVNM1Z2bWlHOXhoNjg?oc=5",
-  "kategori": "siber-guvenlik"
- },
- {
-  "baslik": "GPGME'de kritik güvenlik açığı CVE-2026-129975, kötü amaçlı OpenPGP anahtarlarıyla tetikleniyor - Pasquale Pillitteri",
-  "ozet": null,
-  "haber_metni": null,
-  "kaynak": "Pasquale Pillitteri",
-  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUTMyV0FLcV95YjFqdFFTZTBXOGNfNmlWbG1uUWE1dnBVVWNIS3RLTXBsd2k5M2x0NmR3emZnVUduQmRkR1ZBdWR4cVVLcEVPUm9ETUZ6N19uVTAzWnJqYjQydmd1Yi1YbFQ2b3BiM0k0c24xOEZXX1JzdTNDenVOaXNIN1NnQlVwc2l4N1hqSVdRSGZMT0V4MGd6MXBNdFhCaFhZd053aE8wYnc?oc=5",
-  "kategori": "siber-guvenlik"
- },
- {
-  "baslik": "İngiliz Parlamentosu’ndan yapay zeka yasası çağrısı - TRT Haber",
-  "ozet": null,
-  "haber_metni": null,
-  "kaynak": "TRT Haber",
-  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMWMyUDBFdHhnMjB1V1lVbVU1X3lGd08wRnEzME1fZWFRbGdoVnkzOTNDZXpKWXlKNzJOMjJWc05wRnc1TENGdDlBSUJDT050U0pUbEtNUTFNa2xCQmNpdmJKRXB1V3JpbTdiVElKMURta3lGMVlCcDV1R2d4MTBkOXZVeURRdG02bEdpMk1MZk1CcGVhTUVCX1VqRHc2Nk1m?oc=5",
-  "kategori": "ai-governance"
- },
- {
-  "baslik": "Vietnam Merkez Bankası ve Kamu Güvenliği Bakanlığı, bankalardan siber saldırılara karşı müdahale kapasitelerini artırmalarını istedi. - Vietnam.vn",
-  "ozet": null,
-  "haber_metni": null,
-  "kaynak": "Vietnam.vn",
-  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNR1ZFSG9BdWxaM3RiZnFwTXZOam1DV3pwV1E1SEJFZFhfdGhhUGNCLXhUTlk4YWVyRVlFUlJZVzk2UU1najktXzJENXZOcHpfYXRHZmU3MktzajdmeGducmJQQm1JdjA3YThaUmN4T0hqZ1U0VkhsMFd1djRpaUVKQnpwcTZPZkRKT0UxektXdHhOTzM2MGFHTjZfNUxlS29rc3lSZjl1dE5KNGNxRWZYbHZLSTl1ckFC?oc=5",
-  "kategori": "siber-guvenlik"
- },
- {
-  "baslik": "IOSCO: Kuantum bilgisayarlar finansal şifrelemeyi beş yıl içinde kırabilir - Coinkolik",
-  "ozet": null,
-  "haber_metni": null,
-  "kaynak": "Coinkolik",
-  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOXF0UTBQZUFWWHZ3WTBiV1dZYXFRcnhRaExOTFRfc1lydW5xUW5neVRaN2ItV2Y0QlpFMjBEd0V2MmhpYl9WeUhuVXNEQV9mMndLeEVhWGgwdnNMQjg2ZXY0d0FEQ3E5NDgzbmcxU01TRHBtSUhlNEluRU5WU3NPZWtJWUJUM2dRXzNYMWpRZjBLandGQ1EtSzdkT210TlhBRHc?oc=5",
-  "kategori": "kuantum"
- },
- {
-  "baslik": "Kuantum bilgisayarlar finans sistemini tehdit ediyor: Tüm şifreler kırılabilir - Milliyet",
-  "ozet": null,
-  "haber_metni": null,
-  "kaynak": "Milliyet",
-  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPejlQeTF0cFZtTS1EbnVic29FY2tNS0xmcXI4ZGxOUlpwbkgyUXlRcW9td0ZhRzlINmFnOUtMUmUxd1p1eG9USnNsMVRrRkhHcTFhMjAwTW5fbE5vWFF2VlcyVTVyU2o3VXdfRlduc1JZX3JNSVJ0d2VRR0VZTUJpWFFRTUJ2SWRvOWI0VW9WbzRmTmN2X213QkV4a3ZOMzJETldjeVRoU21yVUp5RkJoa1prTTZ2UTlWX08wQ1hLODg?oc=5",
-  "kategori": "kuantum"
- },
- {
-  "baslik": "European Central Bank, Fed warn AI could threaten financial stability - Anadolu Ajansı",
-  "ozet": null,
-  "haber_metni": null,
-  "kaynak": "Anadolu Ajansı",
-  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZ2NNeEFQdmluVkFmMXIzbU16a3RTRXhMMmViallFR0U3cWdyd2J3UkpkVFZaRHpSVjJScGxlUGl1aWdCUmxZS1FkVmYzQkkyTE0zRHlkWFBfTnQ0ZFFwbDVZeFc5Q3daWjNkVnhpMjFVdVF2Nk5kS3JBZm1waGlUV01jd3N6Q19XLWN2dXFLSVlVVEZSdlJ6cmt2aWVCTERBSEV1clpDb2hRSWtuWHc?oc=5",
-  "kategori": "merkez-bankaciligi"
- },
- {
-  "baslik": "AI could transform the economy, but the Fed is struggling to predict how - WBFF",
-  "ozet": null,
-  "haber_metni": null,
-  "kaynak": "WBFF",
-  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbDlaX0l2MlUzSlBXbmNwSmEtdXpiUjZCbUZBVDdLUE90MlBJQU81VnBjaFRtdm9IcFlfMFhzMXhQQVlWQVpYQ2w1Y0RGZFViRHE5SVgxWlZqRllzQXN6cllqWC1vQ2stY0hPQW1mZHVMNGxTekxHSkl1WFE1UkloaWNOT2U5RUtBQTd0b2MxUV9qcXFCVU1mSHExbG5hSTN6c2d6T2RLRFNnRmMwT1NGMGE0NF8?oc=5",
-  "kategori": "merkez-bankaciligi"
- },
- {
-  "baslik": "MAS Warns AI Agents Could Move Money Faster, Raise Finance Risks - Bloomberg.com",
-  "ozet": null,
-  "haber_metni": null,
-  "kaynak": "Bloomberg.com",
-  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNM3phS3NuMW04a3d4cEVhNnVDM25naVJfNUUtR0w3a2M4WHpjUVhxMmt5MWtoMU9DUzZrdFc3RFU1TU15djdQV1I1R1RaQ1g2ZUJnM3BqX2RXbFg4WGdDYTdfUWxic0ltSVJRQjcwd0ZXV2ZpeWF2UXFTSm16Sm9Wdl9QWTZXU1RSMkQxdF9CTWNFWS0wbmRMMjBFMVF6RmUtV1IwdXlMcHctVTBkN3RCaHJvWE4?oc=5",
-  "kategori": "merkez-bankaciligi"
- },
- {
-  "baslik": "Why should a central bank take an interest in artificial intelligence? The example of the Banque de France - Banque de France",
-  "ozet": null,
-  "haber_metni": null,
-  "kaynak": "Banque de France",
-  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRk1lMXNrYnB4OFFBQUR3SHVadG4tSUExN2xDREl6eEN0UlkwMlZWNTVONzdSX0xQX0FqN2U2M0E5dldWbHROYk5QSGYtaTQ1Mmo4V3o4amw2dVB0aU9DVGFrdjdIQkctRHVSVTdGUkZySk9BaENkeU9RbWMzOEdVTEEyRjgtbnNwdnpyZTNhWFZwYlc5T3NZTGdnMTZ1ck84MnFRVFpMZzcwMG1VdG5YVHFaRFBYdDNxRHdBWmtvd20?oc=5",
-  "kategori": "merkez-bankaciligi"
- },
- {
-  "baslik": "Financial Stability Review, November 2026 - European Central Bank",
-  "ozet": null,
-  "haber_metni": null,
-  "kaynak": "European Central Bank",
-  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNM1k5cldKRUxEeDl2MmFyWk0xWVZ4ajFKUV90Si0ydVJTM1NtN3EzbF82dWM4Rjg0alF1Q3gwVjFMdm1keUtONkZDWHpQbzJ5TXp2WUJLS1AtZ3BjTzQ1UThYaUhFM1JWN2dpZC1IZEtkN1NTelJPek5vbVVkUXl5VHhMZnpWMWVWT1Jxb0lhMndvVXF2R1pCa3J0emRQMFBTTGI2WExBYzVBQQ?oc=5",
-  "kategori": "merkez-bankaciligi"
- },
- {
-  "baslik": "When the lights go out, how will Europeans access their money? - Chatham House",
-  "ozet": null,
-  "haber_metni": null,
-  "kaynak": "Chatham House",
-  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRUFBaGVuMGdsQnhTemoxXzlXcHFCX2lJLVByVGRSS1pFb08xT0Uzd0hNTGtpMEcyNEZEeEFtdHNaLTliTE53QVNHcHhTMnRXT2VRSTNtQUF2TFBnclpZYnd3TnRFMUhjX1NuWS1KWEV2TWtLQkFQMWZzMldsVTB5M29sZV84T3FPRFNXRHRyZzJDcFM1NmxmbQ?oc=5",
-  "kategori": "merkez-bankaciligi"
- },
- {
-  "baslik": "The CBDC that changes finance may be the one consumers never see - CoinGeek",
-  "ozet": null,
-  "haber_metni": null,
-  "kaynak": "CoinGeek",
-  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbXRmMWdDMTYxMGYyOW4xZ0FwN3ZreU1FNmNrT1ptWHRLc0NBTkczY3VoanNzZVM4VnJVQUdTVlFJUkZRTzRuVUtQN3RfVFYyMzFPdVdKdl9neEJGNE9oamZEa3p6Z0E3Z3R4eWRqNm9tTW1nMXd2NFRET0N2cnVSNjM5a1Y1MVNOUTg1YTVjOA?oc=5",
-  "kategori": "merkez-bankaciligi"
- },
- {
-  "baslik": "GSA says post-quantum work on PIV cards shows new encryption can work on old tech - CyberScoop",
-  "ozet": null,
-  "haber_metni": null,
-  "kaynak": "CyberScoop",
-  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9xWDlENFcwSkhrOEwxZDNoeG1PbTQ5X1FWVGU2a0dwNXFsMDZhZ2pvQ3ZFTTc0Zk80REd4TUNqakx5Z09LTnVuMmFVWUVqUEJ2TEM2M050X3N2RV9FX0QwQ1FyZUtjVERtdjg4cTF3?oc=5",
-  "kategori": "kuantum"
- },
- {
-  "baslik": "Operators hasten to meet post-quantum deadlines as Q-Day nears - Fierce Network",
-  "ozet": null,
-  "haber_metni": null,
-  "kaynak": "Fierce Network",
-  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOckR3NjZZZlhOUGttWnZ4UjhsMTVsY01vYXE0ajJQQzBhZ0N4V2RZZ1k4WEw5N1FVSHFocEd5MG1vdlo3YWZmMnRVTE5Ma2ZEdlBvczJrTTAxdEZCaE9tM3dNQUs4YzNicElXcTh5aHRncF94c3daU0M5emJjM2tfRmlLc2dOcXFPWXkzYmdDcnB2eEhlZEJ1OVEtUGFKNHJQQkxGZ1FlZUVqME54QjV6X25abmRESmxQd3VwYUZn?oc=5",
-  "kategori": "kuantum"
- },
- {
-  "baslik": "NEC and IBM Japan Demonstrate Hybrid QKD and Post-Quantum Cryptography TLS Proxy Architecture - Quantum Computing Report",
-  "ozet": null,
-  "haber_metni": null,
-  "kaynak": "Quantum Computing Report",
-  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQUERNUmJ1N3p2LXdFQ2FHXzZ0a3FfbFplTmt2VlhqVG81V1g0VlVFLVFENldidmFBenlLaW13ako4YlBoU0pBdFhVV0E5dnAtc1JWTG9UU2tfWGVQZFBoRV8talJ0MUp1LTlnclNBandzR0x1ODRFT3lsbUtYZVVQZGg0VFpjT2I3SEIzOFA0WTBXYVAyZ2ZTQ3lvSFZhcWpPZGU0TEtWdWdYdTVuU2pBTXdEX0tyMnNtU1g2SDI4cDl6MmplN2dIONIBzgFBVV95cUxNaTBwcFF0R3JYUDNHMWd4OGpwaHJITmt6Ry1vdlFEM3Vwb0xnd1VscEdieDc4emFXSEJFTmRZLWdXRFEzZDJOemlNRUg3eEliTDc4bTM4dVMxMk85dWgzdFg5VWpjUEpBMlVDMHBMN2ZfMjYxMm83RHRnWk5DTW1xLV9hYWIzckg4c1d2SVN0aEtob0N5X2tZbDh2Zzk0NWdmM3NlVDdiV2doWUp3NU1RRjdlakZXOVVrZzdyWTlNdlAwQ254c0ZoS2JKUV9mQQ?oc=5",
-  "kategori": "kuantum"
- },
- {
-  "baslik": "ATIS releases 5G playbook for post-quantum cryptography - Telecoms Tech News",
-  "ozet": null,
-  "haber_metni": null,
-  "kaynak": "Telecoms Tech News",
-  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRjNVVm5kMlE2eEZUSTExMFJyR3dQZmZZYms4dmNnSXFWMjE4RTlkdkYtQ2E0UWx1UnZueFhteUFpbHBDX2VHbFVNMi01cUxCdHBJLWdXN2RIRUZKSEdNTlpPT0toYzZzb2hubUxDWFZxX0E4WnhMeUNaX2ZWdWFmRFFoMmRmUnNDYWhhUmtLaFpWNUtUb3A0c3Rn?oc=5",
-  "kategori": "kuantum"
- },
- {
-  "baslik": "NIST Finalises Post-Quantum Cryptography Guidance as Agencies Struggle to Prepare - IT Security Guru",
-  "ozet": null,
-  "haber_metni": null,
-  "kaynak": "IT Security Guru",
-  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYXFfMUlFN2Y3UDNTLVlNaEFPcWJUczlkMVFuNlJlZXlVTGFrZXpIMGlPTUdfUGVVQUh4ZDVHYU5NcHJQeThKQ0M0ZGNfUkhpTkZXT0x1VVRhc19VeEtaanR5ZUlPWlNsbDhJRnhkNmxaeDhNZld4Z0ROYVFOcnVPQ2M4YUhvV3J0d0lHNV9ZR2ktZ2xSZUdQT043S0ZvcFZMaHBXQWtueTdnSGM3S2tOay1PbV9hSGJYT3NGWU1fb0hidw?oc=5",
-  "kategori": "kuantum"
- },
- {
-  "baslik": "AI is accelerating arrival of Q-Day - PwC",
-  "ozet": null,
-  "haber_metni": null,
-  "kaynak": "PwC",
-  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMXp0dEZlLUdjb0oxZjFsbGd4VmdOYWlIVkQ5R1dCR1hvNklQTUxJZ0FvT2NYV3AzZ1g3QzhVZ2VINTREd1ZiZURqSkJMQU9GTGd0MHRJd1JUZWMzb2ZWUTY5bW9CalF5cEFfbkZyVVpTa0ZaQzdJSGRPZnNZMlh2WGNxbEMtSjJXaVd6dVRTZ2xQNDc3SFFRVkN4WVBJZnd0cnRzNktpNDZpM3lwc0E?oc=5",
-  "kategori": "kuantum"
- },
- {
-  "baslik": "From principle to practice: Where AI regulation and standards are today - Elliptic",
-  "ozet": null,
-  "haber_metni": null,
-  "kaynak": "Elliptic",
-  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQOTJFRGRTM3JfcVhkaktGVEVIbHVISll3S2FDMFZOcFMxYnQ5VGoxNWo0ekNER0VMbnM4elloV2dRSmxWcXprV1I0RC1MbEFGeHc0bVJjMmNnQ2RURGk0QThHQlE1eXd0blEzM2pRRFpOWkFfQnFSNGpRSi1FaVh4aHItSmdXWk9KWUZaLU1XYlplVmkyb3BkazJmVjFlVFZEWHNpZW0tdw?oc=5",
-  "kategori": "ai-governance"
- },
- {
-  "baslik": "JPMorgan, Visa, Mastercard say third-party vendors targeted in cyberattack - Reuters",
-  "ozet": null,
-  "haber_metni": null,
-  "kaynak": "Reuters",
-  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQV1VHOTlUSTlCVmhEY0dIdi11T2tlc2xPMG16MHhDWkl0SnlBVFl0cHNiZlVPaEtNRERzYXJGa28yUG9DSVZobFBicGFwcXBUWG1icU1RSzYtRUpNV3V4YU1uNkVkNGtQN0tJOVpTMExic1VCMWIxMzhUZm5ISjN4eWJoRFBmSzhZM0x0YlJIRjBJYWJsNlF5WUMxN3NsUE9pWndFLVhTcG1saUE?oc=5",
-  "kategori": "siber-guvenlik"
- },
- {
-  "baslik": "Indonesia's Financial Sector Hit by 1.2 Million Cyberattack Attempts in 24 Hours - varindia",
-  "ozet": null,
-  "haber_metni": null,
-  "kaynak": "varindia",
-  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSmpncGRoYWoxZHIzY0ZuZURHVW43Q3lyRm5oYlJGbHZWTVM3Mm80ZGlhOUhEbmM4QUg2cnFYS01hWm9lQm1WSXcwdk9sUTZoOWVpRkFxbFZDNjNpcVYxaDk0ejRQajlSWVdfREFrS2hBa3dtdDd4SmZQUEFXUEI2Yll6aEJOcFZlWWdzeXdzeWFfSEZUYXF4cWx4R3pjQmtjaXE0REV2Um80TWoza0Yw?oc=5",
-  "kategori": "siber-guvenlik"
- },
- {
-  "baslik": "Cyberattack attempts surge against South Korean financial authorities - Chosunbiz",
-  "ozet": null,
-  "haber_metni": null,
-  "kaynak": "Chosunbiz",
-  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPeEFDNDdSbXZ3cDhIYmZOeVduYVFMbUs5bTBGV3FQNy0yR3hzdzJJY3o1SEhSX2cwYnk4RnhmRDlaNTFrX1oxd0s3emdUcEFSLTdVUEtlZEl1dVJqNlNWMVlJYUhVSDNRZEgzMkJ3MXBwdU9KcUlRTm5oUkd6WENTedIBlAFBVV95cUxQSW13SGcxOGtVeTliZERmTURwSjE4anFMWW5fQXFXS2RLMkVlb1dIdXp4ajF0MlJOVnFkdXpYcWhKSzFSZEdyaWYxSUtuMl9FVWQybGpQWFJkRjNidnBIUDhmd3BiSDNFNGg3Wmd1dFdWUXZvemlxNmp4dE9IQjVkMjZTU0piRHhFVE1NVnpWVmt1aWt4?oc=5",
-  "kategori": "siber-guvenlik"
- },
- {
-  "baslik": "ECB president ‘says AI cyber threats are significant concern’ - FStech",
-  "ozet": null,
-  "haber_metni": null,
-  "kaynak": "FStech",
-  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcDN5Y2stRHR3MTcySmNUZE80Mk9jQzlkWm9qY2M1WXBLcV9VNzJGUzg0clZfZWl4MlZtc2NpaGVoYm5nVmhGckFFdVoxeHJDSHBmbVBFLVoxdlZwZzhWNFdiNmNweVpmUnVsNTViYThXRGpHRGIzWWVhMEJWYy1ZOWtfS1BaQ2xJY3hya2NSemxnbTJ4UWhF?oc=5",
-  "kategori": "siber-guvenlik"
- },
- {
-  "baslik": "2027-2029 SSM Supervisory Priorities - kpmg.com",
-  "ozet": null,
-  "haber_metni": null,
-  "kaynak": "kpmg.com",
-  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWU80VUJwY2JuVGVwYWMwbW03Ulgyck8tWjlEQ1dtZ0lYeTdfU1cwNFZOdnkxeDQ3TXg1Vm5LRFVaVnY3cFU1NU5PN1hPREV2dzhIamc4TURQY3ltdUUyREdlX1NUUkp2SlQxQWUzaXh4LTlXdmRMWU1DLW1EQ1pGZGl2eDF1R0JDaWdvVU51QXZJM2NtQk9iWVdUWkkzSjNPVGxOMzlQdlN5dlFOZ2ZmcHRPSQ?oc=5",
-  "kategori": "is-surekliligi"
- },
- {
-  "baslik": "Effective practices: Cyber risk and resilience management relating to artificial intelligence (AI) - Bank of England",
-  "ozet": null,
-  "haber_metni": null,
-  "kaynak": "Bank of England",
-  "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOb1dlM1FHVFl4amt2Qk9nbTVMMERkVGFheXNVaGk2ajRFRVcxa21qaWJsLWdBd01YMVdoWlZvcFVEMmd0OXh4YnU2eVlUUUVNSFVWY09jNThrWEZxZ0lxNmlCaWR1V1dteFZpQmVXRGJfV3pKMkcxS09wTzktaHBjNEh2dXlQOGYxVFhkTHEwRGc0bk9ETXdQOUFQQ0VxOFJsRExLeGlfNWMtWTdBV3RQdTJFQ3oxbEg1NkJqa0F6WE91SXZwQzY0VXN5NjAwZmVhbDhUZzBPTGZCdnZuSklvclQtUTNVUUJva05UdjJzTkZHejBzV0REWnVZU0NUUmcxZUE?oc=5",
-  "kategori": "is-surekliligi"
- },
- {
-  "baslik": "Digital Fraud: Banks Cannot Win the Fight Alone - International Banker",
-  "ozet": null,
-  "haber_metni": null,
-  "kaynak": "International Banker",
-  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZzJaUVkxLTJCU1l6VS00ZG5jLWdBcUoyV05qWldIdWRqdHRlTllDUERkek43eGN3cGNqYk5KbzJqOUFRU190ZmFBc3hza3Jrb2NNSkFTTFlaWjVhUTVxa2Z6d1BEaWFJOFZEZEgyQ29QdFVHbkdZVGI5Vy1MYjhlX1hNRF85anNrdERYMTR6bWc?oc=5",
-  "kategori": "is-surekliligi"
- },
- {
-  "baslik": "Boris Vujčić: Risks and resilience in the euro area financial system",
-  "ozet": null,
-  "haber_metni": null,
-  "kaynak": "ecb-press",
-  "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261116~db374b56ab.en.html",
-  "kategori": "merkez-bankaciligi"
- },
- {
-  "baslik": "Payoneer scores preliminarily OCC approval for stablecoin bank",
-  "ozet": null,
-  "haber_metni": null,
-  "kaynak": "finextra",
-  "url": "https://www.finextra.com/newsarticle/48798/payoneer-scores-preliminarily-occ-approval-for-stablecoin-bank?utm_medium=rssfinextra&utm_source=finextrafeed",
-  "kategori": "merkez-bankaciligi"
- },
- {
-  "baslik": "CBI, Bancomat and Nexi  to build Italian digital euro infrastructure",
-  "ozet": null,
-  "haber_metni": null,
-  "kaynak": "finextra",
-  "url": "https://www.finextra.com/newsarticle/48792/cbi-bancomat-and-nexi--to-build-italian-digital-euro-infrastructure?utm_medium=rssfinextra&utm_source=finextrafeed",
-  "kategori": "merkez-bankaciligi"
- },
- {
-  "baslik": "Q.security Launches With $11.5 Million From Castle Island Ventures, New York Life Ventures and Coinbase Ventures",
-  "ozet": null,
-  "haber_metni": null,
-  "kaynak": "quantuminsider",
-  "url": "https://thequantuminsider.com/2026/11/23/q-security-launches-with-11-5-million-from-castle-island-ventures-new-york-life-ventures-and-coinbase-ventures/",
-  "kategori": "kuantum"
- },
- {
-  "baslik": "JPMorgan ve Hyundai Card, insan müdahalesi olmadan işlem yapan yapay zeka ajanlarını test etti",
-  "ozet": "JPMorgan'ın blokzincir birimi Kinexys ile Hyundai Card, bir yapay zeka ajanının doğrudan insan müdahalesi olmaksızın döviz işlemi gerçekleştirdiği ilk aşama testi tamamladı. Test, gerçek değer hareketi olmayan bir ortamda yürütüldü ve kurumsal hazine yönetiminde otonom ajanların kullanımına yönelik bir modeli doğruladı.",
-  "haber_metni": "JPMorgan Chase'in blokzincir iş birimi Kinexys, Güney Koreli Hyundai Card ile birlikte, bir yapay zeka ajanının doğrudan insan müdahalesi olmadan döviz işlemi yürüttüğü kavram kanıtlama testinin ilk aşamasını tamamladı. Gerçek değer hareketinin olmadığı bir test ortamında, dijital olarak imzalanmış bir yetki belgesi kapsamında Hyundai Card'ın yapay zeka ajanı, şirketin Frankfurt'taki Kinexys Blokzincir Mevduat Hesabındaki euro likiditesini yönetmekle görevlendirildi. Ajan, hesap bakiyesini izleyerek euro açığı tespit etti, sterlin-euro dönüşümü gerektiğine karar verdi ve kotasyon talep ederek Kinexys ile iletişime geçti. Kinexys tarafındaki yapay zeka ajanı, talep eden ajanın kimliğini ve yetkisini doğruladıktan, talebi yetki belgesi ve ilgili kontrollerle karşılaştırdıktan sonra işlemi otomatik olarak gerçekleştirdi; simüle edilmiş döviz işlemi kaydedildi. JPMorgan'a göre karar ve gerekçe verileri değiştirilemez bir denetim izinde saklandı.\n\nKinexys Insights küresel başkanı Wee Kee Toh, ajan tabanlı ticaretin yalnızca otonomiyle değil, güvenilir otonomiyle ölçekleneceğini belirtti. Toh, teknik kurulumun görece kolay olduğunu, asıl zorluğun gözetim ve iç güvenlik önlemlerini doğru kurgulamak olduğunu söyledi; ajanların önceden belirlenmiş işlem limitleriyle sınırlandırıldığını, örneğin 5 milyon dolar yetkisi olan bir ajanın daha büyük bir işlem yapamayacağını aktardı. Taraflar, birden fazla yapay zeka ajanının birlikte çalışacağı daha karmaşık bir aşamaya 2027'nin ilk yarısında başlamayı hedefliyor. Hyundai Card, iş birliğini araç içi ödemeler gibi yeni alanlara genişletmeyi planlıyor; teknolojinin piyasaya sunulması için ise henüz bir tarih belirlenmedi.",
-  "kaynak": "qz",
-  "url": "https://qz.com/jpmorgan-hyundai-card-ai-agents-payments-test-112326",
-  "kategori": "genel-bt"
- },
- {
-  "baslik": "Fed's Cook says central bank watching AI industry financing - Reuters",
-  "ozet": null,
-  "haber_metni": null,
-  "kaynak": "Reuters",
-  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRHI2aWRzcEgxVVM4TVNuQWFOMVpVZ2cwb19XUEo2ZlhhYjJQXzJlMXdZVFlRVFdicHlrYmoxRE9GZ1NZUFF0R09CeFZ4SV80dWh5M0YxUzFyUEVqMXJLUDBGR0Q5NEhNMkhDYWRRVHZMVWZYZ05UczcyT1hvMkdJLW5jSDZyQU9lUloza1hhQ2EzZWl1cldEaXdmUE50aWJZVGoxYmF3?oc=5",
-  "kategori": "merkez-bankaciligi"
- },
- {
-  "baslik": "The Fed's AI Bank Run Nightmare Is Suddenly Coming True - Forbes",
-  "ozet": null,
-  "haber_metni": null,
-  "kaynak": "Forbes",
-  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaEYtNXJQTHA2X1hMTWFtNDlpclc4d24zUThtYzI2OTFZcWlDX3YyUUtmdk1WXzNEdGxRbEhTT2Rfcm5LN015a1Nuc0JZMXdvcm5GVzVFWEJvQXNZY3Q0S21OaWlnbFZUSUJ4MWJNRnpzM1FfWjRjOTlOcGQ3Y2xCcEtVbElvS3RfeFlhVmVnb1RvR1hhcWRNVlBGd2RqZmVpTlItS193?oc=5",
-  "kategori": "yapay-zeka"
- },
- {
-  "baslik": "Firms, not tech, set pace of AI adoption, economists tell Warsh - Central Banking",
-  "ozet": null,
-  "haber_metni": null,
-  "kaynak": "Central Banking",
-  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNLVlvNFRMRXMzRlB2R0E3Q05GRWFpay1VM0x4OXI5Q2dTWUxiaUdtRnpDNjJyYlppLVJnNWRIdXp0eXdBTnZCdnpYOTBrZDRDY2tGb1huQ1UwbEprOWVhY19XMk1sejFCZjR2a2FuaXdaM3FwUWhadkdpZ0otaXhFZS0yUGJ6LS1QOUg1bVpiQ2NqWjdZWmlDX1VsbVlaenFyNkhqOC1fV3pKbEFJSjVMRTBZU0Nhb0VlSFZTTDVoRVc?oc=5",
-  "kategori": "merkez-bankaciligi"
- },
- {
-  "baslik": "GUIDE ON THE TOKENISATION OF BANK DEPOSITS - Monetary Authority of Singapore",
-  "ozet": null,
-  "haber_metni": null,
-  "kaynak": "Monetary Authority of Singapore",
-  "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPc0JwSktGcEg0MVhPd0lqbXNrZHplUEk4aC0zMU9WVGF0VDdSdTNLQmJwWmVVamd4UlU4Yzk4Wk9LVTlTek82Y2JLWTV1OEd1SzZRRUFBMDBHTWQ4UU9oWUpxWV9qbXhJTmJBVTZabFdyUHNOM055SVRJeE14dFV5aG5mcE1JN3lkOHVEQ3NvRFJpM3YweldmNnY1MEczVFNMNVRDRTNfU0JFRnl0d3g0UmpSend2WlB3ZlNaSDNqX2FqbVBCTFpVQTZnMC1pbDBfMVlDM1RtUFdUSlRwZk9fZFJ6MXhjVWd2MGR4VDJydmpEM3dwUWpoZ214cnhvYTRLR0lzd2V1NGxIQQ?oc=5",
-  "kategori": "merkez-bankaciligi"
- },
- {
-  "baslik": "Entegre CV-QKD sistemi 100 kilometrede 29,3 kbps anahtar hızına ulaştı",
-  "ozet": "Shanghai Jiao Tong Üniversitesi araştırmacıları, tümüyle çip üzerinde entegre edilmiş sürekli değişkenli kuantum anahtar dağıtımı (CV-QKD) sistemiyle 100 kilometrelik fiber hat üzerinde 29,3 kbps anahtar hızına ulaştı. Sonuç, çip tabanlı kuantum iletişiminde hem mesafe hem de anahtar hızı açısından yeni bir referans noktası oluşturuyor ve güvenli uzun mesafeli kuantum ağlarının pratikte uygulanabilirliği açısından önem taşıyor.",
-  "haber_metni": "Shanghai Jiao Tong Üniversitesi araştırmacıları, silikon verici ve alıcılar içeren tümüyle entegre bir sürekli değişkenli kuantum anahtar dağıtımı (CV-QKD) sistemiyle 100 kilometrelik fiber bağlantı üzerinde 29,3 kbps'lik birleştirilebilir (composable) gizli anahtar hızı elde etti. Önceki CV-QKD uygulamalarının çoğunlukla ayrık ve hacimli bileşenlere dayanmasına karşılık, bu sistemde çip üzerindeki lazerler, vericiler ve alıcılar tek bir platformda birleştirildi. Sistemin performansı, ölçülen kanal istatistikleri ve kalibre edilmiş alıcı parametrelerinin dahil edildiği 140 milyar sembollük bir veri bloğu üzerinden doğrulandı. Platform, 125 kilometrede sonlu boyut analizi altında 12,9 kbps, 150 kilometrede ise asimptotik analiz altında 9,17 kbps anahtar hızı üretti; bu değerler entegre CV-QKD için bildirilen en uzun erişim mesafelerini oluşturuyor.\n\nSistemin kalbinde, ticari bir dağıtılmış geri beslemeli (DFB) kazanç çipini düşük kayıplı silikon nitrür geri besleme devresiyle birleştiren hibrit III-V/Si₃N₄ entegre lazerler yer alıyor. Bu lazerler, 25 ile 150 kilometre arasındaki fiber hatlarda yerel lokal osilatör (LLO) ile çalışmayı mümkün kıldı. Uzun mesafelerde faz kilidini korumak için kullanılan Bayesçi makine öğrenmesi algoritması, geleneksel faz takip yöntemlerinden ve alışılmış Kalman filtrelerinden tutarlı biçimde daha iyi performans gösterdi. Araştırmacılara göre bu çalışma, oda sıcaklığında çalışan, çip üzerinde entegrasyon ve kanıtlanabilir güvenliği bir araya getirerek pratik ve ölçeklenebilir kuantum ağlarına yönelik bir adım niteliği taşıyor.",
-  "kaynak": "quantumzeitgeist",
-  "url": "https://quantumzeitgeist.com/shanghai-jiao-integrated-cv-qkd-29-3kbps/",
-  "kategori": "kuantum"
- },
- {
-  "baslik": "AI Agent detection to strengthen digital trust in banking - IBS Intelligence",
-  "ozet": null,
-  "haber_metni": null,
-  "kaynak": "IBS Intelligence",
-  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQTVDalQtS0I3QUpPWC1aZnNLeEdGOWYxT3hObGFNSTR6Wl9XYk0wZDBhTXJiRXFRTTBFbldpTmxFT0hKSjllVGZQRTVGNFFsY2ZiOGUzaGhDRHRCeGtYTmY1dU1EUVhlTWJGTVQ1VUxYcnFrSzUtdWtSYUhiQUQtNW5ucWVvdTFQazE4Y3kzZkM3UU5MQy1jcE1MbnY?oc=5",
-  "kategori": "merkez-bankaciligi"
- },
- {
-  "baslik": "Chainalysis: Suspected Chinese users bypass US AI model export controls via crypto payments - PANews",
-  "ozet": null,
-  "haber_metni": null,
-  "kaynak": "PANews",
-  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5JcDV4X1NYMGVBc1k1dTJhRENrZDlFd08tSTgxRDBZNnlGVlZvS0ozNFlHRjVRVTExN3ZxR1NYT0E4X0N6bHp2T0F4Y0R4cGpMekZ0TlZRenhLX0JGMWdvN3paT295My1VdzRISjQyRTdvTGhSdXVRSjhwMDNob2s?oc=5",
-  "kategori": "merkez-bankaciligi"
- },
- {
-  "baslik": "ECB finds cyber and ICT weaknesses at most EU banks as AI threats loom - Risk.net",
-  "ozet": null,
-  "haber_metni": null,
-  "kaynak": "Risk.net",
-  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeExCeV9uZWpzXzQ5NzZCdW4xRzZkMFJfRWdQSDdkdEJycXFpcUdhcWZMN2pYZmttcFZJaEZzOTVWb3JueEtKTklJYVVhYzBSWlpPQUZ5ZG9sbFRTQVlpcmpjUklxVEN0bUhiVGdfSGQwRTZ5VnZ0cU5yQlhHWlVoVm1lSkx1ZzNTTWpuMHQyVXBoLTkzOWhZMFl2QlZ0elZEajI4cHRfMTNGWVhvZHV4NjN3?oc=5",
-  "kategori": "siber-guvenlik"
- },
- {
-  "baslik": "⚡ Weekly Recap: VMware 0-Day, Java4Shell, NGINX2Root, Ruby2Shell, and a Whole Lot of Shell Trouble",
-  "ozet": null,
-  "haber_metni": null,
-  "kaynak": "thehackernews",
-  "url": "https://thehackernews.com/2026/11/weekly-recap-vmware-0-day-java4shell.html",
-  "kategori": "siber-guvenlik"
- },
- {
-  "baslik": "AI Agents Are Creating a Shared Responsibility Gap",
-  "ozet": null,
-  "haber_metni": null,
-  "kaynak": "bleepingcomputer",
-  "url": "https://www.bleepingcomputer.com/news/security/ai-agents-are-creating-a-shared-responsibility-gap/",
-  "kategori": "siber-guvenlik"
- },
- {
-  "baslik": "Azure Flaw Exploited to Target Secrets at Norwegian Energy Firms",
-  "ozet": null,
-  "haber_metni": null,
-  "kaynak": "securityweek",
-  "url": "https://www.securityweek.com/azure-flaw-exploited-to-target-secrets-at-norwegian-energy-firms/",
-  "kategori": "siber-guvenlik"
- },
- {
-  "baslik": "PHP, uzaktan kod yürütmeye yol açabilen kritik phpAfterShell açığını yamaladı",
-  "ozet": "PHP, oturum dosyası yazma işlemindeki bir hatadan kaynaklanan ve uzaktan kod yürütmeye imkân verebilen CVE-2026-126714 kodlu kritik açığı 19 Kasım'da giderdi. Siber güvenlik firması Depthfirst tarafından phpAfterShell olarak adlandırılan açık, daha önceki PHP2Shell zafiyetiyle aynı temel soruna dayanıyor. CVSS puanı 9,2 olan açık için henüz aktif istismar raporu bulunmuyor.",
-  "haber_metni": "PHP, siber güvenlik firması Depthfirst tarafından phpAfterShell olarak adlandırılan ve CVE-2026-126714 koduyla izlenen kritik önem düzeyindeki açığı 19 Kasım'da diğer altı kritik sorunla birlikte giderdi. CVSS puanı 9,2 olan açık, oturum dosyasına yazılan veriyi kontrol edebilen ve oturum yazma işlemini kesintiye uğratabilen bir saldırganın nesne seri dışı bırakma (deserialization) işlemini tetikleyerek uzaktan kod yürütmesine olanak tanıyabiliyor. Sorunun kaynağı, PHP'nin oturum dosyasını önce boşaltmadan baştan itibaren üzerine yazması; işlem yarıda kesildiğinde dosyada yeni oturum verisinin ardından eski oturumdan kalan parçalar bulunuyor ve sonraki bir oturum işlemi bu karışık içeriği geçerli sunucu tarafı durumu olarak işliyor.\n\nDepthfirst'e göre açık, kimlik doğrulaması gerektirmeyen çok parçalı isteklerin ayrıştırılması sırasında ortaya çıkan PHP2Shell zafiyetiyle ilişkili; PHP o dönemde bellekte oluşturulabilecek nesnelere kısıtlama getirmiş ancak dosya güncelleme davranışını değiştirmemişti. Açığın başarıyla istismar edilmesi için varsayılan oturum depolamasının etkin olması, bir istismar yolu bulunması, PHP sürecinin yazma işlemi sırasında durması, bozulmuş dosya üzerinde session_start() çağrılması ve seri dışı bırakmadan kod yürütmeye giden bir yol gibi koşulların sağlanması gerekiyor. Yamalar PHP 8.6.0, 8.5.13, 8.4.28, 8.3.37 ve 8.2.36 sürümlerinde yayımlandı; açığın sahada istismarına ilişkin herhangi bir rapor bulunmuyor.",
-  "kaynak": "securityweek",
-  "url": "https://www.securityweek.com/phpaftershell-vulnerability-revives-php2shells-attack-path/",
-  "kategori": "siber-guvenlik"
- },
- {
-  "baslik": "SAP NetWeaver, Cisco Expressway Flaws Exploited in Attacks",
-  "ozet": null,
-  "haber_metni": null,
-  "kaynak": "securityweek",
-  "url": "https://www.securityweek.com/sap-netweaver-cisco-expressway-flaws-exploited-in-attacks/",
-  "kategori": "siber-guvenlik"
- },
- {
-  "baslik": "Norveçli enerji şirketleri Equinor ve Skagerak Energi, Microsoft Azure açığı üzerinden saldırıya uğradı",
-  "ozet": "Norveç Ulusal Güvenlik Otoritesi (NSM), saldırganların Microsoft Azure API Management hizmetindeki bir güvenlik açığını kullanarak erişim belirteçleri ve hassas bilgileri hedef aldığını açıkladı. Avrupa'nın en büyük doğal gaz tedarikçilerinden Equinor ile elektrik üreticisi Skagerak Energi etkilenen kuruluşlar arasında yer alıyor. Açığın birden fazla sektörde, Norveç içinde ve dışında kuruluşları etkilediği bildirildi.",
-  "haber_metni": "Norveç Ulusal Güvenlik Otoritesi (NSM), kimliği belirlenemeyen bir tehdit aktörünün Microsoft Azure API Management (APIM) hizmetindeki bir güvenlik açığını kullanarak platformda saklanan erişim belirteçlerini ve diğer hassas bilgileri hedef aldığını duyurdu. Etkilenen kuruluşlar arasında, geçen hafta siber saldırı bildiren Norveçli enerji şirketleri Equinor ve Skagerak Energi bulunuyor. Açığı ilk tespit eden Norveç enerji sektörü oldu; Equinor sorunun belirlenmesinde ve yetkililerin bilgilendirilmesinde önemli rol oynadı. Equinor, saldırıyı salı günü tespit ettiğini ancak cuma gününe kadar tam olarak kontrol altına alamadığını açıkladı. Olay bazı iç hizmetleri aksattı; petrol ve doğal gaz üretimi normal şekilde sürdü. Şirket, verilerin çalındığına veya değiştirildiğine dair bir bulgu olmadığını bildirdi. Skagerak Energi de faaliyetlerinin ve elektrik üretiminin etkilenmediğini açıkladı.\n\nMicrosoft, müşterilerine gönderildiği bildirilen bir güvenlik duyurusunda, APIM'in eski 'Classic' katmanlarını etkileyen sorunu 18 Kasım'da tespit ettiğini ve ertesi gün erişim yolunu kapattığını belirtti. Şirkete göre sorun, güvenlik tavsiyelerine uymayan veya hassas verileri Azure Key Vault yerine doğrudan APIM'de saklayan müşterileri etkiledi; yeni APIM sürümleri etkilenmedi. NSM, açığın ne ölçüde istismar edildiğinin belirsiz olduğunu, ancak Norveçli kuruluşlarda hizmet kesintisine yol açan bir ihlal kanıtı bulunmadığını bildirdi. Kurum, açık artık kamuoyunca bilindiğinden daha fazla saldırganın istismar girişiminde bulunabileceği uyarısında bulunarak APIM kullanan kuruluşları önlem almaya çağırdı ve ulusal siber risk seviyesinin yüksek olduğunu vurguladı.",
-  "kaynak": "therecord",
-  "url": "https://therecord.media/norway-microsoft-cyberattack-equinor",
-  "kategori": "siber-guvenlik"
- },
- {
-  "baslik": "VMware vCenter: Critical Zero-Day Vulnerability Actively - igor´sLAB",
-  "ozet": null,
-  "haber_metni": null,
-  "kaynak": "igor´sLAB",
-  "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQQzkxR2tfQmFBUDYyaE4tWnRtXzYtaUl5akZDY2dtR1pndHBlOVNPM0tnN2lBYnVwQm9YdEd2amlteV9fMlNVenA4bl9fSGNZOUtlN3ZPTEQ4TEVYU0g0YlVCWXhpck9fRFoyeDdaNHdKa0NWU2lZTkZocWZQMWJUVFIycDZjN2MzQ19BRjlsUXQ3QVozbHdKTGZJX1ZsMklveG16Tnk0YlRlS3pwNlBpUHZRdTlNSTQ2YTNicGpVY2tRR0xuMjFLcTRSTnJvRUxiblBNc2NZb1REUVA3dUthQlBRa05TVkk?oc=5",
-  "kategori": "siber-guvenlik"
- },
- {
-  "baslik": "Critical Drupal vulnerability allows attackers to take over sites via the installer - Techzine Global",
+  "baslik": "Microsoft patches actively exploited vulnerability in Azure API Management - Techzine Global",
   "ozet": null,
   "haber_metni": null,
   "kaynak": "Techzine Global",
-  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcEdUY3BEa1F5UDBWWW5GelZUWFhlS2VmRnUzSmp1ZFE0ck9XOHcwZk9MRGhORWhXLUVCeUt0MXRRSDIwSEh0RzZ5eWd1Qi1zLS1DWkc2NmdWd0lHcmNaOUw4Wl9qd2pGN0tLYWFKUGU0clltZVBuVUNZU2tBejRyZExTMlhQcnQwWHI0dm1pR0F0akxrUE1jVFFnbUpGcDNLVm5KUjcxTDlHVE1waWRlUTNsbU9QYVRsQm0xTDI0WlJTQjhueUFNaw?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMEpVeGFZcWR5eGFYemJxRUhUakswY2JUdjhLVEVBd1hLWTBpaXdJMGt1MTVyckVVcW5SQWJuTHhvamNpdVowRHcweTFxVUcyc2VXaC01dDJJakRuZnBCdTd3ZTEwS3pCWFZwNWprZW4wLVZqMzh6Unh4SlE2V0k1b2x6Um50emZPYl93N1ZwTFlJbFFJYi1pZHlWTlFvbzQ4ak5OaUVUWENqa3pJekRLd2RzbVEzNmpxQ2hZUQ?oc=5",
   "kategori": "siber-guvenlik"
  },
  {
-  "baslik": "F5 releases emergency patches for critical BIG-IP RCE flaws - BleepingComputer",
+  "baslik": "ACN, VMware ESX ve vCenter'da 23 güvenlik açığı tespit etti, 4'ü kritik ve internette bir PoC mevcut - Meteora Web",
   "ozet": null,
   "haber_metni": null,
-  "kaynak": "BleepingComputer",
-  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSkh5MUtFSTlScV9YZ0hkWDZPMkVkLUpYTzFzeUo5N09pMkZvSjNrak42S09UM1I3cGYxd3dPZVFrN25FX1NPdDFlSWVZMTVCbkkwNk15ckwzMmhnQXhnaVV5Nk5FS1JZSjd5LS03dDA4a3RyWmZLeHNjalIwYktmSzdYM3NNLVVWVEhXMFJSN052aWtuLWJWYzM1Q2k4TGV1NExQWGlMNGFPa1nSAbABQVVfeXFMUE9WY0VRblpuVHdHZ2NRZHZFRDNmYkt1Q0dBU29UUFlOR1FPWFdsOTNOZEk5SXJ0cDJMWS1BazhGSUEwZ1NQclVQS2FVenhfZDdtLV92bXI3LVVERlUyTU1wc3dvQTEyVHJtRko3S3A1UkVpMjl0ME9mM05RMEM4clNmWUdsbU5XemI5czhPNkV2MUhHaXR0ME9nejk0dTE5dUtfajZ1STZ0ZmhVbEk5cDI?oc=5",
+  "kaynak": "Meteora Web",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaVFBZC1XSGtpMHNlVU4zbUVlVGZKcmQ1R1ZmZ2FvdFJONDFpQ1BlODd1RFZfbGJWeklPdS1PMDdXQ1Q5dTVrTklwcGgyU1ktc3R0Z190ZW9YXzBTMGo1RW5CYlpyUldjR0hvZ3ZuQ1FYZmxqbGgzSTBnN3hTYWRMLXV5VWhsVXVKYWlnbUY3ejc?oc=5",
   "kategori": "siber-guvenlik"
  },
  {
-  "baslik": "FBI warns hackers weaponizing ARTEX AI framework to automate attacks on energy, manufacturing, telecom - Industrial Cyber",
+  "baslik": "BİK'ten resmi ilan ücretleri, yapay zeka içerikleri ve trafik kriterlerine düzenleme - Habertürk",
   "ozet": null,
   "haber_metni": null,
-  "kaynak": "Industrial Cyber",
-  "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPTVJWX0dmMTJScDVMTFpLOUx2ZDRaUldIYzM0NllCV3lfNjI5NVctZ1hVbVNPRHNFeDN0VW1jZ01uYVBUUWVDd3oxcVVNNGk0UElOUzd2bW53dVQzLXhoX0pnam1OTFNtTjlreVVqa2NyUTFNMTBRNktlbDF6eUJ3czF4N2xTd3I0ck5KSWlLdlhaMGc0aTg5MFZtQ3VacU9xa3M2bVhDQUZJUjNESjZqUVBUVUk3a29MUU5GSVk0cFQzMnViaGczcnR1V3ozYlZaN0tpUGQ1VHAtRFgwZkZ2dW9KZlY3UkRS?oc=5",
-  "kategori": "siber-guvenlik"
- },
- {
-  "baslik": "Güney Kore, NGINX sunucu yazılımında beş kritik güvenlik açığı keşfetti. - Vietnam.vn",
-  "ozet": null,
-  "haber_metni": null,
-  "kaynak": "Vietnam.vn",
-  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTkJlT1JKNjd6X1BnTmZuQXlDcmFQNlhGMlBvS3hGOU5tM0VQMUtTLXJuTnZYcWlzQmZsd2NrdWNVcUo4dnRMdWRoemhqRWtrU2JwZGhPS3ZsR3VkVFA3TS1MTS14NjRtYkVkLUZBOEVHRjlPWE9kM3ltalZWS185ZnRHQ2RucVlEMTl0X2xtamNnbmZWNlZsUmM1Uko?oc=5",
-  "kategori": "siber-guvenlik"
- },
- {
-  "baslik": "ABD, gelişmiş yapay zeka çiplerine yönelik düzenleme yayınladı - Cumhuriyet",
-  "ozet": null,
-  "haber_metni": null,
-  "kaynak": "Cumhuriyet",
-  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWURXOXRYOHdTWTU5X1ByajZZdVVhY1BTWG5WdldTSVNTRVVqSEZ2WlFzZDRGd29nM0Q4dWZoMlVCR3JrNDdaeXBZc1NXOVluZ2JqaVk2NU94Ui0tV3VWQVVTRFpVRFd2Q0xpVjVKY3NSNXJ5U1pLaHhfeVhaaFhWXzBVSHFjRkctUFpxbU5FOXAxa1J1UnIzTUVYRWZmVFJ4ZjRrTXBCdUFVSldydHhqcERjTG04QQ?oc=5",
+  "kaynak": "Habertürk",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTG1MbjlJUlo1TDZkcW9mSjdISS0tUXVPNjJGYmJOMEhRc1BtUWVCVVVlQjNDWnRXaXhXSFMtQ0pMVnhhLVdsWEhXbk5hNXBfRlc3NV9ReHZXLU1rQU9PaXNZOGhyaGMtRlV4bUFCUmhXUjNkZVRnbDFDVTJnQWNQak1BeEdtdmxpRlFxX05VbktQbExVV283OW1aclFwM0FzME15eVhyWFE0U3pEczBaX1habzFZWk1uSGxIaEJqUWhiQQ?oc=5",
   "kategori": "ai-governance"
  },
  {
-  "baslik": "13. Yargı Paketi'nde yapay zekâ düzenlemesi! Sahte görüntü ve ses kayıtlarına yaptırım geliyor - A Haber",
+  "baslik": "BM Genel Sekreteri Guterres'ten ölümcül otonom silah sistemlerine yönelik düzenleme çağrısı - Anadolu Ajansı",
   "ozet": null,
   "haber_metni": null,
-  "kaynak": "A Haber",
-  "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQd0dNWEpoRGlyMGdSUWNwVXBwSENhRUJ5N1k2Q3FKd2drMVNWRmozbjhJajhTN3JQYlZsZ2hNNnI1dzZLSnUydUc3X2FNSDFvQ0N3ek1kM1VtR2VBc1hYcGswaFZoLTktR0xjQkJQdGxiWmlNWXhkamcxTjhnTFRYV1paSWFyN1FOcFU0TG95VU5JTzRCS0ZyWVNDUVVHcVlUOWMzZm8tM2N0SmtnMzhoLVBvMlpXTHpSUUNheHJ4OVVzbm55cERVZWZRbVY3V29HTVRNZG96bw?oc=5",
+  "kaynak": "Anadolu Ajansı",
+  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQR1RKTTB1TXRISUdEZFM5ckg5aHZKZjBJTUtzM3haTmlxZTU4YjVZTDRDeGpvdmppbTlCUE1OYUdQaHVhWTBTYXprbFJCNzJVUTlWdkxTVXYzMm0xRldGa3dtMFBnd3VOdlg4TmN5X1ZLQmZzR0ZleTVwQ2ZTZ0VrQmJwMG1NYjMwa1BoSGI4bElWYXpzQ2NTRTRUVXF2RzFfWHRZYnRKS0hQZnlHREgzUlNVTDJnTUtHeVZ2U0lpVUgtRXZvQUxoQQ?oc=5",
   "kategori": "ai-governance"
  },
  {
-  "baslik": "Fed Başkanı Warsh'tan 3 yapay zeka senaryosu - Ekonomi Haberleri - A Para",
+  "baslik": "Rusya'da yerli yapay zeka zorunlu oluyor - Manşet Haber",
   "ozet": null,
   "haber_metni": null,
-  "kaynak": "A Para",
-  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQm55YlZZZWFnVVc4MW5HZ1dLc0VyUzByelpIQjU4N3hFN0hxeHNkejlRVDFLOV82V2N4MEJqN3pQRmgtOXd6QzFtSXpxYkNFZFhWdlV4cTdJMWhVczhiNGROMGFVR3JNeDhrQnZRck5NSTZHbEZnZ2RmbHZ4UnNWVjY1Nmx4U2NQMl9ZX2xUQU0?oc=5",
+  "kaynak": "Manşet Haber",
+  "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5ZMUpwSnRfRmx5N2pzckplT3NLLTNmZTdxeUttTDR5Y0pNNlBPZVBTVmxMeGVyQzFMbk1zeWh0SlY0UFNIQ0RyWW11Xy1fRjFlcy1YQS13Y3dibkJUNEJ4bVJxYzI0dlZEQjIzcTVkWm80cDRRVWZKWA?oc=5",
+  "kategori": "ai-governance"
+ },
+ {
+  "baslik": "Dijital güvenlikte yeni dönem: Yapay zeka şifreleri kırmanın eşiğinde mi? - TRT Haber",
+  "ozet": null,
+  "haber_metni": null,
+  "kaynak": "TRT Haber",
+  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMmx4SE5OaEVRdlNzQzZBRUlsWTJ0a2FKLU9EU19IY3BCVUZNdEExRFRza2h2MmlBdEttYTd1YlhSV1h0ZHpWMDR2S252dEJ0LS02MVBiMk1MbUEwQWN1TEpzd2VIa0h6UG5MalhUUDBUb3FwZ3lmUEJnSENLc0tqUlVXWWZSVjRKb2VXcnozbnB3bzVGSzliZXRqVUFkcVc5c0ZySXNCNXJGU2FibThTVVBNMEkyUXJVb0F2WQ?oc=5",
   "kategori": "merkez-bankaciligi"
  },
  {
-  "baslik": "Fed Başkanı Warsh: Yapay zeka para politikalarında belirleyici olabilir ama hayal kırıklığı da yaratabilir - Ekonomim",
+  "baslik": "Yapay zeka borcu için İngiltere Merkez Bankası'ndan 4 trilyon dolarlık tahmin - Pasquale Pillitteri",
   "ozet": null,
   "haber_metni": null,
-  "kaynak": "Ekonomim",
-  "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPcHUzY2lNRHppUkxxaFluSS1JNTM5dkdYRmhVc3BMT0F4djB2anNaMmtTc0NkQy1MamZDOHF0WDNpbjczN3FFUHUwRHNGWVllakdMdmdRZU80VGt0YmVxbUZfS3o4ZFZPa0pFSHlzV1FfSl9GbXZ6TERCa1NpRGxRZlhXNlFNaDQyQ18tdkVGNmpubXRJTERUMGY4cmlhRFpZSERsNmVSQ2lMM19lRHV2bkpJOTlobXk0N0tydHlhV0NYeUpJeGQ3RHRRb3J6OEVrUDdHSE0xRGFoeEJjb0d3YTBOLURsUGhWYzBURWlYQldQdw?oc=5",
+  "kaynak": "Pasquale Pillitteri",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdkpSUk5zUS1tdnp3U3lkeHRzRHZNT0VPTkpSQzBZT0FVanNXSEF6QnBocWp2b1JURWtyQ3I5aHBYZHVLVHRhV01wX3FzUEN6TjJqb0l6bWxJbkxJTzhQV2toZFF0SjlUTG1rZUNLVEY0Vm82Q1h0UHNQejBVcDJWdUpZWkltV0F3VDQ5ZWs3YTJYREktZWFjemhsaw?oc=5",
   "kategori": "merkez-bankaciligi"
  },
  {
-  "baslik": "Türkiye'den 54 Kübitlik Kuantum Bilgisayar Hamlesi! İsrail Basınında Türk Canavarı Manşeti - CNN Türk",
+  "baslik": "İngiltere Merkez Bankası Başkanı Bailey’den yapay zekanın insanlara fayda sağlaması gerektiği uyarısı - Canlı Gaste",
   "ozet": null,
   "haber_metni": null,
-  "kaynak": "CNN Türk",
-  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSFVEcVhLbElWdnI2aEJJWVBGZzFUYkF3YTBpVV9jOVMta3VPVDllTjE1Yk1vYkxOU0hqeVhvU283VnNzYmVtWGpmb0ZwU2E1N3FyZWg3U0NmdU1Sa19QMEh4V21rX0Z2aGFwNGlRUVlUMUllN0JzRnFHYTBVOUJLWjNIdTJOQ3FZTXBfVjVtZDlNQUNWOW9memw2bFhLRTRjVzR3QWtEbGFyblRhRlctMjI4cjdyVkdYckE?oc=5",
+  "kaynak": "Canlı Gaste",
+  "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPU3lRNk5QNlJqaWxNZFZ2SE85ZGRMcE95QUEtM3RIT2dCMVZqR1JvQjRLVWVzemxNVEh2dExZUjlpVzdiZ1hRdmhxajNTTnNPcHFzYVNtZ08ydXFkaml0UW1hQU0yM0ljU1JzenV6b1d6UTE5b3ZYX0FnN3ZNUGlvMmVlSVB2RVNZUTljOHVrMmJ5ZUFqRldYLW5Xbm5UbV9CcGpMeHRsYzhuMk5KU18wXzVoUlItM1BQWTQ3V2kwcmw1amJRMjJTeFhMaGl2Y3R5eXc?oc=5",
+  "kategori": "merkez-bankaciligi"
+ },
+ {
+  "baslik": "Lagarde'dan dikkat çeken yapay zeka açıklaması! Avrupa ekonomisini enerji şokuna karşı korudu - İstanbul Ticaret Gazetesi",
+  "ozet": null,
+  "haber_metni": null,
+  "kaynak": "İstanbul Ticaret Gazetesi",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSUVCRnlYNG8tQkhKQ0pHeFNKOGw0bUo3UFI5Y21HRXpobjBzZjJtTVc5djB0OVNqS2JjdjI1YWVObURSOVQ4TmFTMjh2aTdQeEVhNmRrOFh6U2NGXzZYMUROMTRYUzRNRXIwdENzVG9DRVkxSEt5U1MxUW9wS0wyekxGcHNfWTRNd2ptcTV2M294Yi1USk9JLXF3WDdqUDVIazhVbERfbGt5LTlTaV9JaTlkMTZRSXo0el8xbnp3X1VCVTIzQUE?oc=5",
+  "kategori": "merkez-bankaciligi"
+ },
+ {
+  "baslik": "Güney Kore'de tasarruf bankasına siber saldırı - Odatv",
+  "ozet": null,
+  "haber_metni": null,
+  "kaynak": "Odatv",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQX1hfVWFhMHhIMlc1bzN4VWNHQTc3RlNua2hlYXBVTHFxVkhOTGxPWklSb1NHdTB4SmpyNUktckM4TWI5TDlhOGJTWEVzUEt6SV9DZ19IblAyMDFlc3o1dW1HMjFyUGx5MnlkNkNMaXZNZlpFQXI5QWtDZVotbDFYNUtvMmlJNm43WXpjcHFB?oc=5",
+  "kategori": "siber-guvenlik"
+ },
+ {
+  "baslik": "Bankaya siber saldırı! 86 bin kişinin kişisel bilgileri çalındı - Bursa Saati Gazetesi",
+  "ozet": null,
+  "haber_metni": null,
+  "kaynak": "Bursa Saati Gazetesi",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQc2Z4Q0NkUzR0Z1BLS01pUGxNLWkxSEJRa1B1UkdEOWJBeUVYRnRzSTFUTzdpUFMxQjBFS2dlRUNkSXNwa3dJZ3F2cm5qRmYwZ2dPQW1EZW5lSkpZbExDeTJuYWl1QXcxSWlWVGdOaUtGUE1LVUZJTHh0TG9DWl9ZcjktWXBaRzdCaW9sTDhJYUdGQ21YcVZJ?oc=5",
+  "kategori": "siber-guvenlik"
+ },
+ {
+  "baslik": "Cloud One platformuna siber saldırı: ABD Hava Kuvvetleri | Amerika Haberleri - Yeni Şafak",
+  "ozet": null,
+  "haber_metni": null,
+  "kaynak": "Yeni Şafak",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObGVQdFQ2aXBsWms1VE1kLTI0RHRBc09MX3c4RUpsMk9iXzdfdGIycllEMkZvaHUzaDgtXzF2VEkxS1BhZW03Mm5BSG1iZ0YtV3dRVDVQQlJnOC1kYTlRbXJ2ZmRDM25zYjh2RGNPNDh4MlZtSER0LVBCMFNubHh3bUM0ZENfZ244Y1UwcVV0S1g2eHFjQS1UZGQ1SQ?oc=5",
+  "kategori": "siber-guvenlik"
+ },
+ {
+  "baslik": "KUANTUM BİLGİSAYARDA TÜRKİYE'NİN GERÇEK SINAVI ŞİMDİ BAŞLIYOR! - Karabük Postası",
+  "ozet": null,
+  "haber_metni": null,
+  "kaynak": "Karabük Postası",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUmNZdjJuVXBod3ljT1dEQjNGZ2NDODlUeDdGc01QNlBKWXd2cDZ2U3g1VUVYZ3FJdDhia0dFX053QmpvS29xVHZOMlJ6U2g2UGowcDdNRVNOSW9iSy1PY21yM0R6MDFFNVVidklkczR5VUNOOXhybHgtYlhNNnQxTDdpNW5zVnNBMG42YnBtVk5vZw?oc=5",
   "kategori": "kuantum"
  },
  {
-  "baslik": "The dangers of Nvidia’s role as AI’s quasi-central bank - Financial Times",
+  "baslik": "Hyperscaler Debt Boom Seen as Risk by S. Africa Central Bank - Bloomberg.com",
   "ozet": null,
   "haber_metni": null,
-  "kaynak": "Financial Times",
-  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOWNMcVlRMkxMODQ0LW53UTMwZXk0S0g4V3BBY1VYTXZ5Wm85WDF1c3FXQlBjYUhHSVZRc3V2MmhKajVBRGQ2OGtlNlN2Z1VKVmMtTWVMVHZVSTdERFhVRmNyendJbEVsSEpuUEltSDBURTlMdTd5VUpQV1czSGo4bjV6cU4?oc=5",
+  "kaynak": "Bloomberg.com",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQy1YMTNmVTI1dlBUS1pfM3BiVWJjRllFZkVldVp1YTFIbzFraDFXcnlTbXhLc3ZOeGtIYjd3TVdVN3FYeVZHSmNvbUl4WWhBNjZTTDJpM3poaUJLU1hEVVk4RWRyYkM4STE2ejg0SkhLM0xNOElZVko1dWFjYk9KQzFTamgyRkdRSzdqbm4zdjBRVkI1Y3VXaDJnR2FpYTlKQnFJczlvZGFvRnd4RndQcEhDZEE?oc=5",
   "kategori": "merkez-bankaciligi"
  },
  {
-  "baslik": "Chase now blames cyberattack for Monday banking outage - KTEN",
+  "baslik": "COMMENTARY: AI bubble burst could put Fed rate cuts on the table - Reuters",
   "ozet": null,
   "haber_metni": null,
-  "kaynak": "KTEN",
-  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSHRPc184TmxfcDdWbkJIODdSQVcxSWVOZlRlNzhkNVpybTJ3eHYtSkxfNVZmMzFFcWlJZWQ0RTVNelg1NEJuTk5jd3JoR0Uwc0VkUTZLWTFiamZ4QWx5eVA1YUkzR2tDamRzeDdUX3dIb2VlM2JNQ2NkWEFpZUZiTXpfS1kwaTBFWmp3Rkk1d3VWbDgtTEdTd3Y0cVd4aDVad0hKdkZtQVZvVzNNRF9hQmZSRmNiNWllT3ZSdUtoVHI4MkxKM3dWd2RB?oc=5",
+  "kaynak": "Reuters",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeUxld0JxUDNGX2hDTXg0REFBSFoyWWRXbWcwdUtLMTJmOEJMbl94TG1zSHIwN2hKUUxOWWVFUy12dnlYNGpCVnBoejVLbTRZY1RrdjVCT2UyczA5WkUwUnRJQWZHOHU0ZjFHT1JBWHJSbGZkNmJEaWN5ODViNW5JYm02ekhBNDlXRzB2TG1yWVRHWGdma3F3SmRXU1BVWVVRZ3JDNTVfOThnWnVGdzMzdzA1bXI?oc=5",
+  "kategori": "merkez-bankaciligi"
+ },
+ {
+  "baslik": "European Workers’ AI Use on Par With That of US Peers, ECB Says - Bloomberg",
+  "ozet": null,
+  "haber_metni": null,
+  "kaynak": "Bloomberg",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWFYzbUpOeHYtbG1WdUFWTWIxZFZSMlpWdkV1MGlPak1BYnZjOXQ3SjF0STJpNWtOZ1gxT1p1QWpfWndJNTNzTWFOaERHbV81aXVqdVhodTZvM2liV09neDJsTEhjcEZRTFB0ZGt0UERfTndtQzhKTlJYUl93d2pucUx3SXh2aW1ma1ZGZk1JeWJaUUJUVFhlYnlNWEpuTXVIRnotU3EySTgyRURHUnJybFJn?oc=5",
+  "kategori": "merkez-bankaciligi"
+ },
+ {
+  "baslik": "BOJ Wants Stablecoins Linked to Central Bank Money - unchainedcrypto.com",
+  "ozet": null,
+  "haber_metni": null,
+  "kaynak": "unchainedcrypto.com",
+  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQ1VYM0hGVlczRUFuOElfd3Iyc0JiemwzSzlMMTVUSWVza0JCanhGbnl4UWNFcVdZUEVjdHZDWTZ1YzVKeHhVSjJnOThGLUlGbkY2MXRNN00xQU1USlZNcklibVB4MmNNRWhrZTItbVA2MHdJZld4MjdBZlE2WVpvTmRyTERwQQ?oc=5",
+  "kategori": "merkez-bankaciligi"
+ },
+ {
+  "baslik": "Bank of Korea Advances CBDC Deposit Token Plan - CoinMarketCap",
+  "ozet": null,
+  "haber_metni": null,
+  "kaynak": "CoinMarketCap",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdXR3YW1PZ2pyY2YyWDdSZTJQU0tfZ3lzcnN1M1NKU3NOSGpweENzUDBTRWRIci14YUFTTS1oTVlSX28tM0VTYXB3NldVTUhyWTBaaWpiZkdvaHJOaGxOcDYtTzd5bGtfWnBGekEyVDRMYURKaWswem55cnVFMVNNdDFWLTRVbVVKSmh0amtn?oc=5",
+  "kategori": "merkez-bankaciligi"
+ },
+ {
+  "baslik": "Monetary Authority on Singapore (MAS) Completes S$100 Million Tokenized Bill Issuance Settled in Wholesale CBDC - Crowdfund Insider",
+  "ozet": null,
+  "haber_metni": null,
+  "kaynak": "Crowdfund Insider",
+  "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPb09hMThvbS10RkYtN2JwTmRzZ1RXa0ltQlVrclVsY2ZXRWlmek8xLXVWWHhNOGlOblo3Rm5WUVdsbGR4eTRkMS14aU9MaUdnb0tQTmctZ0RPN2k0UGRjeEtMZm41S09QdUl1VGd6RUtQbUpHM2o5NFV5bVVZd21QX1NWNUY0bGlCVnQ1N3RUWFBNbUs3R3Q0d1RKLUxrcV9CVzVJcmE5WUF4Q1E4N200MmlhOUdjRHpqdXlHa3VPTFRJYWlUYmtqalR0QkhtMXV1dzRBcHNJV0g1N3MzcV9la1hVWUFPSG5qNUpKb0Jn?oc=5",
+  "kategori": "merkez-bankaciligi"
+ },
+ {
+  "baslik": "Make post-quantum cryptography updates routine with AWS-LC - Amazon Web Services",
+  "ozet": null,
+  "haber_metni": null,
+  "kaynak": "Amazon Web Services",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSjNWY1ltc21idzVCSzZLY3NHalF2Q1FBZzdRRGhVcGVYeElKLXVrWG5BUDlQWkwwOWJJa1NoTzlSVHlWOUk2XzVmN1o2a19INjBnazhieXNjbGJRbFZTNWFZTlJWV01VQ3U3ZUhJQ2FQNTcxeENvbExmQ3FLTk1KX3NhZFAwUGdHbTlaU2FES09CMzY3dlhTQlEzUWt1Zw?oc=5",
+  "kategori": "kuantum"
+ },
+ {
+  "baslik": "The Post-Quantum Deadline for Federal Contractors Is Closer Than It Looks - IonQ",
+  "ozet": null,
+  "haber_metni": null,
+  "kaynak": "IonQ",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPT1VGbURKWjlJTTFxT2RwaU8za0xOWTJzYUZSQWdYb3puVFRkSnNkX19kdTlodUZETTVLRkJPRkJxT096aFVJV21sSEVQTGE1cVBPUjZMZWxsOUJlY2dkZFpJSWpxLUkyN0dzWTR1VFFfRVRvdnh6bklTZGFTMXBOeHhnUkpfVzBRWnAxeTIyREVfTmZIZHA4NVo3YnMwWWJY?oc=5",
+  "kategori": "kuantum"
+ },
+ {
+  "baslik": "EU proposes Quantum Act to strengthen industrial capabilities, secure supply chains, advance post-quantum readiness - Industrial Cyber",
+  "ozet": null,
+  "haber_metni": null,
+  "kaynak": "Industrial Cyber",
+  "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNRUxGT0dmYS1qWjVSa1dwNVJMSFZ6YkljYkNYaUZZd2hrLWtaYlVvMHRkWTc3WjM4TzJVUGQycTRkSndrYW5iWW9PZ1p5Um5DQ0FMU0JpdjJqMVpZQ243ZTVlZWRMNEhBTG9qME0xRFF1MHJqNkc1V3pCUThvNXg3SXNDeDBqVU5ZUjh1c3piZ1VpUUlreUlhRzRVeXNhcHRWWE5yWThFZkJXclBOamZseGJ2VjV5T3E1TzMzMFdxejlLY2piM1A5SnprM1RrQ2huUV93SG5yZk5aQ2FQZXZjRmpVR0ZQY3Z2MnJ6Rk9LcDNCMzBNcXRqTjFYczVtbEcxOUtFcG5yNm8?oc=5",
+  "kategori": "kuantum"
+ },
+ {
+  "baslik": "Experts Urge Federal Agencies to Move Faster on Quantum Defenses - MeriTalk",
+  "ozet": null,
+  "haber_metni": null,
+  "kaynak": "MeriTalk",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTENpa2t1bkc4SDhEeWlld3JNeENESmVyYWN6NmVNODIzUnoyMlcySUZ6clB1YXVOalNfWEtKc1NLV0NxM29FNHpidTBMcWNlbUNfaWUzYnNHUWpCU2VYMjhuVWFzSlZrRkVydU0yLWlYVUs2MFZqVE9jMHN5bWlEamV1MG5JcWU3bmh4cl91R0JtVGFTbE5xc0pDMFl3TXk2?oc=5",
+  "kategori": "kuantum"
+ },
+ {
+  "baslik": "Tomorrow’s quantum threat is today’s open door - CyberScoop",
+  "ozet": null,
+  "haber_metni": null,
+  "kaynak": "CyberScoop",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5IZURPbzFYUGFHZFRKelhqRnBtNW82Z2lTTDNzOFE5U1lESWtTbzBBd1EwbElCb2g0NXBTR0d2UHFUYUdsazN3RndwR2Rsc085djVsdHhNUnl2QjlWZUQzOENIMTR0UjBhQjZzYTlJRW1ody1uYmc?oc=5",
+  "kategori": "kuantum"
+ },
+ {
+  "baslik": "Post-quantum migration exposes what CIOs can’t see or change - TechTarget",
+  "ozet": null,
+  "haber_metni": null,
+  "kaynak": "TechTarget",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQb0F1aG1vTjdicHFvblNPb3ZmTGN0U3hMQlgtcm96RkQwZ2NleXgya2FqNXdzcXowbmRUNnI5Ymx3WF9JalJubVBQMWJRWF9mVEc1Z0ZvRTFKWU0xaTFNd1VKOU5QSmMxR3hhYmJBQVhfQnpaNmd3ZExZeGY3Q19lTHU2cVJpbldlMENsaGJ1YzE5VGhiaUxMUWlEQWVuWFZH?oc=5",
+  "kategori": "kuantum"
+ },
+ {
+  "baslik": "QUTAC and VDMA Release Practical Guide on Post-Quantum Cryptography for Industrial Systems - Quantum Computing Report",
+  "ozet": null,
+  "haber_metni": null,
+  "kaynak": "Quantum Computing Report",
+  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVGl1b0dTYmxJSVFUTzN6aEtyc04yamd6RTg1UVpaSVVTb3p4N1NsMGdsZGpGNFVGdXl6d3ktcllXYTd3eXJOMTZDNG8taGxndVA3OW41aWhMTklzcTZ1c1o2ZHVxRnc0dlc0Q2NCQ3pLQ19BR2dlSjZjYlRvYklJSmsyOW9DVVk1QWVwWXlZZkx6UVpJdWtkMUlHMkxxNlRCN1ZjZThLYldYY2JsalhJb25zU1NURGZycXVpeWcwck94R3ZlNS1ZYzN30gHKAUFVX3lxTE5UaXVvR1NibElJUVRPM3poS3JzTjJqZ3pFODVRWlpJVVNveng3U2wwZ2xkakY0VUZ1eXp3eS1yWVdhN3d5ck4xNkM0by1obGd1UDc5bjVpaExOSXNxNnVzWjZkdXFGdzR2VzRDY0JDektDX0FHZ2VKNmNiVG9iSUlKazI5b0NVWTVBZXBZeVlmTHpRWkl1a2QxSUcyTHE2VEI3VmNlOEtiV1hjYmxqWElvbnNTU1REZnJxdWl5ZzByT3hHdmU1LVljM3c?oc=5",
+  "kategori": "kuantum"
+ },
+ {
+  "baslik": "AI Act - Shaping Europe’s digital future",
+  "ozet": null,
+  "haber_metni": null,
+  "kaynak": "Shaping Europe’s digital future",
+  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB3Um0wTW9MYVN3ZnEwZU1sMWxDTnNHYjM4cjg0OGhWa2k5N3Ywb3VfU2pVdEhlR0NqUVdwYUw5Zm82WFNUaGhGZ0o2anZxN2p5MFBiRURiQlJEMkNpLXZ3UEtUbjMzTDJoYzVtRjF1UWNpcVZnQnVUVnhCb1Jwdw?oc=5",
+  "kategori": "ai-governance"
+ },
+ {
+  "baslik": "AI committee in Australia presents 46 recommendations for AI governance - Digital Watch Observatory",
+  "ozet": null,
+  "haber_metni": null,
+  "kaynak": "Digital Watch Observatory",
+  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1FbjE3VHh1ZEQ4dzREU0tmOUNSck5JOGdHQ2F4bUNscHdqME1QXzk2bnlIVnpxLVNMWEVfWFFDUjJlMldkNElvME5nMHBzWHY1c2RTeVNPdWZhQmpsbnV2RUZwMFhNbDFzNWxZN2JLRXk0SjJtS3RjQ0pSekc?oc=5",
+  "kategori": "ai-governance"
+ },
+ {
+  "baslik": "UK pensions department says cyberattack hit services, payments unaffected - Reuters",
+  "ozet": null,
+  "haber_metni": null,
+  "kaynak": "Reuters",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYWlNYkdOM3dDWG9jLXJ2ZmI2LUZKSXBnQkUwWklmQzVhQzVNZVVicnBnbFNhMHQ0UHB6M2VodzFoOXpzWklDbGQxT2lJWXhhSzRHMEdDN0xkcHZhNG92OVI0NU9ncUtEMjhRUW9aa2xKSTczYlpKZnBoa3d1YXZQNTZmMm1fQUc5Y3BLOXNqLWtSRXVhWm5JcUhRTmQ4bjItWnc1MVNzTG5LcDJw?oc=5",
   "kategori": "siber-guvenlik"
  },
  {
-  "baslik": "Chase Bank Outage: What Happened and What Banking Resilience Law Requires - Diplomacy and Law",
+  "baslik": "Cyberattacks expose weaknesses in South Korea's financial sector - 동아일보",
   "ozet": null,
   "haber_metni": null,
-  "kaynak": "Diplomacy and Law",
-  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE93RlluMk1CSWRoZFBYLXIwV3pLSnRRU3F0S0FFb0pqczlDRG9NWWhFOTVveTRianE5U0xnbEtmWUlsRlJyak1wYVBhZjFrdXNscy16TG9LWDZ1NVRzYUx0Q2swRVE?oc=5",
-  "kategori": "is-surekliligi"
+  "kaynak": "동아일보",
+  "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1hTlR5WUZpUDIwTi1FY0hPUy1ublNqdzhhelBkaExWWDV6dUVfdUdrTTZYc1p1RHFuLXpRUEwxRWZ6UFR0cTFCY20xWnNlZmxySVJxY0tSc2ZRSVFIUHVOWkVSWkFtdw?oc=5",
+  "kategori": "siber-guvenlik"
  },
  {
-  "baslik": "JPMorgan Faces Banking Outage: Will Operational Risks Rise? - Yahoo Finance",
+  "baslik": "Korea Exchange listing disclosure system hit by cyberattack, exposing 138 people's data - The Korea Herald",
   "ozet": null,
   "haber_metni": null,
-  "kaynak": "Yahoo Finance",
-  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQLUt6RHY3eFVOS2UwU1U1UUtSSTN5Z09TRDFsQlRyNTEtempBUmJrTnRuN2xZUVREc1ZobEhYTHM2TDBJUmRTejVIcC01a3B4VHBmMUtUNjNXMTBRQVVYQWZvbTRLUmRkS25MTS12bFJJTDhyNEVDNDh5SmhrQWlnV1FfajNZWkJmeUxpSTVZQy1ma3RiTTFwSFcwMk56bVlsZVd1Wg?oc=5",
-  "kategori": "is-surekliligi"
+  "kaynak": "The Korea Herald",
+  "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1wQklYbWdMREl0d0RDMGFiTGNkcXFqc21FMEd4M2tmM3Vfc2dPYW45MVpkWE4zTVpBajdTQmE1VVN5aUVGeWZpcUhXdXh1VnFZNkE4ZjJtMA?oc=5",
+  "kategori": "siber-guvenlik"
+ },
+ {
+  "baslik": "US Treasury takes financial crime systems offline after cyberattack - Gulf Business",
+  "ozet": null,
+  "haber_metni": null,
+  "kaynak": "Gulf Business",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaFpoUXdPWlkxYndwOGtfdHQteFh4OVFJanB6Q1h3d3ZzcjJZLWJmNmJ4a0lXTjYyZ1d6R3VQSlhGaUFWZWVZRUtPQnl5NDlFem1EVmMwWHVTeDNUMTE4aFRjU3h4M2xneDU5Z3VyczZaWWR1V2dyeUtEc3J2S29qNU45amN6aFMtSlJ5UGNIekNCa3J5S0R1VmRGS0phWTlXdkNRSkJPN1ZCd2xnQXVyaGVINjM3Zw?oc=5",
+  "kategori": "siber-guvenlik"
+ },
+ {
+  "baslik": "Korea Post cyberattack exposes personal data of at least 113,855 customers - Beinsure",
+  "ozet": null,
+  "haber_metni": null,
+  "kaynak": "Beinsure",
+  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE90R1FaZlAwRnpnbERLRTRYYUZDNE5oN2VSb0pnRkoySHluZHo5cThtb0RzaG1ZV2QxaW52RUlPNC1PeEJ4SWJXeVZfaG5oMEh4R012ZzNHMHU0UTFOQU9OMVBEeFBRZGFFSGdfS0RaMnh1WEstazREQzU4OA?oc=5",
+  "kategori": "siber-guvenlik"
+ },
+ {
+  "baslik": "AI agents fuel rising cyberattacks on the financial sector - IDNFinancials",
+  "ozet": null,
+  "haber_metni": null,
+  "kaynak": "IDNFinancials",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUUVVMzBhQ09TT1MyQUp6ZHEzVWM0cnRJWjJBZk9QLTlxZlRIY0laOU9DRWluLTIyM0FJdF9QdDMxN0hiMlM3eHZsWkc3amN1endsb0V4eFpOT1pfb1ZfYmEzd2pPZmFwaFc3eGNEWUt3SlRXY2dpc1h3V3JUUVphX1pNT05BR2Q2ZGcwTlpuM1pjc3FJWFZ6dXpyZDAyNWE5?oc=5",
+  "kategori": "siber-guvenlik"
  }
 ]
