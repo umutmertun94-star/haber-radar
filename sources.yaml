@@ -6,6 +6,11 @@
 # adresi düzeltilecek demektir (Claude Code oturumu işi).
 # ============================================================
 
+# 2026-12-10 — Görev 5: filtre kuralları (kod yerine buradan ayarlanır)
+kurallar:
+  yanki_esik: 4            # aynı haberi en az bu kadar farklı site yazdıysa "büyük gelişme"
+  gundem_kategoriler: [yapay-zeka, siber-guvenlik, kuantum, genel-bt, gundem]
+
 sources:
 
   # ================= 1. ÖNCELİK — RSS =================
@@ -263,3 +268,30 @@ sources:
       - {q: "\"Siber Güvenlik Başkanlığı\"",                           category: turkiye,            limit: 8}
       - {q: "site:resmigazete.gov.tr yapay zeka OR siber OR bilişim",  category: turkiye,            limit: 8}
       - {q: "site:cbddo.gov.tr",                                       category: turkiye,            limit: 6}
+
+  # ============================================================
+  # 2026-12-10 — Görev 5: Teknoloji gündemi sinyali. Finansla doğrudan bağı
+  # olmasa da gündemi belirleyen gelişmeler (öncü model, büyük açık, kesinti).
+  # Yankı skoru (aynı haberi yazan site sayısı) ≥ yanki_esik ise haber
+  # "büyük gelişme" olur. RSS'ler 10 Aralık 2026'da doğrulandı.
+  # ============================================================
+  - {id: techmeme,         type: rss, url: "https://www.techmeme.com/feed.xml",                                     category: gundem,             limit: 30}
+  - {id: hn-top,           type: rss, url: "https://hnrss.org/frontpage?points=400",                                category: gundem,             limit: 20}
+  - {id: openai-news,      type: rss, url: "https://openai.com/news/rss.xml",                                       category: gundem,             limit: 10}
+  - {id: deepmind,         type: rss, url: "https://deepmind.google/blog/rss.xml",                                  category: gundem,             limit: 8}
+  - {id: google-ai,        type: rss, url: "https://blog.google/technology/ai/rss/",                                category: gundem,             limit: 8}
+  - {id: ms-security,      type: rss, url: "https://www.microsoft.com/en-us/security/blog/feed/",                   category: siber-guvenlik,     limit: 8}
+  - {id: aws-news,         type: rss, url: "https://aws.amazon.com/blogs/aws/feed/",                                category: gundem,             limit: 8}
+  - {id: nvidia,           type: rss, url: "https://blogs.nvidia.com/feed/",                                        category: gundem,             limit: 6}
+  - {id: huggingface,      type: rss, url: "https://huggingface.co/blog/feed.xml",                                  category: gundem,             limit: 8}
+  # anthropic.com ve ai.meta.com RSS vermiyor (404/400) → sorgu
+  - id: gnews-gundem
+    type: google_news
+    lang: en
+    keywords:
+      - {q: "site:anthropic.com/news",                                 category: gundem,             limit: 8}
+      - {q: "site:ai.meta.com/blog",                                   category: gundem,             limit: 6}
+      - {q: "\"Mistral AI\" OR DeepSeek OR Qwen model release",        category: gundem,             limit: 10}
+
+  # ---- CISA KEV: aktif istismar edilen açıklar, son 7 gün (2026-12-10)
+  - {id: cisa-kev, type: kev, url: "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json", category: siber-guvenlik, days: 7, limit: 40}

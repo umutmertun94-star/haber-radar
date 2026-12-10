@@ -11,6 +11,7 @@ import yaml
 from . import core
 from .bulten import arsiv_temizle, bulten_sayfasi
 from .fetchers import FETCHERS
+from .gn_cozucu import toplu_coz
 
 ROOT = Path(__file__).resolve().parent.parent
 DOCS = ROOT / "docs"
@@ -43,6 +44,8 @@ main{padding:0 24px 64px}
 .item h3 a:hover{text-decoration:underline;text-decoration-color:var(--accent)}
 .meta{margin-top:4px;font:400 12.5px "IBM Plex Mono",monospace;color:var(--mute);display:flex;gap:14px;flex-wrap:wrap}
 .rel{color:var(--accent)}
+.bg{background:var(--accent);color:#fff;border-radius:4px;padding:1px 7px;font-weight:500}
+.neden{margin-top:5px;font:400 14px/1.45 "IBM Plex Sans",sans-serif;color:var(--mute)}
 .empty{margin-top:48px;color:var(--mute);font-style:italic}
 .row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:0 24px 12px}
 .row .lbl{font:500 11px "IBM Plex Mono",monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);margin-right:4px}
@@ -104,8 +107,10 @@ function render(){
       sec.appendChild(h);list.appendChild(sec);}
     const a=document.createElement("article");a.className="item";
     const rel=i.relevance!=null?`<span class="rel">önem ${i.relevance}/10</span>`:"";
+    const bg=i.buyuk_gelisme?`<span class="bg">büyük gelişme · ${i.yanki} site</span>`:"";
+    const neden=(i.buyuk_gelisme&&i.neden)?`<div class="neden">${i.neden}</div>`:"";
     a.innerHTML=`<h3><a href="${i.url}" target="_blank" rel="noopener">${i.title}</a></h3>
-      <div class="meta"><span>${LABELS[i.category]||i.category}</span><span>${i.site||i.source}</span>${rel}</div>`;
+      <div class="meta"><span>${LABELS[i.category]||i.category}</span><span>${i.site||i.source}</span>${rel}${bg}</div>${neden}`;
     sec.appendChild(a);});
 }
 render();
@@ -130,6 +135,7 @@ def write_dashboard(items: dict[str, dict]) -> Path:
 
 def main() -> int:
     cfg = yaml.safe_load((ROOT / "sources.yaml").read_text(encoding="utf-8"))
+    core.KURALLAR.update(cfg.get("kurallar") or {})
     existing = core.load()
     all_new: list[dict] = []
     sayac: dict[str, dict] = {}        # kaynak başına taranan / yeni / gecen
@@ -151,10 +157,11 @@ def main() -> int:
     # kopya kontrolü için son 7 günde bültene girmiş başlıklar
     yeni_id = {i["id"] for i in all_new}
     sinir = (dt.date.today() - dt.timedelta(days=7)).isoformat()
-    onceki = [i["title"] for i in sorted(existing.values(), key=lambda x: x.get("first_seen") or "")
+    onceki = [i for i in sorted(existing.values(), key=lambda x: x.get("first_seen") or "")
               if i["id"] not in yeni_id and (i.get("first_seen") or "") >= sinir
               and (i.get("relevance") is None or i["relevance"] >= core.THRESHOLD)]
     filtered = core.llm_filter(all_new, onceki)
+    toplu_coz(filtered)                       # GN yönlendirmelerini gerçek adrese çevir
     # eşiği geçemeyenler depodan düşer ama elenenler.json'da 21 gün izi kalır
     gecen_id = {i["id"] for i in filtered}
     elenen = [i for i in all_new if i["id"] not in gecen_id]
@@ -162,6 +169,7 @@ def main() -> int:
         existing.pop(i["id"], None)
     for i in filtered:
         sayac.setdefault(i["source"], {"taranan": 0, "yeni": 0, "gecen": 0})["gecen"] += 1
+    n_buyuk = core.yanki_guncelle(existing)   # kopya/yankı bilgisi koşu içinde birikti
     core.save(existing)
     n_elenen = core.elenenler_kaydet(elenen)
     ozet = core.kosu_ozeti_kaydet(sayac, len(elenen))
@@ -179,7 +187,8 @@ def main() -> int:
             return False
     haftalik = [i for i in existing.values() if _bu_hafta(i)
                 and (i.get("relevance") is None or i["relevance"] >= core.THRESHOLD)]
-    print(f"Bu koşuda {len(filtered)} yeni haber geçti, haftalık toplam {len(haftalik)}")
+    print(f"Bu koşuda {len(filtered)} yeni haber geçti, haftalık toplam {len(haftalik)}, "
+          f"depoda {n_buyuk} büyük gelişme")
 
     path, body = core.write_bulletin(haftalik)
     write_dashboard(existing)
@@ -187,11 +196,37 @@ def main() -> int:
     print(f"Bülten sayfası: {b}")
     for p in arsiv_temizle():
         print(f"[arşiv] 45 günden eski, silindi: {p.relative_to(ROOT)}")
-    if filtered:
-        yr, wk = hafta
-        core.send_email(f"Haber Radarı — {yr}/{wk}. hafta ({len(haftalik)} haber)", body)
+    eposta(existing, filtered, hafta)
     print(f"\n{len(haftalik)} haber bültende → {path}")
     return 0
+
+
+def eposta(existing: dict[str, dict], filtered: list[dict], hafta: tuple[int, int]) -> None:
+    """Günlük koşu düzeni: pazartesi tam bülten, diğer günler yalnızca büyük gelişme uyarısı.
+
+    Pazartesi sabahı yeni ISO haftası başlar; o anda "bu hafta" yalnızca
+    sabahki koşudur. Bu yüzden pazartesi e-postası ÖNCEKİ haftanın tamamını
+    taşır (pazar akşamına kadar biriken her şey). SMTP yoksa ikisi de atlanır.
+    """
+    bugun = dt.date.today()
+    if bugun.weekday() == 0:
+        onceki = bugun - dt.timedelta(days=7)
+        yil, hf, _ = onceki.isocalendar()
+        haberler = core.hafta_haberleri(existing, yil, hf)
+        if haberler:
+            core.send_email(f"Haber Radarı — {yil}/{hf}. hafta ({len(haberler)} haber)",
+                            core.bulten_metni(haberler, yil, hf))
+        return
+    buyuk = [i for i in filtered if i.get("buyuk_gelisme")]
+    if not buyuk:
+        return
+    satirlar = [f"# Haber Radarı — büyük gelişme uyarısı ({bugun.isoformat()})", ""]
+    for i in sorted(buyuk, key=lambda x: -(x.get("yanki") or 0)):
+        satirlar.append(f"- [{i['title']}]({i['url']}) — {i.get('site') or i['source']}, "
+                        f"{i.get('yanki', 0)} sitede")
+        if i.get("neden"):
+            satirlar.append(f"  - {i['neden']}")
+    core.send_email(f"Haber Radarı — {len(buyuk)} büyük gelişme ({bugun.isoformat()})", "\n".join(satirlar))
 
 
 if __name__ == "__main__":

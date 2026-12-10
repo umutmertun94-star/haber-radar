@@ -45,6 +45,13 @@ CATEGORY_LABELS = {
     "is-surekliligi": "İş Sürekliliği",
     "turkiye": "Türkiye",
     "genel-bt": "Genel BT",
+    "gundem": "Teknoloji Gündemi",
+}
+
+# sources.yaml `kurallar:` bloğundan okunur (run.py doldurur); yoksa bu varsayılanlar
+KURALLAR: dict = {
+    "yanki_esik": 4,
+    "gundem_kategoriler": ["yapay-zeka", "siber-guvenlik", "kuantum", "genel-bt", "gundem"],
 }
 
 # ------------------------------------------------------------------ depo
@@ -80,21 +87,62 @@ def _anahtar(it: dict) -> str:
     return re.sub(r"[^\w]+", " ", t.lower()).strip()
 
 
+def _site(it: dict) -> str:
+    return (it.get("site") or it.get("source") or "").strip()
+
+
+def yanki_ekle(kalan: dict, kopya: dict | str) -> None:
+    """Aynı haberi yazan bir başka site görüldü: kalan kaydın yankı kümesine ekle."""
+    site = kopya if isinstance(kopya, str) else _site(kopya)
+    kume = kalan.setdefault("yanki_siteler", [])
+    if not kume and _site(kalan):
+        kume.append(_site(kalan))
+    if site and site not in kume:
+        kume.append(site)
+    kalan["yanki"] = len(kume)
+
+
 def merge(existing: dict[str, dict], fetched: list[dict]) -> list[dict]:
+    """Yeni haberleri depoya ekler; aynı başlık ikinci kez gelirse atılır ama
+    hangi sitede de çıktığı bilgisi kalan kaydın yankı skoruna işlenir."""
     today = dt.date.today().isoformat()
-    gorulen = {_anahtar(i) for i in existing.values()}
+    gorulen = {_anahtar(i): i["id"] for i in existing.values()}
     new = []
     for it in fetched:
         if it["id"] in existing:
+            yanki_ekle(existing[it["id"]], it)
             continue
         k = _anahtar(it)
         if k and k in gorulen:
+            if gorulen[k] in existing:
+                yanki_ekle(existing[gorulen[k]], it)
             continue
-        gorulen.add(k)
+        gorulen[k] = it["id"]
         it["first_seen"] = today
+        yanki_ekle(it, it)          # kendi sitesi 1 sayılır
         existing[it["id"]] = it
         new.append(it)
     return new
+
+
+def yanki_kurali(it: dict) -> None:
+    """Yankı eşiğini aşan gündem haberi: buyuk_gelisme=True, puan en az 8."""
+    it["yanki"] = len(it.get("yanki_siteler") or [])
+    esik = int(KURALLAR.get("yanki_esik", 4))
+    katlar = KURALLAR.get("gundem_kategoriler") or []
+    if it.get("category") in katlar and it["yanki"] >= esik:
+        it["buyuk_gelisme"] = True
+        if (it.get("relevance") or 0) < 8:
+            it["relevance"] = 8
+    else:
+        it["buyuk_gelisme"] = False
+
+
+def yanki_guncelle(existing: dict[str, dict]) -> int:
+    """Koşu sonunda tüm depoya kuralı uygular; büyük gelişme sayısını döndürür."""
+    for it in existing.values():
+        yanki_kurali(it)
+    return sum(1 for it in existing.values() if it.get("buyuk_gelisme"))
 
 
 # --------------------------------------------------------------- tanılama
@@ -184,8 +232,12 @@ Aşağıdaki başlıkları değerlendir:
   Aynı olayın farklı sitelerde, farklı dillerde ya da farklı günlerde çıkan
   haberleri kopyadır. Aynı konudaki FARKLI gelişmeler kopya değildir.
 
+Başlığın yanındaki [yankı N] aynı haberi N farklı sitenin yazdığını gösterir;
+yüksek yankı teknoloji gündemini belirleyen bir gelişmenin işaretidir.
+- neden: relevance 8 ve üstü için tek satırlık gerekçe (en fazla 12 kelime), yoksa null.
+
 SADECE şu JSON ile yanıt ver:
-{{"results": [{{"i": 0, "relevance": 8, "dup_of": null}}, ...]}}
+{{"results": [{{"i": 0, "relevance": 8, "dup_of": null, "neden": "..."}}, ...]}}
 
 Başlıklar:
 """
@@ -204,45 +256,59 @@ def _prompt() -> str:
 BAGLAM_MAX = 150   # filtreye bağlam olarak verilecek en fazla önceki başlık
 
 
-def _dup_baslik(d, batch: list[dict], baglam: list[str]) -> str | None:
+def _dup_baslik(d, batch: list[dict], baglam: list[dict]) -> str | None:
     """dup_of değerini (3 ya da "E12") kopyası olduğu başlığa çevirir."""
+    k = _dup_kayit(d, batch, baglam)
+    return k["title"] if k else None
+
+
+def _dup_kayit(d, batch: list[dict], baglam: list[dict]) -> dict | None:
+    """dup_of değerinin işaret ettiği kaydı (parti içi ya da bağlamdaki) döndürür."""
     try:
         if isinstance(d, str) and d.upper().startswith("E"):
-            son = baglam[-BAGLAM_MAX:]
-            return son[int(d[1:])]
-        return batch[int(d)]["title"]
+            return baglam[-BAGLAM_MAX:][int(d[1:])]
+        return batch[int(d)]
     except (ValueError, IndexError, TypeError):
         return None
 
 
-def llm_filter(items: list[dict], onceki: list[str] | None = None) -> list[dict]:
+def _satir(j: int, it: dict) -> str:
+    satir = f'{j}. [{it["category"]}] {it["title"]} ({_site(it) or it["source"]})'
+    if (it.get("yanki") or 0) >= 2:
+        satir += f' [yankı {it["yanki"]}]'
+    return satir
+
+
+def llm_filter(items: list[dict], onceki: list[dict] | None = None) -> list[dict]:
     """ANTHROPIC_API_KEY tanımlıysa puanla + mükerrer ele; yoksa hepsi geçer.
 
-    onceki: bu hafta daha önce bültene girmiş başlıklar. Her partiye bağlam
-    olarak verilir, önceki partilerde geçenler de listeye eklenir. Böylece
-    kopyalar parti ve koşu sınırını aşınca da yakalanır.
+    onceki: bu hafta daha önce bültene girmiş haber kayıtları. Her partiye
+    bağlam olarak verilir, önceki partilerde geçenler de listeye eklenir.
+    Böylece kopyalar parti ve koşu sınırını aşınca da yakalanır; kopyanın
+    sitesi kalan haberin yankı skoruna işlenir.
     """
     key = os.environ.get("ANTHROPIC_API_KEY")
     if not key or not items:
+        for it in items:
+            yanki_kurali(it)
         return items
     model = os.environ.get("ANTHROPIC_MODEL") or DEFAULT_MODEL
-    baglam: list[str] = list(onceki or [])
+    baglam: list[dict] = list(onceki or [])
     kept: list[dict] = []
     for i in range(0, len(items), BATCH):
         batch = items[i:i + BATCH]
-        listing = "\n".join(f'{j}. [{it["category"]}] {it["title"]} ({it.get("site") or it["source"]})'
-                            for j, it in enumerate(batch))
+        listing = "\n".join(_satir(j, it) for j, it in enumerate(batch))
         if baglam:
             son = baglam[-BAGLAM_MAX:]
             listing += ("\n\nBU HAFTA ZATEN BÜLTENDE (puanlama, sadece kopya kontrolü için):\n"
-                        + "\n".join(f"E{k}. {t}" for k, t in enumerate(son)))
+                        + "\n".join(f"E{k}. {t['title']}" for k, t in enumerate(son)))
         try:
             r = requests.post(API_URL, timeout=90, headers={
                 "x-api-key": key,
                 "anthropic-version": "2023-06-01",
                 "content-type": "application/json",
             }, json={
-                "model": model, "max_tokens": 2000,
+                "model": model, "max_tokens": 3000,
                 "messages": [{"role": "user", "content": _prompt() + listing}],
             })
             r.raise_for_status()
@@ -260,21 +326,30 @@ def llm_filter(items: list[dict], onceki: list[str] | None = None) -> list[dict]
         except Exception as ex:
             detail = getattr(getattr(ex, "response", None), "text", "") or ""
             print(f"[llm] hata, parti filtrelenmeden geçiyor: {ex} | detay: {detail[:300]}")
+            for it in batch:
+                yanki_kurali(it)
             kept += batch
             continue
         kopya = 0
         for j, it in enumerate(batch):
             s = scores.get(j, {})
             it["relevance"] = s.get("relevance")
+            if s.get("neden"):
+                it["neden"] = str(s["neden"])[:160]
             d = s.get("dup_of")
             if d is not None and d != j:
                 kopya += 1
                 it["_neden"] = "kopya"
-                it["_dup_of_baslik"] = _dup_baslik(d, batch, baglam)
+                kalan = _dup_kayit(d, batch, baglam)
+                it["_dup_of_baslik"] = kalan["title"] if kalan else None
+                if kalan is not None and kalan is not it:
+                    yanki_ekle(kalan, it)
+                    yanki_kurali(kalan)
                 continue
-            if s.get("relevance", 10) >= THRESHOLD:
+            yanki_kurali(it)                 # yankı eşiğini aşan gündem haberi 8'e çekilir
+            if (it.get("relevance") if it.get("relevance") is not None else 10) >= THRESHOLD:
                 kept.append(it)
-                baglam.append(it["title"])
+                baglam.append(it)
             else:
                 it["_neden"] = "esik"
         if kopya:
@@ -284,11 +359,8 @@ def llm_filter(items: list[dict], onceki: list[str] | None = None) -> list[dict]
 
 
 # ---------------------------------------------------------------- bülten
-def write_bulletin(new_items: list[dict]) -> tuple[Path, str]:
-    today = dt.date.today()
-    year, week, _ = today.isocalendar()
-    path = OUT_DIR / f"bulten-{year}-H{week:02d}.md"
-    OUT_DIR.mkdir(parents=True, exist_ok=True)
+def bulten_metni(new_items: list[dict], year: int, week: int) -> str:
+    """Haftalık markdown bülten gövdesi (dosyaya yazmaz)."""
     lines = [f"# Haber Radarı — {year} / {week}. Hafta", ""]
     ordered = sorted(new_items, key=lambda x: -(x.get("relevance") or 5))
     for cat, label in CATEGORY_LABELS.items():
@@ -303,9 +375,29 @@ def write_bulletin(new_items: list[dict]) -> tuple[Path, str]:
         lines.append("")
     if len(lines) == 2:
         lines.append("Bu hafta eşiği geçen haber bulunamadı.")
-    body = "\n".join(lines)
+    return "\n".join(lines)
+
+
+def write_bulletin(new_items: list[dict]) -> tuple[Path, str]:
+    year, week, _ = dt.date.today().isocalendar()
+    path = OUT_DIR / f"bulten-{year}-H{week:02d}.md"
+    OUT_DIR.mkdir(parents=True, exist_ok=True)
+    body = bulten_metni(new_items, year, week)
     path.write_text(body, encoding="utf-8")
     return path, body
+
+
+def hafta_haberleri(existing: dict[str, dict], yil: int, hafta: int) -> list[dict]:
+    """Verilen ISO haftasında ilk görülen ve eşiği geçen haberler."""
+    out = []
+    for i in existing.values():
+        try:
+            yh = dt.date.fromisoformat(i.get("first_seen") or "").isocalendar()[:2]
+        except ValueError:
+            continue
+        if yh == (yil, hafta) and (i.get("relevance") is None or i["relevance"] >= THRESHOLD):
+            out.append(i)
+    return out
 
 
 # --------------------------------------------------------------- e-posta

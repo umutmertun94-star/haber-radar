@@ -1,12 +1,16 @@
-"""Haber kaynakları: Google News RSS (anahtar kelime keşfi) + site RSS'leri."""
+"""Haber kaynakları: Google News RSS (anahtar kelime keşfi) + site RSS'leri
++ CISA KEV listesi + (anahtar varsa) Brave News araması."""
 from __future__ import annotations
 
+import datetime as dt
 import hashlib
+import os
 import re
 import time
 import urllib.parse
 
 import feedparser
+import requests
 
 UA = "haber-radar/0.1"
 # Google News, bot gibi görünen UA ve art arda gelen sorgularda sessizce boş yanıt verebiliyor
@@ -75,6 +79,51 @@ def fetch_google_news(src: dict) -> list[dict]:
         items += _parse_feed(url, kw.get("category", "genel-bt"),
                              src["id"], kw.get("limit", 15), agent=GN_UA, retries=2)
         time.sleep(1.5)   # 40+ sorguyu tek seferde ateşlemeyelim
+    if _brave_enabled() and src.get("brave", True):
+        items += fetch_brave_news(src)
+    return items
+
+
+# ------------------------------------------------------ Brave News (isteğe bağlı)
+BRAVE_URL = "https://api.search.brave.com/res/v1/news/search"
+BRAVE_PAUSE = 1.1            # ücretsiz katman 1 sorgu/sn
+
+
+def _brave_enabled() -> bool:
+    """ANTHROPIC_API_KEY deseninin aynısı: anahtar yoksa özellik sessizce kapalı."""
+    return bool(os.environ.get("BRAVE_API_KEY"))
+
+
+def fetch_brave_news(src: dict) -> list[dict]:
+    """Keşif sorgularını Brave News aramasından da geçirir (son 7 gün).
+
+    Google News'ün göstermediği siteleri yakalamak için ikinci bir keşif
+    motoru. Gerçek makale adresi döner, yönlendirme bağlantısı yok.
+    """
+    headers = {"Accept": "application/json", "X-Subscription-Token": os.environ["BRAVE_API_KEY"],
+               "User-Agent": UA}
+    lang = src.get("lang", "tr")
+    items: list[dict] = []
+    for n, kw in enumerate(src.get("keywords", [])):
+        if n:
+            time.sleep(BRAVE_PAUSE)
+        try:
+            r = requests.get(BRAVE_URL, headers=headers, timeout=25, params={
+                "q": kw["q"], "count": min(kw.get("limit", 15), 20), "freshness": "pw",
+                "search_lang": lang, "country": "tr" if lang == "tr" else "us"})
+            r.raise_for_status()
+            sonuclar = r.json().get("results", [])
+        except Exception as ex:
+            print(f"  [{src['id']}/brave] {kw['q'][:40]}: {ex}")
+            continue
+        for x in sonuclar:
+            pub = (x.get("page_age") or "")[:10] or None
+            it = make_item(x.get("title", ""), x.get("url", ""), kw.get("category", "genel-bt"),
+                           src["id"] + "-brave", pub, (x.get("meta_url") or {}).get("hostname"))
+            if it:
+                items.append(it)
+    if items:
+        print(f"  [{src['id']}/brave] {len(items)} sonuç")
     return items
 
 
@@ -83,4 +132,37 @@ def fetch_rss(src: dict) -> list[dict]:
     return _parse_feed(src["url"], src["category"], src["id"], src.get("limit", 20))
 
 
-FETCHERS = {"google_news": fetch_google_news, "rss": fetch_rss}
+# --------------------------------------------------- CISA KEV (aktif istismar)
+KEV_URL = "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+
+
+def fetch_kev(src: dict) -> list[dict]:
+    """CISA Known Exploited Vulnerabilities: son `days` günde eklenen kayıtlar.
+
+    Haftada 5-20 kayıt; hangisinin bültene gireceğine filtre karar verir
+    (kural 6: internetin temel altyapısını etkileyen açıklar).
+    """
+    days = int(src.get("days", 7))
+    sinir = (dt.date.today() - dt.timedelta(days=days)).isoformat()
+    try:
+        r = requests.get(src.get("url") or KEV_URL, timeout=40, headers={"User-Agent": UA})
+        r.raise_for_status()
+        kayitlar = r.json().get("vulnerabilities", [])
+    except Exception as ex:
+        print(f"  [{src['id']}] KEV alınamadı: {ex}")
+        return []
+    items: list[dict] = []
+    for v in kayitlar:
+        if (v.get("dateAdded") or "") < sinir:
+            continue
+        cve = v.get("cveID", "")
+        baslik = f"CISA KEV: {v.get('vendorProject', '')} {v.get('product', '')}, {v.get('vulnerabilityName', '')}"
+        it = make_item(baslik, f"https://nvd.nist.gov/vuln/detail/{cve}", src.get("category", "siber-guvenlik"),
+                       src["id"], v.get("dateAdded"), "CISA KEV")
+        if it:
+            it["ozet_ham"] = (v.get("shortDescription") or "")[:220]
+            items.append(it)
+    return items[: src.get("limit", 40)]
+
+
+FETCHERS = {"google_news": fetch_google_news, "rss": fetch_rss, "kev": fetch_kev}
