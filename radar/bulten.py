@@ -37,6 +37,11 @@ article h3{font:600 19px/1.4 "IBM Plex Sans",sans-serif;margin-bottom:4px}
 article h3 a{color:inherit;text-decoration:none}
 article h3 a:hover{text-decoration:underline;text-decoration-color:var(--accent)}
 article .kaynak{font:400 12px "IBM Plex Mono",monospace;color:var(--mute)}
+h3.alt{font:600 15px "IBM Plex Sans",sans-serif;color:var(--ink);margin:26px 0 2px}
+.sira article{margin:14px 0}
+.sira article h3{font-size:17px}
+.bayrak{margin-right:6px}
+.neden{font:400 14px/1.5 "IBM Plex Sans",sans-serif;color:var(--mute);margin-top:2px}
 </style></head><body>
 <header><div class="wrap">
   <h1>Bülten</h1>
@@ -48,13 +53,15 @@ article .kaynak{font:400 12px "IBM Plex Mono",monospace;color:var(--mute)}
 """
 
 
-def _madde(it: dict) -> str:
+def _madde(it: dict, bayrakli: bool = False) -> str:
     src = it.get("site") or it.get("source", "")
+    on = f'<span class="bayrak">{core.bayrak(it)}</span>' if bayrakli else ""
+    neden = f'<div class="neden">{it["neden"]}</div>' if bayrakli and it.get("buyuk_gelisme") and it.get("neden") else ""
     return "\n".join([
         "<article>",
-        f'<h3><a href="{it["url"]}" target="_blank" rel="noopener">{it["title"]}</a></h3>',
+        f'<h3>{on}<a href="{it["url"]}" target="_blank" rel="noopener">{it["title"]}</a></h3>',
         f'<div class="kaynak">{src} · {it.get("published") or it.get("first_seen", "")}</div>',
-        "</article>",
+        neden, "</article>",
     ])
 
 
@@ -63,6 +70,13 @@ def bulten_sayfasi(items: list[dict]) -> Path:
     today = dt.date.today(); yil, hafta, _ = today.isocalendar()
     etiket = f"{yil} · {hafta}. hafta"
     govde = []
+    sira = core.bulten_sirasi(items)
+    if sira:
+        govde.append('<section class="sira"><h2>Bülten sırası</h2>')
+        for bolum, grup in sira.items():
+            govde.append(f'<h3 class="alt">{core.BOLUM_ETIKET[bolum]}</h3>')
+            govde += [_madde(i, bayrakli=True) for i in grup]
+        govde.append("</section>")
     for cat, label in core.CATEGORY_LABELS.items():
         grup = [i for i in items if i["category"] == cat]
         if not grup:
@@ -80,7 +94,10 @@ def bulten_sayfasi(items: list[dict]) -> Path:
     (BULTEN_DIR / arsiv_adi).write_text(html, encoding="utf-8")
     (BULTEN_DIR / "veri.json").write_text(json.dumps([
         {"baslik": i["title"], "kaynak": i.get("site") or i.get("source"),
-         "url": i["url"], "kategori": i["category"]} for i in items],
+         "url": i["url"], "kategori": i["category"],
+         "ozne": i.get("ozne"), "ulke": i.get("ulke"), "bolum": core.bolum_of(i),
+         "yanki": i.get("yanki", 1), "buyuk_gelisme": bool(i.get("buyuk_gelisme")),
+         "neden": i.get("neden")} for i in items],
         ensure_ascii=False, indent=1), encoding="utf-8")
     return out
 

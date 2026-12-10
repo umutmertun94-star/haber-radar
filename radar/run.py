@@ -120,7 +120,10 @@ render();
 
 def write_dashboard(items: dict[str, dict]) -> Path:
     DOCS.mkdir(parents=True, exist_ok=True)
-    shown = [i for i in items.values()
+    shown = [{**i, "ozne": i.get("ozne"), "ulke": i.get("ulke"), "bolum": core.bolum_of(i),
+              "yanki": i.get("yanki", 1), "buyuk_gelisme": bool(i.get("buyuk_gelisme")),
+              "neden": i.get("neden")}
+             for i in items.values()
              if (i.get("relevance") is None or i["relevance"] >= core.THRESHOLD)]
     html = (TEMPLATE
             .replace("__ITEMS_JSON__", json.dumps(shown, ensure_ascii=False))

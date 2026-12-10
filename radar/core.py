@@ -407,10 +407,79 @@ def llm_filter(items: list[dict], onceki: list[dict] | None = None) -> list[dict
     return kept
 
 
+# ------------------------------------------------- bülten sırası (Görev 7)
+BOLUM_ETIKET = {"yz": "Yapay Zekâ", "bt": "Bilgi Teknolojileri", "radar": "btgm radar"}
+BULTEN_SIRASI_MAX = 30
+
+
+def bolum_of(it: dict) -> str:
+    """Filtre bölüm vermediyse (anahtarsız koşu, eski kayıt) kategoriden türet."""
+    b = it.get("bolum")
+    if b in BOLUM_ETIKET:
+        return b
+    if it.get("ozne") == "sirket":
+        return "radar"
+    return "yz" if it.get("category") in ("yapay-zeka", "ai-governance", "gundem") else "bt"
+
+
+def bayrak(it: dict) -> str:
+    """ulke kodundan bayrak emojisi; INT → 🌐; radar bölümünde 🤖."""
+    if bolum_of(it) == "radar":
+        return "🤖"
+    u = (it.get("ulke") or "").upper()
+    if u == "INT":
+        return "🌐"
+    if u == "EU":
+        return "🇪🇺"
+    if len(u) == 2 and u.isalpha():
+        return "".join(chr(0x1F1E6 + ord(c) - ord("A")) for c in u)
+    return "▫️"
+
+
+def _grup(it: dict) -> int:
+    if it.get("buyuk_gelisme"):
+        return 0
+    ozne = it.get("ozne")
+    if ozne == "merkez-bankasi":
+        return 1
+    if (it.get("ulke") or "").upper() == "TR" or it.get("category") == "turkiye":
+        return 2
+    if ozne == "uluslararasi-kurulus":
+        return 3
+    if ozne in ("duzenleyici", "kamu"):
+        return 4
+    return 5
+
+
+def bulten_sirasi(items: list[dict], max_n: int = BULTEN_SIRASI_MAX) -> dict[str, list[dict]]:
+    """Bülten düzenine en yakın sıra: bölüm → [haberler].
+
+    Bölüm içinde: büyük gelişmeler, merkez bankaları (art arda), Türkiye,
+    uluslararası kuruluşlar, diğer düzenleyici/kamu, şirketler; grup içinde
+    puana göre azalan. Toplam en fazla max_n haber.
+    """
+    sirali = sorted(items, key=lambda i: (_grup(i), -(i.get("relevance") or 5), i.get("title") or ""))
+    secim = sirali[:max_n]
+    out: dict[str, list[dict]] = {b: [] for b in BOLUM_ETIKET}
+    for it in secim:
+        out[bolum_of(it)].append(it)
+    return {b: v for b, v in out.items() if v}
+
+
 # ---------------------------------------------------------------- bülten
 def bulten_metni(new_items: list[dict], year: int, week: int) -> str:
     """Haftalık markdown bülten gövdesi (dosyaya yazmaz)."""
     lines = [f"# Haber Radarı — {year} / {week}. Hafta", ""]
+    sira = bulten_sirasi(new_items)
+    if sira:
+        lines.append("## Bülten sırası")
+        for bolum, grup in sira.items():
+            lines.append(f"### {BOLUM_ETIKET[bolum]}")
+            for it in grup:
+                src = it.get("site") or it["source"]
+                date = it.get("published") or it.get("first_seen") or ""
+                lines.append(f"- {bayrak(it)} [{it['title']}]({it['url']}) — {src}, {date}")
+            lines.append("")
     ordered = sorted(new_items, key=lambda x: -(x.get("relevance") or 5))
     for cat, label in CATEGORY_LABELS.items():
         group = [i for i in ordered if i["category"] == cat]
@@ -422,7 +491,7 @@ def bulten_metni(new_items: list[dict], year: int, week: int) -> str:
             date = it.get("published") or it.get("first_seen") or ""
             lines.append(f"- [{it['title']}]({it['url']}) — {src}, {date}")
         lines.append("")
-    if len(lines) == 2:
+    if not new_items:
         lines.append("Bu hafta eşiği geçen haber bulunamadı.")
     return "\n".join(lines)
 
