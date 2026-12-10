@@ -37,7 +37,7 @@ sources:
       - {q: "site:imf.org fintech OR digital payments",                category: merkez-bankaciligi, limit: 8}
       - {q: "site:mckinsey.com AI OR payments OR banking technology",  category: genel-bt,           limit: 8}
       - {q: "site:mas.gov.sg",                                         category: merkez-bankaciligi, limit: 6}
-      - {q: "site:bankingsupervision.europa.eu",                       category: merkez-bankaciligi, limit: 6}
+      - {q: "site:bankingsupervision.europa.eu",                       category: merkez-bankaciligi, limit: 10}  # 2026-12-10: 6→10
       - {q: "site:bde.es OR site:bancaditalia.it OR site:boj.or.jp",   category: merkez-bankaciligi, limit: 8}
       - {q: "site:centralbank.ie",                                     category: merkez-bankaciligi, limit: 5}
       - {q: "site:nationaltechnology.co.uk",                           category: genel-bt,           limit: 8}
@@ -137,3 +137,101 @@ sources:
       - {q: "financial sector cyberattack",         category: siber-guvenlik,     limit: 10}
       - {q: "data center energy AI",                category: veri-merkezi,       limit: 8}
       - {q: "banking operational resilience",       category: is-surekliligi,     limit: 6}
+
+  # ============================================================
+  # 2026-12-10 — Görev 3: "Merkezden Geleceğe" bülteninde kullanılan ama
+  # havuzda olmayan kaynaklar. RSS'ler 10 Aralık 2026'da doğrulandı (HTTP 200,
+  # ≥1 kayıt). RSS vermeyen ya da bot engelli siteler site: sorgusuna çevrildi.
+  # ============================================================
+
+  # ---- Merkez bankaları ve düzenleyiciler — RSS (2026-12-10)
+  - {id: bis-speeches,     type: rss, url: "https://www.bis.org/doclist/cbspeeches.rss",                            category: merkez-bankaciligi, limit: 12}
+  - {id: bis-press,        type: rss, url: "https://www.bis.org/doclist/all_pressrels.rss",                         category: merkez-bankaciligi, limit: 8}
+  - {id: fed-speeches,     type: rss, url: "https://www.federalreserve.gov/feeds/speeches.xml",                     category: merkez-bankaciligi, limit: 10}
+  - {id: boe-speeches,     type: rss, url: "https://www.bankofengland.co.uk/rss/speeches",                          category: merkez-bankaciligi, limit: 12}
+  - {id: boe-publications, type: rss, url: "https://www.bankofengland.co.uk/rss/publications",                      category: merkez-bankaciligi, limit: 10}
+  - {id: rbi-press,        type: rss, url: "https://rbi.org.in/pressreleases_rss.xml",                              category: merkez-bankaciligi, limit: 10}
+  - {id: rbi-speeches,     type: rss, url: "https://rbi.org.in/speeches_rss.xml",                                   category: merkez-bankaciligi, limit: 8}
+  - {id: fsb,              type: rss, url: "https://www.fsb.org/feed/",                                             category: merkez-bankaciligi, limit: 10}
+  - {id: fca-news,         type: rss, url: "https://www.fca.org.uk/news/rss.xml",                                   category: merkez-bankaciligi, limit: 10}
+
+  # ---- Merkez bankaları ve düzenleyiciler — Google News site: takibi (2026-12-10)
+  # bankofcanada.ca ve rba.gov.au RSS'leri bot isteğine 403 veriyor → sorgu.
+  - id: gnews-kurumlar
+    type: google_news
+    lang: en
+    keywords:
+      - {q: "site:pbc.gov.cn",                                         category: merkez-bankaciligi, limit: 8}  # /en yolu GN'de boş dönüyor
+      - {q: "\"People's Bank of China\" AI",                           category: merkez-bankaciligi, limit: 8}
+      - {q: "site:bankofcanada.ca",                                    category: merkez-bankaciligi, limit: 8}
+      - {q: "site:rba.gov.au",                                         category: merkez-bankaciligi, limit: 8}
+      - {q: "site:hkma.gov.hk",                                        category: merkez-bankaciligi, limit: 8}
+      - {q: "site:eba.europa.eu",                                      category: merkez-bankaciligi, limit: 8}
+      - {q: "site:esrb.europa.eu",                                     category: merkez-bankaciligi, limit: 6}
+      - {q: "site:finma.ch",                                           category: merkez-bankaciligi, limit: 6}
+      - {q: "site:dfs.ny.gov",                                         category: merkez-bankaciligi, limit: 6}
+      - {q: "site:iosco.org",                                          category: merkez-bankaciligi, limit: 6}
+      - {q: "site:europarl.europa.eu ECB OR \"artificial intelligence\"", category: ai-governance,  limit: 8}
+
+  # ---- Basın — RSS (2026-12-10)
+  - {id: politico-eu,      type: rss, url: "https://www.politico.eu/feed/",                                         category: ai-governance,      limit: 12}
+  - {id: cybersecuritydive,type: rss, url: "https://www.cybersecuritydive.com/feeds/news/",                         category: siber-guvenlik,     limit: 10}
+  - {id: bankingdive,      type: rss, url: "https://www.bankingdive.com/feeds/news/",                               category: merkez-bankaciligi, limit: 10}
+  - {id: quantumcomputingreport, type: rss, url: "https://quantumcomputingreport.com/feed/",                        category: kuantum,            limit: 8}
+  - {id: techpolicypress,  type: rss, url: "https://www.techpolicy.press/rss/feed.xml",                             category: ai-governance,      limit: 10}
+  - {id: techcrunch,       type: rss, url: "https://techcrunch.com/feed/",                                          category: yapay-zeka,         limit: 12}  # genel akış; techcrunch-ai kalır
+  - {id: theverge-ai,      type: rss, url: "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",     category: yapay-zeka,         limit: 10}
+
+  # ---- Basın — Google News site: takibi (2026-12-10)
+  - id: gnews-basin
+    type: google_news
+    lang: en
+    keywords:
+      - {q: "site:centralbanking.com AI OR \"artificial intelligence\"", category: merkez-bankaciligi, limit: 12}
+      - {q: "site:centralbanking.com cyber OR quantum",                category: merkez-bankaciligi, limit: 12}
+      - {q: "site:centralbanking.com",                                 category: merkez-bankaciligi, limit: 15}
+      - {q: "site:reuters.com \"central bank\" AI OR cyber OR quantum", category: merkez-bankaciligi, limit: 15}
+      - {q: "site:reuters.com regulator \"artificial intelligence\" banks", category: merkez-bankaciligi, limit: 15}
+      - {q: "site:bloomberg.com \"central bank\" AI OR cyber",          category: merkez-bankaciligi, limit: 8}
+      - {q: "site:ft.com \"central bank\" AI OR cyber OR quantum",      category: merkez-bankaciligi, limit: 8}
+      - {q: "site:insurancejournal.com cyber OR AI regulator",         category: siber-guvenlik,     limit: 8}
+      - {q: "site:insurancebusinessmag.com cyber",                     category: siber-guvenlik,     limit: 6}
+      - {q: "site:kz.kursiv.media/en",                                 category: merkez-bankaciligi, limit: 8}
+      - {q: "site:bastillepost.com central bank",                      category: merkez-bankaciligi, limit: 6}
+      - {q: "site:coinedition.com central bank",                       category: merkez-bankaciligi, limit: 4}
+      - {q: "site:fortune.com AI OR cyber \"central bank\" OR banks",   category: genel-bt,           limit: 8}
+
+  # ---- Güvenlik ve standart kurumları (2026-12-10)
+  - {id: ncsc-uk,          type: rss, url: "https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml",            category: siber-guvenlik,     limit: 8}
+  - {id: nist-news,        type: rss, url: "https://www.nist.gov/news-events/news/rss.xml",                         category: kuantum,            limit: 8}
+  - {id: cloudflare-blog,  type: rss, url: "https://blog.cloudflare.com/rss/",                                      category: genel-bt,           limit: 8}
+  - id: gnews-guvenlik-kurumlari
+    type: google_news
+    lang: en
+    keywords:
+      - {q: "site:nsa.gov",                                            category: siber-guvenlik,     limit: 8}
+      - {q: "site:aisi.gov.uk",                                        category: yapay-zeka,         limit: 6}
+      - {q: "site:enisa.europa.eu",                                    category: siber-guvenlik,     limit: 6}
+
+  # ---- Türkiye — RSS (2026-12-10)
+  - {id: aa-bilim,         type: rss, url: "https://www.aa.com.tr/tr/rss/default?cat=bilim-teknoloji",              category: turkiye,            limit: 10}
+  - {id: aa-ekonomi,       type: rss, url: "https://www.aa.com.tr/tr/rss/default?cat=ekonomi",                      category: turkiye,            limit: 10}
+  - {id: donanimhaber,     type: rss, url: "https://www.donanimhaber.com/rss/tum/",                                 category: turkiye,            limit: 15}  # hacim yüksek, filtre eler
+  - {id: webrazzi,         type: rss, url: "https://webrazzi.com/feed/",                                            category: turkiye,            limit: 8}
+
+  # ---- Türkiye — Google News site: takibi (2026-12-10)
+  - id: gnews-turkiye-kurumlar
+    type: google_news
+    lang: tr
+    keywords:
+      - {q: "site:bilimteknik.tubitak.gov.tr",                         category: turkiye,            limit: 8}
+      - {q: "site:tubitak.gov.tr yapay zeka OR kuantum OR siber",      category: turkiye,            limit: 8}
+      - {q: "site:t24.com.tr yapay zeka OR siber",                     category: turkiye,            limit: 8}
+      - {q: "site:gazeteoksijen.com yapay zeka OR siber OR SPK",       category: turkiye,            limit: 8}
+      - {q: "site:spk.gov.tr",                                         category: turkiye,            limit: 8}
+      - {q: "site:kvkk.gov.tr",                                        category: turkiye,            limit: 8}
+      - {q: "site:bddk.org.tr",                                        category: turkiye,            limit: 8}
+      - {q: "site:tcmb.gov.tr",                                        category: turkiye,            limit: 8}
+      - {q: "\"Siber Güvenlik Başkanlığı\"",                           category: turkiye,            limit: 8}
+      - {q: "site:resmigazete.gov.tr yapay zeka OR siber OR bilişim",  category: turkiye,            limit: 8}
+      - {q: "site:cbddo.gov.tr",                                       category: turkiye,            limit: 6}
