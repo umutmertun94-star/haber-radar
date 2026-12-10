@@ -31,7 +31,7 @@ haberler:
   # ---- ayrıntılı haber dosyasında kalan ya da bültenden çıkarılanlar
   - {karar: elendi, ara: "finma", url: "reuters.com", not: "Reuters: Swiss regulator warns of rising cyberattack risk. Düzenleyici risk raporu, editör çıkardı"}
   - {karar: elendi, ara: "new york regulator.*ai|nydfs.*agentic", url: "https://www.finextra.com/newsarticle/48858/new-york-regulator-seeks-details-of-ai-use-in-financial-services", not: "Bilgi talebi, karar yok"}
-  - {karar: elendi, ara: "ai security institute|aisi", url: "https://nationaltechnology.co.uk/UK_AI_Security_Institute_Says_OpenAI_Model_Cyber_Test_In_Five_Hours.php", not: "Test sonucu"}
+  - {karar: elendi, ara: "ai security institute|\\baisi\\b", url: "https://nationaltechnology.co.uk/UK_AI_Security_Institute_Says_OpenAI_Model_Cyber_Test_In_Five_Hours.php", not: "Test sonucu"}
   - {karar: elendi, ara: "siber dayanıklılık|kritik kuruluş", url: "https://t24.com.tr/gundem/kritik-kuruluslara-yapay-zek-sinirlamasi-veri-aktarimi-yasaklanacak-her-yil-siber-tatbikat-yapilacak,1362331", not: "Taslak yönetmelik. Radar yine de yakalamalı, puan 7 uygun"}
   - {karar: elendi, ara: "gmo|central bank speeches", url: "https://www.gmo.com/americas/research-library/what-can-ai-tell-us-about-central-bank-policy_whitepaper/", not: "Araştırma yazısı"}
   - {karar: elendi, ara: "anthropic.*(pause|legislation)|amodei", url: "https://www.ciodive.com/news/anthropic-doubles-down-AI-legislation/876077/", not: "Şirket politikası haberi, iki hafta üst üste çıkarıldı"}
