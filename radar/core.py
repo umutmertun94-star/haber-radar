@@ -14,6 +14,26 @@ import requests
 ROOT = Path(__file__).resolve().parent.parent
 DATA_FILE = ROOT / "data" / "items.json"
 OUT_DIR = ROOT / "output"
+ELENEN_FILE = ROOT / "data" / "elenenler.json"
+KOSU_FILE = ROOT / "data" / "kosu-ozeti.json"
+
+# USD / 1M token (girdi, çıktı); model adının başına göre eşleşir
+FIYAT = {
+    "claude-haiku-4-5": (1.0, 5.0),
+    "claude-sonnet-4-5": (3.0, 15.0),
+    "claude-opus-4": (15.0, 75.0),
+    "claude-haiku": (1.0, 5.0),
+    "claude-sonnet": (3.0, 15.0),
+    "claude-fable": (3.0, 15.0),
+}
+LLM_STATS = {"cagri": 0, "girdi_token": 0, "cikti_token": 0, "model": None}
+
+
+def llm_maliyet() -> float:
+    """Bu koşunun yaklaşık LLM maliyeti (USD)."""
+    model = LLM_STATS.get("model") or ""
+    gi, ci = next((v for k, v in FIYAT.items() if model.startswith(k)), (3.0, 15.0))
+    return round(LLM_STATS["girdi_token"] / 1e6 * gi + LLM_STATS["cikti_token"] / 1e6 * ci, 4)
 
 CATEGORY_LABELS = {
     "yapay-zeka": "Yapay Zeka",
@@ -36,7 +56,8 @@ def load() -> dict[str, dict]:
 
 def save(items: dict[str, dict], keep_days: int = 45) -> None:
     cutoff = (dt.date.today() - dt.timedelta(days=keep_days)).isoformat()
-    kept = [i for i in items.values() if (i.get("first_seen") or "9999") >= cutoff]
+    kept = [{k: v for k, v in i.items() if not k.startswith("_")}
+            for i in items.values() if (i.get("first_seen") or "9999") >= cutoff]
     DATA_FILE.parent.mkdir(parents=True, exist_ok=True)
     DATA_FILE.write_text(json.dumps(
         sorted(kept, key=lambda x: x.get("first_seen") or "", reverse=True),
@@ -75,6 +96,49 @@ def merge(existing: dict[str, dict], fetched: list[dict]) -> list[dict]:
         new.append(it)
     return new
 
+
+# --------------------------------------------------------------- tanılama
+def _json_oku(path: Path) -> list:
+    try:
+        return json.loads(path.read_text(encoding="utf-8")) if path.exists() else []
+    except ValueError:
+        return []
+
+
+def elenenler_kaydet(elenen: list[dict], keep_days: int = 21) -> int:
+    """Eşiği geçemeyen / kopya sayılan haberleri data/elenenler.json'a ekler.
+
+    Kaçak analizi için: bir haber bültende yoksa kaynaktan mı gelmedi, filtre
+    mi eledi, kopya mı sayıldı buradan anlaşılır. keep_days'ten eskisi düşer.
+    """
+    cutoff = (dt.date.today() - dt.timedelta(days=keep_days)).isoformat()
+    mevcut = {e["id"]: e for e in _json_oku(ELENEN_FILE) if (e.get("first_seen") or "9999") >= cutoff}
+    for it in elenen:
+        mevcut[it["id"]] = {
+            "id": it["id"], "title": it["title"], "url": it["url"],
+            "site": it.get("site"), "source": it.get("source"), "category": it.get("category"),
+            "relevance": it.get("relevance"), "dup_of_baslik": it.get("_dup_of_baslik"),
+            "first_seen": it.get("first_seen"), "neden": it.get("_neden") or "esik",
+        }
+    ELENEN_FILE.write_text(json.dumps(
+        sorted(mevcut.values(), key=lambda x: x.get("first_seen") or "", reverse=True),
+        ensure_ascii=False, indent=1), encoding="utf-8")
+    return len(mevcut)
+
+
+def kosu_ozeti_kaydet(kaynaklar: dict[str, dict], elenen: int, keep: int = 30) -> dict:
+    """Koşu başına kaynak sayaçları + LLM çağrı/token/maliyet; son keep koşu tutulur."""
+    toplam = {k: sum(v.get(k, 0) for v in kaynaklar.values()) for k in ("taranan", "yeni", "gecen")}
+    toplam["elenen"] = elenen
+    kayit = {
+        "tarih": dt.datetime.now().strftime("%Y-%m-%dT%H:%M"),
+        "toplam": toplam,
+        "llm": {**LLM_STATS, "maliyet_usd": llm_maliyet()},
+        "kaynaklar": kaynaklar,
+    }
+    kosu = (_json_oku(KOSU_FILE) + [kayit])[-keep:]
+    KOSU_FILE.write_text(json.dumps(kosu, ensure_ascii=False, indent=1), encoding="utf-8")
+    return kayit
 
 # ------------------------------------------------- Anthropic API: filtre
 API_URL = "https://api.anthropic.com/v1/messages"
@@ -140,6 +204,17 @@ def _prompt() -> str:
 BAGLAM_MAX = 150   # filtreye bağlam olarak verilecek en fazla önceki başlık
 
 
+def _dup_baslik(d, batch: list[dict], baglam: list[str]) -> str | None:
+    """dup_of değerini (3 ya da "E12") kopyası olduğu başlığa çevirir."""
+    try:
+        if isinstance(d, str) and d.upper().startswith("E"):
+            son = baglam[-BAGLAM_MAX:]
+            return son[int(d[1:])]
+        return batch[int(d)]["title"]
+    except (ValueError, IndexError, TypeError):
+        return None
+
+
 def llm_filter(items: list[dict], onceki: list[str] | None = None) -> list[dict]:
     """ANTHROPIC_API_KEY tanımlıysa puanla + mükerrer ele; yoksa hepsi geçer.
 
@@ -171,7 +246,13 @@ def llm_filter(items: list[dict], onceki: list[str] | None = None) -> list[dict]
                 "messages": [{"role": "user", "content": _prompt() + listing}],
             })
             r.raise_for_status()
-            text = "".join(b.get("text", "") for b in r.json()["content"])
+            yanit = r.json()
+            kullanim = yanit.get("usage", {})
+            LLM_STATS["cagri"] += 1
+            LLM_STATS["girdi_token"] += kullanim.get("input_tokens", 0)
+            LLM_STATS["cikti_token"] += kullanim.get("output_tokens", 0)
+            LLM_STATS["model"] = yanit.get("model") or model
+            text = "".join(b.get("text", "") for b in yanit["content"])
             text = text.replace("```json", "").replace("```", "").strip()
             start = text.find("{")
             data, _ = json.JSONDecoder().raw_decode(text[start:])
@@ -188,10 +269,14 @@ def llm_filter(items: list[dict], onceki: list[str] | None = None) -> list[dict]
             d = s.get("dup_of")
             if d is not None and d != j:
                 kopya += 1
+                it["_neden"] = "kopya"
+                it["_dup_of_baslik"] = _dup_baslik(d, batch, baglam)
                 continue
             if s.get("relevance", 10) >= THRESHOLD:
                 kept.append(it)
                 baglam.append(it["title"])
+            else:
+                it["_neden"] = "esik"
         if kopya:
             print(f"[llm] parti {i // BATCH + 1}: {kopya} kopya elendi")
     print(f"[llm] {len(items)} haberden {len(kept)} tanesi bültene girdi")

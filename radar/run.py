@@ -132,6 +132,7 @@ def main() -> int:
     cfg = yaml.safe_load((ROOT / "sources.yaml").read_text(encoding="utf-8"))
     existing = core.load()
     all_new: list[dict] = []
+    sayac: dict[str, dict] = {}        # kaynak başına taranan / yeni / gecen
     for src in cfg["sources"]:
         if not src.get("enabled", True):
             continue
@@ -144,6 +145,7 @@ def main() -> int:
             print(f"[{src['id']}] HATA: {ex}"); continue
         new = core.merge(existing, fetched)
         all_new += new
+        sayac[src["id"]] = {"taranan": len(fetched), "yeni": len(new), "gecen": 0}
         print(f"[{src['id']}] {len(fetched)} haber tarandı, {len(new)} yeni")
 
     # kopya kontrolü için son 7 günde bültene girmiş başlıklar
@@ -153,11 +155,18 @@ def main() -> int:
               if i["id"] not in yeni_id and (i.get("first_seen") or "") >= sinir
               and (i.get("relevance") is None or i["relevance"] >= core.THRESHOLD)]
     filtered = core.llm_filter(all_new, onceki)
-    # eşiği geçemeyenler depodan da düşsün ki dashboard temiz kalsın
-    dropped = {i["id"] for i in all_new} - {i["id"] for i in filtered}
-    for did in dropped:
-        existing.pop(did, None)
+    # eşiği geçemeyenler depodan düşer ama elenenler.json'da 21 gün izi kalır
+    gecen_id = {i["id"] for i in filtered}
+    elenen = [i for i in all_new if i["id"] not in gecen_id]
+    for i in elenen:
+        existing.pop(i["id"], None)
+    for i in filtered:
+        sayac.setdefault(i["source"], {"taranan": 0, "yeni": 0, "gecen": 0})["gecen"] += 1
     core.save(existing)
+    n_elenen = core.elenenler_kaydet(elenen)
+    ozet = core.kosu_ozeti_kaydet(sayac, len(elenen))
+    print(f"[tanı] {len(elenen)} elenen kaydedildi (toplam {n_elenen}); "
+          f"LLM {ozet['llm']['cagri']} çağrı, ~${ozet['llm']['maliyet_usd']}")
 
     # Bülten yalnızca bu koşunun yenilerinden değil, haftanın TÜM geçen
     # haberlerinden kurulur. Aynı hafta ikinci kez çalışınca (elle tetikleme,
