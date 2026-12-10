@@ -9,7 +9,7 @@ from pathlib import Path
 import yaml
 
 from . import core
-from .bulten import bulten_sayfasi
+from .bulten import arsiv_temizle, bulten_sayfasi
 from .fetchers import FETCHERS
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -176,6 +176,8 @@ def main() -> int:
     write_dashboard(existing)
     b = bulten_sayfasi(haftalik)
     print(f"Bülten sayfası: {b}")
+    for p in arsiv_temizle():
+        print(f"[arşiv] 45 günden eski, silindi: {p.relative_to(ROOT)}")
     if filtered:
         yr, wk = hafta
         core.send_email(f"Haber Radarı — {yr}/{wk}. hafta ({len(haftalik)} haber)", body)

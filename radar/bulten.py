@@ -83,3 +83,31 @@ def bulten_sayfasi(items: list[dict]) -> Path:
          "url": i["url"], "kategori": i["category"]} for i in items],
         ensure_ascii=False, indent=1), encoding="utf-8")
     return out
+
+
+# ------------------------------------------------------------- arşiv temizliği
+HAFTA_DOSYASI = re.compile(r"(?:arsiv|bulten)-(\d{4})-H(\d{2})\.(?:html|md)$")
+
+
+def arsiv_temizle(keep_days: int = 45, dry_run: bool = False) -> list[Path]:
+    """Haftası keep_days'ten eski bülten dosyalarını siler.
+
+    data/items.json'daki 45 günlük haber penceresiyle aynı mantık: haftanın
+    son günü (pazar) sınırdan eskiyse docs/bulten/arsiv-YYYY-HWW.html ve
+    output/bulten-YYYY-HWW.md silinir. Silinenlerin listesini döndürür.
+    """
+    cutoff = dt.date.today() - dt.timedelta(days=keep_days)
+    silinen: list[Path] = []
+    for p in list(BULTEN_DIR.glob("arsiv-*.html")) + list(core.OUT_DIR.glob("bulten-*.md")):
+        m = HAFTA_DOSYASI.search(p.name)
+        if not m:
+            continue
+        try:
+            hafta_sonu = dt.date.fromisocalendar(int(m[1]), int(m[2]), 7)
+        except ValueError:
+            continue
+        if hafta_sonu < cutoff:
+            if not dry_run:
+                p.unlink()
+            silinen.append(p)
+    return silinen

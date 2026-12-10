@@ -14,6 +14,9 @@ aynı kurulum mantığı, aynı "bilgisayarda hiçbir şey çalışmaz" prensibi
   farklı sitelerdeki kopyalarını tekilleştirir (anahtar yoksa filtresiz çalışır)
 - **Çıktı**: haftalık markdown bülten (başlık+link) + GitHub Pages dashboard +
   e-posta. `docs/news.json` mevcut bülten üretici uygulamanıza da beslenebilir.
+- **Saklama**: haber kayıtları, bülten arşiv sayfaları ve markdown bültenler
+  45 gün tutulur; daha eskisi bir sonraki taramada otomatik silinir.
+- **Zamanlama**: pazar, pazartesi, çarşamba, cuma 07:00 TSİ (`weekly.yml`).
 
 ## Kurulum (Etkinlik Radarı ile aynı: repo → dosya yükle → Actions → Pages)
 
