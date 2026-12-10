@@ -200,6 +200,9 @@ def main() -> int:
     for p in arsiv_temizle():
         print(f"[arşiv] 45 günden eski, silindi: {p.relative_to(ROOT)}")
     eposta(existing, filtered, hafta)
+    sifir = [k for k, v in sayac.items() if v["taranan"] == 0]
+    if sifir:
+        print("\n[sağlık] bu koşuda 0 kayıt dönen kaynaklar: " + ", ".join(sorted(sifir)))
     print(f"\n{len(haftalik)} haber bültende → {path}")
     return 0
 

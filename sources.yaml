@@ -2,8 +2,8 @@
 # Haber Radarı — kaynak havuzu (v2: öncelikli kaynak listesi)
 # type: google_news (anahtar kelime/site keşfi) | rss (site takibi)
 # Öncelik → limit değerine yansır (1. öncelik daha fazla başlık çeker).
-# "# doğrulanacak" notlu feed'ler ilk çalıştırma logunda 0 çekerse
-# adresi düzeltilecek demektir (Claude Code oturumu işi).
+# Kaynak sağlığı: python tools/feed_saglik.py (ya da Actions → "Kaynak sağlık
+# kontrolü") docs/saglik.json yazar; 0 kayıt dönenler koşu logunun sonunda listelenir.
 # ============================================================
 
 # 2026-12-10 — Görev 5: filtre kuralları (kod yerine buradan ayarlanır)
@@ -15,19 +15,19 @@ sources:
 
   # ================= 1. ÖNCELİK — RSS =================
   - {id: fed-press,        type: rss, url: "https://www.federalreserve.gov/feeds/press_all.xml",                   category: merkez-bankaciligi, limit: 15}
-  - {id: ecb-press,        type: rss, url: "https://www.ecb.europa.eu/rss/press.html",                             category: merkez-bankaciligi, limit: 15}  # doğrulanacak
-  - {id: boe-news,         type: rss, url: "https://www.bankofengland.co.uk/rss/news",                             category: merkez-bankaciligi, limit: 12}  # doğrulanacak
+  - {id: ecb-press,        type: rss, url: "https://www.ecb.europa.eu/rss/press.html",                             category: merkez-bankaciligi, limit: 15}  # 2026-12-10 doğrulandı
+  - {id: boe-news,         type: rss, url: "https://www.bankofengland.co.uk/rss/news",                             category: merkez-bankaciligi, limit: 12}  # 2026-12-10 doğrulandı
   - {id: ledgerinsights,   type: rss, url: "https://www.ledgerinsights.com/feed/",                                 category: merkez-bankaciligi, limit: 15}
   - {id: finextra,         type: rss, url: "https://www.finextra.com/rss/headlines.aspx",                          category: merkez-bankaciligi, limit: 15}
   - {id: pymnts,           type: rss, url: "https://www.pymnts.com/feed/",                                         category: merkez-bankaciligi, limit: 15}
   - {id: quantuminsider,   type: rss, url: "https://thequantuminsider.com/feed/",                                  category: kuantum,            limit: 12}
-  - {id: qz,               type: rss, url: "https://qz.com/rss",                                                   category: genel-bt,           limit: 10}  # doğrulanacak
+  - {id: qz,               type: rss, url: "https://qz.com/rss",                                                   category: genel-bt,           limit: 10}  # 2026-12-10 doğrulandı
   - {id: techcrunch-ai,    type: rss, url: "https://techcrunch.com/category/artificial-intelligence/feed/",        category: yapay-zeka,         limit: 15}
   - {id: mit-techreview,   type: rss, url: "https://www.technologyreview.com/feed/",                               category: yapay-zeka,         limit: 12}
   - {id: cepa,             type: rss, url: "https://cepa.org/feed/",                                               category: ai-governance,      limit: 10}
   - {id: cepr-net,         type: rss, url: "https://cepr.net/feed/",                                               category: merkez-bankaciligi, limit: 8}
   - {id: ciodive,          type: rss, url: "https://www.ciodive.com/feeds/news/",                                  category: genel-bt,           limit: 12}
-  - {id: chip-tr,          type: rss, url: "https://www.chip.com.tr/rss",                                          category: turkiye,            limit: 10}  # doğrulanacak
+  - {id: chip-tr,          type: rss, url: "https://www.chip.com.tr/rss",                                          category: turkiye,            limit: 10}  # 2026-12-10 doğrulandı
   - {id: shiftdelete,      type: rss, url: "https://shiftdelete.net/feed",                                         category: turkiye,            limit: 10}
 
   # ============ 1. ÖNCELİK — RSS'siz/paywall → Google News site: takibi ============
@@ -49,8 +49,8 @@ sources:
 
   # ================= 2. ÖNCELİK — RSS =================
   - {id: fintechtimes,     type: rss, url: "https://thefintechtimes.com/feed/",                                    category: merkez-bankaciligi, limit: 10}
-  - {id: computerweekly,   type: rss, url: "https://www.computerweekly.com/rss/All-Computer-Weekly-content.xml",   category: genel-bt,           limit: 10}  # doğrulanacak
-  - {id: yahoo-finance,    type: rss, url: "https://finance.yahoo.com/news/rssindex",                              category: genel-bt,           limit: 10}  # doğrulanacak
+  - {id: computerweekly,   type: rss, url: "https://www.computerweekly.com/rss/All-Computer-Weekly-content.xml",   category: genel-bt,           limit: 10}  # 2026-12-10 doğrulandı
+  # yahoo-finance RSS 404 (2026-12-10) → gnews-oncelik2 içinde site:finance.yahoo.com sorgusu
   - {id: arstechnica,      type: rss, url: "https://feeds.arstechnica.com/arstechnica/index",                      category: yapay-zeka,         limit: 10}
   - {id: crowdfundinsider, type: rss, url: "https://www.crowdfundinsider.com/feed/",                               category: merkez-bankaciligi, limit: 8}
   - {id: lse-business,     type: rss, url: "https://blogs.lse.ac.uk/businessreview/feed/",                         category: ai-governance,      limit: 6}
@@ -70,9 +70,10 @@ sources:
       - {q: "site:fstech.co.uk",                                       category: merkez-bankaciligi, limit: 6}
       - {q: "site:cepr.org",                                           category: merkez-bankaciligi, limit: 6}
       - {q: "site:nasdaq.com central bank OR AI OR fintech",           category: genel-bt,           limit: 6}
+      - {q: "site:finance.yahoo.com central bank OR AI OR cyber",       category: genel-bt,           limit: 10}  # 2026-12-10: yahoo RSS yerine
 
   # ================= 3. ÖNCELİK — RSS =================
-  - {id: moscowtimes,      type: rss, url: "https://www.themoscowtimes.com/rss/news",                              category: genel-bt,           limit: 5}  # doğrulanacak
+  - {id: moscowtimes,      type: rss, url: "https://www.themoscowtimes.com/rss/news",                              category: genel-bt,           limit: 5}  # 2026-12-10 doğrulandı
   - {id: techafrica,       type: rss, url: "https://techafricanews.com/feed/",                                     category: genel-bt,           limit: 5}
   - {id: globalgovfin,     type: rss, url: "https://globalgovernmentfinance.com/feed/", category: merkez-bankaciligi, limit: 5}
   - {id: slashdot,         type: rss, url: "https://rss.slashdot.org/Slashdot/slashdotMain",                       category: genel-bt,           limit: 6}

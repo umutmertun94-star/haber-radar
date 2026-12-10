@@ -1,0 +1,32 @@
+name: Kaynak sağlık kontrolü
+
+on:
+  workflow_dispatch:
+    inputs:
+      hizli:
+        description: "Google News gruplarında yalnızca ilk 3 sorgu"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+jobs:
+  saglik:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Bağımlılıkları kur
+        run: pip install -r requirements.txt
+      - name: Kaynakları dene
+        run: python tools/feed_saglik.py ${{ inputs.hizli && '--hizli' || '' }}
+      - name: docs/saglik.json'u commit'le
+        run: |
+          git config user.name "haber-radar-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add docs/saglik.json
+          git diff --staged --quiet || git commit -m "Kaynak sağlık raporu: $(date +%Y-%m-%d)"
+          git push
