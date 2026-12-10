@@ -116,27 +116,55 @@ sources:
       - {q: "USOM uyarı",                           category: siber-guvenlik,     limit: 5}
 
   # ============ Genel keşif (listenizde OLMAYAN siteleri yakalar) ============
+  # 2026-12-10 (Görev 4): keşif limitleri 10→25, hacmi filtre eler. Yalnızca
+  # ödeme sistemi / dijital para / veri merkezi yatırım sorguları kısıldı.
   - id: gnews-kesif-tr
     type: google_news
     lang: tr
     keywords:
-      - {q: "yapay zeka düzenleme",       category: ai-governance,      limit: 10}
-      - {q: "merkez bankası yapay zeka",  category: merkez-bankaciligi, limit: 10}
-      - {q: "siber saldırı banka",        category: siber-guvenlik,     limit: 10}
-      - {q: "kuantum bilgisayar",         category: kuantum,            limit: 8}
-      - {q: "veri merkezi yatırım",       category: veri-merkezi,       limit: 8}
-      - {q: "dijital türk lirası",        category: merkez-bankaciligi, limit: 8}
+      - {q: "yapay zeka düzenleme",       category: ai-governance,      limit: 25}
+      - {q: "merkez bankası yapay zeka",  category: merkez-bankaciligi, limit: 25}
+      - {q: "siber saldırı banka",        category: siber-guvenlik,     limit: 25}
+      - {q: "kuantum bilgisayar",         category: kuantum,            limit: 25}
+      - {q: "veri merkezi yatırım",       category: veri-merkezi,       limit: 4}   # 8→4
+      - {q: "dijital türk lirası",        category: merkez-bankaciligi, limit: 3}   # 8→3
+      # --- 2026-12-10 eklenenler (bültenin seçim çizgisi)
+      - {q: "yerli yapay zeka modeli",                       category: turkiye,        limit: 15}
+      - {q: "Türkçe büyük dil modeli",                       category: turkiye,        limit: 15}
+      - {q: "TÜBİTAK yapay zeka",                            category: turkiye,        limit: 15}
+      - {q: "SPK OR BDDK OR TCMB yapay zeka",                category: turkiye,        limit: 15}
+      - {q: "KVKK yapay zeka düzenleme",                     category: ai-governance,  limit: 10}
+      - {q: "yapay zeka kanun teklifi OR yasa",              category: ai-governance,  limit: 10}
+      - {q: "siber dayanıklılık yönetmelik OR taslak",       category: siber-guvenlik, limit: 10}
+      - {q: "kritik altyapı siber güvenlik",                 category: siber-guvenlik, limit: 10}
+      - {q: "kuantum Türkiye yol haritası OR yatırım",       category: kuantum,        limit: 8}
+      - {q: "kamu yapay zeka stratejisi",                    category: ai-governance,  limit: 10}
   - id: gnews-kesif-en
     type: google_news
     lang: en
     keywords:
-      - {q: "central bank artificial intelligence", category: merkez-bankaciligi, limit: 10}
-      - {q: "CBDC digital currency",                category: merkez-bankaciligi, limit: 10}
-      - {q: "post-quantum cryptography",            category: kuantum,            limit: 10}
-      - {q: "AI governance regulation",             category: ai-governance,      limit: 10}
-      - {q: "financial sector cyberattack",         category: siber-guvenlik,     limit: 10}
-      - {q: "data center energy AI",                category: veri-merkezi,       limit: 8}
-      - {q: "banking operational resilience",       category: is-surekliligi,     limit: 6}
+      - {q: "central bank artificial intelligence", category: merkez-bankaciligi, limit: 25}
+      - {q: "CBDC digital currency",                category: merkez-bankaciligi, limit: 4}   # 10→4
+      - {q: "post-quantum cryptography",            category: kuantum,            limit: 25}
+      - {q: "AI governance regulation",             category: ai-governance,      limit: 25}
+      - {q: "financial sector cyberattack",         category: siber-guvenlik,     limit: 25}
+      - {q: "data center energy AI",                category: veri-merkezi,       limit: 4}   # 8→4
+      - {q: "banking operational resilience",       category: is-surekliligi,     limit: 25}
+      # --- 2026-12-10 eklenenler (bültenin seçim çizgisi)
+      - {q: "central bank \"large language model\" OR \"AI platform\" staff",        category: merkez-bankaciligi, limit: 20}
+      - {q: "\"deputy governor\" OR governor \"artificial intelligence\" speech",    category: merkez-bankaciligi, limit: 20}
+      - {q: "\"agentic AI\" bank supervision OR regulator",                          category: ai-governance,      limit: 20}
+      - {q: "central bank \"data centre\" OR \"data center\" OR \"sovereign cloud\"", category: merkez-bankaciligi, limit: 12}
+      - {q: "\"AI-assisted\" OR \"AI-enabled\" cyberattack bank OR payments",        category: siber-guvenlik,     limit: 20}
+      - {q: "financial institutions \"heightened alert\" cyber",                     category: siber-guvenlik,     limit: 12}
+      - {q: "regulator banks \"post-quantum\" OR \"quantum-safe\" deadline",         category: kuantum,            limit: 20}
+      - {q: "\"cryptographic agility\" OR \"quantum-safe\" central bank",            category: kuantum,            limit: 12}
+      - {q: "\"payment system\" outage central bank resilience",                     category: is-surekliligi,     limit: 12}
+      - {q: "FSB OR IMF OR BIS \"artificial intelligence\" financial stability",     category: merkez-bankaciligi, limit: 20}
+      - {q: "\"AI Safety Institute\" OR \"AI Security Institute\" evaluation",       category: yapay-zeka,         limit: 10}
+      - {q: "\"open-weight\" OR \"open weights\" model release enterprise",          category: yapay-zeka,         limit: 12}
+      - {q: "AI \"financial services\" launch bank agents",                          category: yapay-zeka,         limit: 12}
+      - {q: "browser certificate deprecate encryption Chrome OR Firefox",            category: siber-guvenlik,     limit: 8}
 
   # ============================================================
   # 2026-12-10 — Görev 3: "Merkezden Geleceğe" bülteninde kullanılan ama
