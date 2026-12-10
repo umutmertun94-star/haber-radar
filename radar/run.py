@@ -9,6 +9,7 @@ from pathlib import Path
 import yaml
 
 from . import core
+from .bulten import bulten_sayfasi
 from .fetchers import FETCHERS
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -152,15 +153,13 @@ def main() -> int:
               if i["id"] not in yeni_id and (i.get("first_seen") or "") >= sinir
               and (i.get("relevance") is None or i["relevance"] >= core.THRESHOLD)]
     filtered = core.llm_filter(all_new, onceki)
-    from .ozet import ozetle, bulten_sayfasi
-    filtered = ozetle(filtered)
     # eşiği geçemeyenler depodan da düşsün ki dashboard temiz kalsın
     dropped = {i["id"] for i in all_new} - {i["id"] for i in filtered}
     for did in dropped:
         existing.pop(did, None)
     core.save(existing)
 
-        # Bülten yalnızca bu koşunun yenilerinden değil, haftanın TÜM geçen
+    # Bülten yalnızca bu koşunun yenilerinden değil, haftanın TÜM geçen
     # haberlerinden kurulur. Aynı hafta ikinci kez çalışınca (elle tetikleme,
     # tekrar deneme) önceki koşunun haberleri artık silinmez, üstüne eklenir.
     hafta = dt.date.today().isocalendar()[:2]

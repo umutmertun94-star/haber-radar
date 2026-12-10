@@ -1,4 +1,4 @@
-"""Depolama + Anthropic API filtre/özet katmanı + bülten + e-posta."""
+"""Depolama + Anthropic API filtre katmanı + bülten + e-posta."""
 from __future__ import annotations
 
 import datetime as dt
@@ -76,7 +76,7 @@ def merge(existing: dict[str, dict], fetched: list[dict]) -> list[dict]:
     return new
 
 
-# ------------------------------------------- Anthropic API: filtre + özet
+# ------------------------------------------------- Anthropic API: filtre
 API_URL = "https://api.anthropic.com/v1/messages"
 DEFAULT_MODEL = "claude-haiku-4-5-20251001"
 BATCH = 25
@@ -214,10 +214,7 @@ def write_bulletin(new_items: list[dict]) -> tuple[Path, str]:
         for it in group:
             src = it.get("site") or it["source"]
             date = it.get("published") or it.get("first_seen") or ""
-            baslik = it.get("baslik_tr") or it["title"]
-            lines.append(f"- [{baslik}]({it['url']}) — {src}, {date}")
-            if it.get("ozet"):
-                lines.append(f"  - {it['ozet']}")
+            lines.append(f"- [{it['title']}]({it['url']}) — {src}, {date}")
         lines.append("")
     if len(lines) == 2:
         lines.append("Bu hafta eşiği geçen haber bulunamadı.")
