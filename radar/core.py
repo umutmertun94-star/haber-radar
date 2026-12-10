@@ -191,7 +191,7 @@ def kosu_ozeti_kaydet(kaynaklar: dict[str, dict], elenen: int, keep: int = 30) -
 # ------------------------------------------------- Anthropic API: filtre
 API_URL = "https://api.anthropic.com/v1/messages"
 DEFAULT_MODEL = "claude-haiku-4-5-20251001"
-BATCH = 25
+BATCH = 20          # özet metni eklendi, istek boyu büyümesin
 THRESHOLD = 6
 
 PROMPT_BASE = """Bir merkez bankasının Yenilikçi Teknolojiler birimi için haftalık haber taraması yapıyorsun.
@@ -209,6 +209,10 @@ Editörün seçim çizgisi (gerçek seçim geçmişinden çıkarılmıştır):
    varsa girer (model güvenliği, düzenleyici etki, finans sektörü bağlantısı,
    büyük yapısal kırılma). Ürün lansmanı, tüketici özelliği, uygulama güncellemesi,
    şirket magazini DÜŞÜK puan alır.
+   İSTİSNA: kurumların kendi altyapısında çalıştırabileceği modeller (açık
+   ağırlıklı, kurum içi kurulabilen) ve doğrudan finans sektörüne yönelik ürün
+   ya da araç duyuruları 7+ puan alır. Yapay zekâ şirketlerinin lobi, halka arz,
+   yatırım turu, yönetici açıklaması ve kurum içi politika haberleri düşük kalır.
 6. Siber güvenlik: finansal sisteme/kurumlara dokunan olay ve politikalar yüksek.
    İSTİSNA: internetin temel altyapısını etkileyen KRİTİK açıklar (PHP, OpenSSL,
    Apache, nginx, Linux çekirdeği, yaygın VPN/güvenlik duvarı ürünleri gibi)
@@ -217,13 +221,33 @@ Editörün seçim çizgisi (gerçek seçim geçmişinden çıkarılmıştır):
    Rutin CVE duyuruları, tek ürünlü sıradan yamalar ve tüketici güvenliği düşük.
 7. Kuantum: politika, finans sektörü etkisi ve PQC yüksek; salt donanım/akademik
    ilerleme orta.
-8. Veri merkezi: yatırım/enerji magazini düşük; politika ve düzenleme boyutu varsa orta.
+8. Veri merkezi: yatırım/enerji magazini düşük. Politika ve düzenleme boyutu
+   varsa orta. İSTİSNA: bir merkez bankasının ya da finansal düzenleyicinin kendi
+   veri merkezi, bulut ya da yapay zekâ altyapısı kararı 8+ puan alır.
 9. Teknoloji dünyasının gündemini belirleyen büyük olaylar (küresel çaplı kesinti,
    büyük bulut/CDN arızası, kritik altyapı açığı, sektörü etkileyen büyük ihlal)
    finansla doğrudan bağlantısı olmasa da 8+ puan alır.
+10. Bir merkez bankasının kendi içinde yapay zekâ kullanımı (iç platform, personel
+    kullanımı, analiz ve denetim araçları) ve başkan ya da başkan yardımcısı
+    düzeyindeki yapay zekâ, siber risk, kuantum konuşmaları 8+ puan alır. Konuşmanın
+    resmî metni ve onu aktaran haber aynı olaydır, biri kopya sayılır.
+11. Finans kuruluşlarına, ödeme altyapılarına ya da kamu kurumlarına yönelik yapay
+    zekâ destekli saldırılar ve düzenleyicinin sektörü alarma geçirmesi 8+ puan alır.
+12. Kuantuma dayanıklı şifrelemeye geçiş: düzenleyici ya da merkez bankası takvimi,
+    ulusal güvenlik kurumu tavsiyesi, tarayıcı ve sertifika kararları 8+ puan alır.
+13. Türkiye: yerli yapay zekâ modeli ve kamu yapay zekâ projeleri (TÜBİTAK vb.),
+    SPK, BDDK, KVKK, TCMB, Siber Güvenlik Başkanlığı ve Resmî Gazete kaynaklı
+    yapay zekâ, siber ve bilişim düzenlemeleri 8+ puan alır.
+14. Yalnızca ödeme ürünü ya da ödeme sistemi işleyişi haberleri (anlık ödeme
+    sistemi kuralları, sınır ötesi ödeme, kart ve cüzdan özellikleri) ve dijital
+    merkez bankası parası haberleri en fazla 4 puan alır. Kesinti, siber olay ya da
+    yapay zekâ boyutu varsa bu sınır uygulanmaz.
+15. Sponsorlu içerik, ürün tanıtımı niteliğindeki danışmanlık yazıları ve
+    liste/derleme haberleri en fazla 4 puan alır.
 
 {ORNEKLER}
-Aşağıdaki başlıkları değerlendir:
+Aşağıdaki başlıkları değerlendir. Başlığın ardında "—" ile kaynağın kendi özeti
+varsa onu da dikkate al (Google News kayıtlarında çoğu zaman yoktur).
 - relevance: 0-10 (yukarıdaki çizgiye göre)
 - dup_of: bu başlık AYNI OLAYI anlatan başka bir başlığın kopyasıysa onun numarası,
   değilse null. İki durumu da kontrol et:
@@ -235,9 +259,17 @@ Aşağıdaki başlıkları değerlendir:
 Başlığın yanındaki [yankı N] aynı haberi N farklı sitenin yazdığını gösterir;
 yüksek yankı teknoloji gündemini belirleyen bir gelişmenin işaretidir.
 - neden: relevance 8 ve üstü için tek satırlık gerekçe (en fazla 12 kelime), yoksa null.
+- ozne: haberin öznesi — "merkez-bankasi" | "uluslararasi-kurulus" (BIS, IMF, FSB,
+  G7, OECD...) | "duzenleyici" (FCA, SPK, EBA, NYDFS, CISA, NSA...) | "kamu" (bakanlık,
+  TÜBİTAK, parlamento...) | "sirket" | "diger"
+- ulke: öznenin ülkesi, ISO 3166 iki harf (TR, GB, US...); AB kurumları için "EU",
+  uluslararası kuruluşsa "INT", belirsizse null
+- bolum: "yz" (yapay zekâ haberi) | "bt" (yapay zekâ dışı merkez bankası, siber,
+  kuantum, bilişim haberi) | "radar" (şirket ve ürün haberi)
 
 SADECE şu JSON ile yanıt ver:
-{{"results": [{{"i": 0, "relevance": 8, "dup_of": null, "neden": "..."}}, ...]}}
+{{"results": [{{"i": 0, "relevance": 8, "dup_of": null, "neden": "...",
+               "ozne": "merkez-bankasi", "ulke": "GB", "bolum": "yz"}}, ...]}}
 
 Başlıklar:
 """
@@ -272,11 +304,27 @@ def _dup_kayit(d, batch: list[dict], baglam: list[dict]) -> dict | None:
         return None
 
 
+OZNELER = {"merkez-bankasi", "uluslararasi-kurulus", "duzenleyici", "kamu", "sirket", "diger"}
+BOLUMLER = {"yz", "bt", "radar"}
+
+
 def _satir(j: int, it: dict) -> str:
     satir = f'{j}. [{it["category"]}] {it["title"]} ({_site(it) or it["source"]})'
     if (it.get("yanki") or 0) >= 2:
         satir += f' [yankı {it["yanki"]}]'
+    if it.get("ozet_ham"):
+        satir += f' — {it["ozet_ham"]}'
     return satir
+
+
+def _etiketle(it: dict, s: dict) -> None:
+    """Filtrenin döndürdüğü özne/ülke/bölüm alanlarını doğrulayıp kayda yazar."""
+    ozne = s.get("ozne")
+    it["ozne"] = ozne if ozne in OZNELER else "diger"
+    ulke = s.get("ulke")
+    it["ulke"] = ulke.upper() if isinstance(ulke, str) and 2 <= len(ulke) <= 3 else None
+    bolum = s.get("bolum")
+    it["bolum"] = bolum if bolum in BOLUMLER else ("radar" if it["ozne"] == "sirket" else "bt")
 
 
 def llm_filter(items: list[dict], onceki: list[dict] | None = None) -> list[dict]:
@@ -308,7 +356,7 @@ def llm_filter(items: list[dict], onceki: list[dict] | None = None) -> list[dict
                 "anthropic-version": "2023-06-01",
                 "content-type": "application/json",
             }, json={
-                "model": model, "max_tokens": 3000,
+                "model": model, "max_tokens": 4000,
                 "messages": [{"role": "user", "content": _prompt() + listing}],
             })
             r.raise_for_status()
@@ -336,6 +384,7 @@ def llm_filter(items: list[dict], onceki: list[dict] | None = None) -> list[dict
             it["relevance"] = s.get("relevance")
             if s.get("neden"):
                 it["neden"] = str(s["neden"])[:160]
+            _etiketle(it, s)
             d = s.get("dup_of")
             if d is not None and d != j:
                 kopya += 1

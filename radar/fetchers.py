@@ -59,8 +59,29 @@ def _parse_feed(feed_url: str, category: str, source: str, limit: int,
         it = make_item(getattr(e, "title", ""), getattr(e, "link", ""),
                        category, source, pub, site)
         if it:
+            ozet = _ozet_ham(getattr(e, "summary", "") or getattr(e, "description", ""))
+            if ozet:
+                it["ozet_ham"] = ozet
             items.append(it)
     return items
+
+
+OZET_HAM_MAX = 220
+
+
+def _ozet_ham(html: str) -> str:
+    """Feed özetini HTML'den arındırıp ilk 220 karakterini döndürür (filtreye bağlam).
+
+    Google News özeti çoğu zaman başlığın kendisi ya da bir bağlantı listesi;
+    o zaman boş döner, yalnızca başlık gider.
+    """
+    metin = re.sub(r"<[^>]+>", " ", html or "")
+    metin = re.sub(r"&nbsp;|&#160;", " ", metin)
+    metin = re.sub(r"&amp;", "&", metin)
+    metin = re.sub(r"\s+", " ", metin).strip()
+    if len(metin) < 40:
+        return ""
+    return metin[:OZET_HAM_MAX].rstrip()
 
 
 def fetch_google_news(src: dict) -> list[dict]:
