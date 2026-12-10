@@ -1,0 +1,52 @@
+# Altın set: "Merkezden Geleceğe" bülteninin 2026 / 50. hafta son hâli.
+# karar: secildi (bültene girdi) | dosya (yalnızca ayrıntılı haber dosyasında) |
+#        elendi (editör çıkardı) | kapsam-disi
+# ara: başlık üzerinde düzenli ifade (büyük/küçük harf duyarsız)
+hafta: 2026-H50
+haberler:
+  # ---- bültene girenler
+  - {karar: secildi, ara: "consortium", url: "https://www.bankofengland.co.uk/report/2026/artificial-intelligence-consortium-report-2026", not: "İngiltere Merkez Bankası ve FCA Yapay Zekâ Konsorsiyumu raporu"}
+  - {karar: secildi, ara: "vuj[cč]i[cć]", url: "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html", not: "ECB Başkan Yardımcısı Vujčić konuşması"}
+  - {karar: secildi, ara: "de cos", url: "https://www.politico.eu/article/de-cos-pledges-to-make-ai-a-priority-at-the-ecb/", not: "ECB başkan adayı, yapay zekâ ve siber risk"}
+  - {karar: secildi, ara: "pan gongsheng|china.s central bank.*ai|pboc.*ai", url: "https://finance.yahoo.com/economy/policy/articles/chinas-central-bank-assess-ai-022726510.html", not: "Çin Merkez Bankası Başkanı Pan"}
+  - {karar: secildi, ara: "rbi.*agentic|swaminathan|reserve bank of india.*ai", url: "https://www.reuters.com/world/india/rbi-needs-adapt-supervision-agentic-ai-deputy-governor-says-2026-12-07/", not: "Hindistan Merkez Bankası, ajan yapay zekâ"}
+  - {karar: secildi, ara: "musketeer", url: "https://www.centralbanking.com/central-banks/financial-stability/7978080/can-the-three-musketeers-tackle-ai-risks", not: "IMF, Georgieva"}
+  - {karar: secildi, ara: "spk.*yapay zek|erken uyar", url: "https://gazeteoksijen.com/ekonomi/spkdan-yeni-duzenleme-aciklamasi-yapay-zeka-destekli-erken-uyari-sistemi-olusturulacak-298503", not: "SPK erken uyarı sistemi"}
+  - {karar: secildi, ara: "kvkk.*yapay zek|yasal düzenleme", url: "https://mansethaber.com/haber/turkiyede-yapay-zeka-icin-yasal-duzenleme-hazirligi", not: "KVKK Başkanı"}
+  - {karar: secildi, ara: "bilge", url: "https://bilimteknik.tubitak.gov.tr/turkiyenin-buyuk-dil-modeli-tubitak-bilge-genel-kullanima-aciliyor/", not: "TÜBİTAK Bilge"}
+  - {karar: secildi, ara: "nsa.*(post-quantum|quantum-safe|cryptograph)", url: "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/", not: "NSA tavsiyesi"}
+  - {karar: secildi, ara: "bank of england.*(quantum|lenders)", url: "reuters.com", not: "Reuters: Bank of England urged lenders to upgrade quantum security as soon as possible"}
+  - {karar: secildi, ara: "heightened alert|uob kay hian", url: "https://www.centralbanking.com/fintech/cyber/7978134/singapore-places-fis-on-heightened-alert-after-cyber-breaches", not: "Singapur Merkez Bankası"}
+  - {karar: secildi, ara: "kazakhstan.*data cent", url: "https://kz.kursiv.media/en/2026-12-04/engk-tank-national-bank-of-kazakhstan-to-build-37-7m-data-center-in-almaty/", not: "Kazakistan Merkez Bankası veri merkezi"}
+  - {karar: secildi, ara: "omfif|central banks warn.*payment", url: "https://coinedition.com/central-banks-warn-cyberattacks-could-disrupt-global-payment-systems/", not: "OMFIF ödeme kesintisi anketi"}
+  - {karar: secildi, ara: "moloney|fsb.*(cyber|quantum)", url: "https://www.insurancejournal.com/news/international/2026/12/03/894381.htm", not: "FSB, düzenleyiciler yetişemiyor"}
+  - {karar: secildi, ara: "cisa.*(agentic|ai-|aof|artex)", url: "https://www.cybersecuritydive.com/news/cisa-ai-artex-agentic-frameworks-warning/875989/", not: "CISA, yapay zekâ ajanlı saldırılar"}
+  - {karar: secildi, ara: "chrome.*certificate|p-256", url: "https://www.crowdfundinsider.com/2026/12/327361-google-and-mozilla-drop-p-256-encryption-support-after-urgent-nsa-security-alert/", not: "Chrome sertifika kararı"}
+  - {karar: secildi, ara: "ikinci banka hesab|second bank account", url: "https://www.aa.com.tr/tr/ekonomi/ingilterede-siber-saldiri-riskine-karsi-vatandaslara-ikinci-banka-hesabi-acmalari-tavsiye-edildi/4145722", not: "Birleşik Krallık, ikinci banka hesabı"}
+  - {karar: secildi, ara: "interac", url: "https://www.finextra.com/newsarticle/48865/canadas-interac-hit-by-ai-assisted-security-incident", not: "Interac"}
+  - {karar: secildi, ara: "\\bergo\\b", url: "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/", not: "Amazon Ergo"}
+  - {karar: secildi, ara: "aws.*financial services", url: "https://www.finextra.com/newsarticle/48836/aws-launches-specialised-ai-for-financial-services", not: "AWS finans kataloğu"}
+  - {karar: secildi, ara: "openai and anthropic.*cryptograph", url: "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/", not: "NSA maddesine cümle olarak girdi"}
+
+  # ---- ayrıntılı haber dosyasında kalan ya da bültenden çıkarılanlar
+  - {karar: elendi, ara: "finma", url: "reuters.com", not: "Reuters: Swiss regulator warns of rising cyberattack risk. Düzenleyici risk raporu, editör çıkardı"}
+  - {karar: elendi, ara: "new york regulator.*ai|nydfs.*agentic", url: "https://www.finextra.com/newsarticle/48858/new-york-regulator-seeks-details-of-ai-use-in-financial-services", not: "Bilgi talebi, karar yok"}
+  - {karar: elendi, ara: "ai security institute|aisi", url: "https://nationaltechnology.co.uk/UK_AI_Security_Institute_Says_OpenAI_Model_Cyber_Test_In_Five_Hours.php", not: "Test sonucu"}
+  - {karar: elendi, ara: "siber dayanıklılık|kritik kuruluş", url: "https://t24.com.tr/gundem/kritik-kuruluslara-yapay-zek-sinirlamasi-veri-aktarimi-yasaklanacak-her-yil-siber-tatbikat-yapilacak,1362331", not: "Taslak yönetmelik. Radar yine de yakalamalı, puan 7 uygun"}
+  - {karar: elendi, ara: "gmo|central bank speeches", url: "https://www.gmo.com/americas/research-library/what-can-ai-tell-us-about-central-bank-policy_whitepaper/", not: "Araştırma yazısı"}
+  - {karar: elendi, ara: "anthropic.*(pause|legislation)|amodei", url: "https://www.ciodive.com/news/anthropic-doubles-down-AI-legislation/876077/", not: "Şirket politikası haberi, iki hafta üst üste çıkarıldı"}
+  - {karar: dosya, ara: "crisis trigger|ecb showcases", url: "https://www.centralbanking.com/central-banks/financial-stability/7978131/ecb-showcases-ai-powered-crisis-trigger-monitoring-tool", not: "ECB kriz izleme aracı"}
+  - {karar: dosya, ara: "bowman", url: "https://www.bis.org/speeches/20261203-modernizing-banking-supervision-shared-agenda-americas", not: "Yapay zekâ yan konu"}
+  - {karar: dosya, ara: "quantum risk.*payment partners|nydfs.*quantum", url: "https://www.pymnts.com/cybersecurity/2026/quantum-risk-puts-banks-payment-partners-under-scrutiny/", not: "NYDFS kuantum tavsiyesi"}
+  - {karar: dosya, ara: "canada.*ai.*(attack|cyber)", url: "https://www.pymnts.com/cybersecurity/2026/canada-uncovers-ai-attack-on-government-websites/", not: "Kanada hükümet ağları"}
+  - {karar: dosya, ara: "countershift", url: "https://www.cybersecuritydive.com/news/fbi-countershift-program-surge-ai-enabled-attacks/875996/", not: "FBI kampanyası"}
+  - {karar: dosya, ara: "abu dhabi.*post-quantum", url: "https://thequantuminsider.com/2026/12/04/abu-dhabi-government-post-quantum-security-readiness-programme/", not: "Tarih ve rakam içermeyen duyuru"}
+  - {karar: dosya, ara: "microsoft outage.*observability", url: "https://www.ciodive.com/news/microsoft-outage-puts-observability-in-focus/875791/", not: "Olay sonrası rapor"}
+  - {karar: dosya, ara: "perplexity.*(hacker|autonomous)", url: "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/", not: ""}
+  - {karar: dosya, ara: "sanders.*ai", url: "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/", not: ""}
+  - {karar: dosya, ara: "ai antitrust|cepa", url: "https://cepa.org/article/ai-antitrust-preserving-open-competition/", not: "Analiz yazısı"}
+  - {karar: dosya, ara: "ai bottleneck|compute you already have", url: "https://www.mckinsey.com/capabilities/quantumblack/our-insights/fixing-the-ai-bottleneck-get-more-value-from-the-compute-you-already-have", not: "Danışmanlık raporu"}
+  - {karar: dosya, ara: "rethinking governance for ai at scale", url: "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/", not: "Sponsorlu içerik. Radar bunu geçirmiş, geçirmemeli"}
+  - {karar: dosya, ara: "historical mystery", url: "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/", not: ""}
+  - {karar: dosya, ara: "sonar|software factories", url: "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/", not: ""}
+  - {karar: kapsam-disi, ara: "fednow", url: "pymnts.com", not: "Yalnızca ödeme sistemi haberi"}
