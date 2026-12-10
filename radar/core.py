@@ -254,7 +254,8 @@ varsa onu da dikkate al (Google News kayıtlarında çoğu zaman yoktur).
   (a) aşağıdaki listede daha önceki bir başlık → o başlığın numarası (ör. 3)
   (b) "BU HAFTA ZATEN BÜLTENDE" listesindeki bir başlık → "E" + numara (ör. "E12")
   Aynı olayın farklı sitelerde, farklı dillerde ya da farklı günlerde çıkan
-  haberleri kopyadır. Aynı konudaki FARKLI gelişmeler kopya değildir.
+  haberleri kopyadır. Aynı konudaki FARKLI gelişmeler kopya değildir; farklı
+  kurum ya da farklı ülke söz konusuysa kopya değildir. Emin değilsen null.
 
 Başlığın yanındaki [yankı N] aynı haberi N farklı sitenin yazdığını gösterir;
 yüksek yankı teknoloji gündemini belirleyen bir gelişmenin işaretidir.
@@ -306,6 +307,38 @@ def _dup_kayit(d, batch: list[dict], baglam: list[dict]) -> dict | None:
 
 OZNELER = {"merkez-bankasi", "uluslararasi-kurulus", "duzenleyici", "kamu", "sirket", "diger"}
 BOLUMLER = {"yz", "bt", "radar"}
+
+
+# kopya kararı için başlık benzerliği koruması
+_DURAK = {
+    "the", "and", "for", "with", "from", "that", "this", "after", "over", "into", "says", "said",
+    "will", "could", "would", "should", "about", "amid", "than", "more", "news", "report", "reports",
+    "bank", "banks", "central", "merkez", "bankası", "bankasi", "yapay", "zeka", "zekâ", "artificial",
+    "intelligence", "için", "icin", "olan", "olarak", "yeni", "sonra", "karşı", "karsi", "üzerine",
+    "hakkında", "hakkinda", "ile", "veya", "ancak", "ama", "gibi", "daha", "kadar", "bir",
+}
+
+
+def _anlamli(baslik: str) -> set[str]:
+    """Başlığın ayırt edici sözcükleri: ≥4 harf, durak dışı, küçük harf; sayılar da sayılır."""
+    import unicodedata
+    t = unicodedata.normalize("NFKD", (baslik or "").lower())
+    t = "".join(c for c in t if not unicodedata.combining(c)).replace("ı", "i")
+    toks = set(re.findall(r"[a-z0-9]+", t))
+    return {w for w in toks if (len(w) >= 4 or w.isdigit()) and w not in _DURAK}
+
+
+def kopya_makul(a: dict | None, b: dict | None) -> bool:
+    """Model 'kopya' dediğinde iki başlığın en az bir ayırt edici ortak sözcüğü
+    olmalı; yoksa karar yok sayılır ve haber normal puanıyla değerlendirilir.
+
+    Neden: ilk koşuda de Cos / Kazakistan / FSB / Georgieva haberleri alakasız
+    haberlerin kopyası sayılıp silindi. Bedel: farklı dildeki gerçek kopya
+    bazen iki satır olur; bu, haberi tamamen kaybetmekten ucuz.
+    """
+    if not a or not b or a is b:
+        return False
+    return bool(_anlamli(a.get("title", "")) & _anlamli(b.get("title", "")))
 
 
 def _satir(j: int, it: dict) -> str:
@@ -378,7 +411,7 @@ def llm_filter(items: list[dict], onceki: list[dict] | None = None) -> list[dict
                 yanki_kurali(it)
             kept += batch
             continue
-        kopya = 0
+        kopya = sahte_kopya = 0
         for j, it in enumerate(batch):
             s = scores.get(j, {})
             it["relevance"] = s.get("relevance")
@@ -386,14 +419,16 @@ def llm_filter(items: list[dict], onceki: list[dict] | None = None) -> list[dict
                 it["neden"] = str(s["neden"])[:160]
             _etiketle(it, s)
             d = s.get("dup_of")
-            if d is not None and d != j:
+            kalan = _dup_kayit(d, batch, baglam) if d is not None and d != j else None
+            if d is not None and d != j and not kopya_makul(it, kalan):
+                sahte_kopya += 1          # alakasız başlık: kopya kararı yok sayılır
+                kalan = None
+            if kalan is not None:
                 kopya += 1
                 it["_neden"] = "kopya"
-                kalan = _dup_kayit(d, batch, baglam)
-                it["_dup_of_baslik"] = kalan["title"] if kalan else None
-                if kalan is not None and kalan is not it:
-                    yanki_ekle(kalan, it)
-                    yanki_kurali(kalan)
+                it["_dup_of_baslik"] = kalan["title"]
+                yanki_ekle(kalan, it)
+                yanki_kurali(kalan)
                 continue
             yanki_kurali(it)                 # yankı eşiğini aşan gündem haberi 8'e çekilir
             if (it.get("relevance") if it.get("relevance") is not None else 10) >= THRESHOLD:
@@ -401,8 +436,9 @@ def llm_filter(items: list[dict], onceki: list[dict] | None = None) -> list[dict
                 baglam.append(it)
             else:
                 it["_neden"] = "esik"
-        if kopya:
-            print(f"[llm] parti {i // BATCH + 1}: {kopya} kopya elendi")
+        if kopya or sahte_kopya:
+            print(f"[llm] parti {i // BATCH + 1}: {kopya} kopya elendi, "
+                  f"{sahte_kopya} kopya kararı benzerlik koruması yüzünden yok sayıldı")
     print(f"[llm] {len(items)} haberden {len(kept)} tanesi bültene girdi")
     return kept
 

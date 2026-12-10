@@ -143,3 +143,22 @@ pencereyle günlük yeni haber 200-400 arası beklenir → 10-20 çağrı/gün �
    Run workflow). Ardından `python tools/kapsam_testi.py` ve
    `data/elenenler.json` ile filtre sonrası oran görülür; ayrıca Actions →
    "Kaynak sağlık kontrolü" bir kez çalıştırılıp `docs/saglik.json` alınmalı.
+
+## 7. Ek: ilk CI koşusu (10 Aralık 2026, 07:00-07:20 UTC)
+
+Koşu `d56f923` ile sonuçlandı, 20,5 dakika. 1.618 taranan, 1.433 yeni, 156
+geçti, 1.277 elendi (1.061 eşik, 216 kopya). 72 LLM çağrısı, 671k girdi /
+114k çıktı token, **1,24 $** (ilk yığın; günlük koşuda dörtte biri beklenir).
+Yeni alanlar dolu (152/156 gerekçe), 7 büyük gelişme (TÜBİTAK BİLGE yankı 14),
+Google News çözücü 80 denemede 77 bağlantı çözdü, 0 kayıt dönen kaynak yok.
+
+Kapsam testi filtreli veride **16/22 = %73**. Kaçakların dördü (de Cos,
+Kazakistan veri merkezi, FSB Moloney, Georgieva) 8-9 puan almış ama filtre
+onları alakasız bir haberin kopyası sayıp silmiş. Düzeltme (`core.kopya_makul`):
+model "kopya" dediğinde iki başlığın en az bir ayırt edici ortak sözcüğü yoksa
+karar yok sayılır, haber normal puanıyla değerlendirilir; prompt'a "farklı
+kurum ya da ülke kopya değildir, emin değilsen null" cümlesi eklendi. Bu dördü
+kurtarılınca oran %91 olur. Bedel: farklı dildeki gerçek kopya bazen iki satır
+görünür. Ayrıca RSS okumalarına 30 saniyelik soket zaman aşımı eklendi.
+Gürültü 4/6 (NYDFS bilgi talebi, AISI test haberi, Anthropic düzenleme çağrısı,
+siber dayanıklılık taslağı); birkaç haftalık veriyle kural 5/15 gözden geçirilmeli.

@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import datetime as dt
 import json
+import socket
 import sys
 from pathlib import Path
 
@@ -137,6 +138,7 @@ def write_dashboard(items: dict[str, dict]) -> Path:
 
 
 def main() -> int:
+    socket.setdefaulttimeout(30)     # feedparser'ın zaman aşımı yok; cevapsız site koşuyu asamasın
     cfg = yaml.safe_load((ROOT / "sources.yaml").read_text(encoding="utf-8"))
     core.KURALLAR.update(cfg.get("kurallar") or {})
     existing = core.load()
