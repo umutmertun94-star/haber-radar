@@ -411,5 +411,418 @@
     "gecen": 8
    }
   }
+ },
+ {
+  "tarih": "2026-12-11T20:41",
+  "toplam": {
+   "taranan": 1622,
+   "yeni": 1414,
+   "gecen": 172,
+   "elenen": 1242
+  },
+  "llm": {
+   "cagri": 71,
+   "girdi_token": 681940,
+   "cikti_token": 108675,
+   "model": "claude-haiku-4-5-20251001",
+   "maliyet_usd": 1.2253
+  },
+  "kaynaklar": {
+   "fed-press": {
+    "taranan": 15,
+    "yeni": 15,
+    "gecen": 0
+   },
+   "ecb-press": {
+    "taranan": 15,
+    "yeni": 13,
+    "gecen": 0
+   },
+   "boe-news": {
+    "taranan": 12,
+    "yeni": 10,
+    "gecen": 0
+   },
+   "ledgerinsights": {
+    "taranan": 1,
+    "yeni": 1,
+    "gecen": 0
+   },
+   "finextra": {
+    "taranan": 15,
+    "yeni": 14,
+    "gecen": 2
+   },
+   "pymnts": {
+    "taranan": 10,
+    "yeni": 10,
+    "gecen": 2
+   },
+   "quantuminsider": {
+    "taranan": 10,
+    "yeni": 10,
+    "gecen": 0
+   },
+   "qz": {
+    "taranan": 10,
+    "yeni": 10,
+    "gecen": 0
+   },
+   "techcrunch-ai": {
+    "taranan": 15,
+    "yeni": 15,
+    "gecen": 0
+   },
+   "mit-techreview": {
+    "taranan": 10,
+    "yeni": 10,
+    "gecen": 0
+   },
+   "cepa": {
+    "taranan": 10,
+    "yeni": 10,
+    "gecen": 0
+   },
+   "cepr-net": {
+    "taranan": 4,
+    "yeni": 4,
+    "gecen": 0
+   },
+   "ciodive": {
+    "taranan": 10,
+    "yeni": 9,
+    "gecen": 2
+   },
+   "chip-tr": {
+    "taranan": 10,
+    "yeni": 10,
+    "gecen": 3
+   },
+   "shiftdelete": {
+    "taranan": 10,
+    "yeni": 10,
+    "gecen": 0
+   },
+   "gnews-oncelik1": {
+    "taranan": 81,
+    "yeni": 78,
+    "gecen": 6
+   },
+   "fintechtimes": {
+    "taranan": 10,
+    "yeni": 10,
+    "gecen": 1
+   },
+   "computerweekly": {
+    "taranan": 10,
+    "yeni": 10,
+    "gecen": 2
+   },
+   "arstechnica": {
+    "taranan": 10,
+    "yeni": 10,
+    "gecen": 1
+   },
+   "crowdfundinsider": {
+    "taranan": 8,
+    "yeni": 8,
+    "gecen": 0
+   },
+   "lse-business": {
+    "taranan": 6,
+    "yeni": 6,
+    "gecen": 0
+   },
+   "mit-news": {
+    "taranan": 10,
+    "yeni": 10,
+    "gecen": 0
+   },
+   "mit-sloan": {
+    "taranan": 6,
+    "yeni": 6,
+    "gecen": 0
+   },
+   "nyt-tech": {
+    "taranan": 10,
+    "yeni": 10,
+    "gecen": 0
+   },
+   "omfif": {
+    "taranan": 8,
+    "yeni": 8,
+    "gecen": 0
+   },
+   "quantumzeitgeist": {
+    "taranan": 8,
+    "yeni": 8,
+    "gecen": 1
+   },
+   "gnews-oncelik2": {
+    "taranan": 42,
+    "yeni": 42,
+    "gecen": 2
+   },
+   "moscowtimes": {
+    "taranan": 5,
+    "yeni": 5,
+    "gecen": 0
+   },
+   "techafrica": {
+    "taranan": 5,
+    "yeni": 5,
+    "gecen": 0
+   },
+   "globalgovfin": {
+    "taranan": 5,
+    "yeni": 5,
+    "gecen": 1
+   },
+   "slashdot": {
+    "taranan": 6,
+    "yeni": 5,
+    "gecen": 0
+   },
+   "gnews-oncelik3": {
+    "taranan": 50,
+    "yeni": 49,
+    "gecen": 4
+   },
+   "thehackernews": {
+    "taranan": 10,
+    "yeni": 10,
+    "gecen": 1
+   },
+   "bleepingcomputer": {
+    "taranan": 10,
+    "yeni": 10,
+    "gecen": 0
+   },
+   "securityweek": {
+    "taranan": 8,
+    "yeni": 8,
+    "gecen": 1
+   },
+   "therecord": {
+    "taranan": 5,
+    "yeni": 5,
+    "gecen": 0
+   },
+   "cisa-advisories": {
+    "taranan": 8,
+    "yeni": 7,
+    "gecen": 0
+   },
+   "gnews-siber": {
+    "taranan": 28,
+    "yeni": 24,
+    "gecen": 11
+   },
+   "gnews-siber-tr": {
+    "taranan": 8,
+    "yeni": 7,
+    "gecen": 7
+   },
+   "gnews-kesif-tr": {
+    "taranan": 207,
+    "yeni": 177,
+    "gecen": 19
+   },
+   "gnews-kesif-en": {
+    "taranan": 314,
+    "yeni": 255,
+    "gecen": 84
+   },
+   "bis-speeches": {
+    "taranan": 12,
+    "yeni": 12,
+    "gecen": 3
+   },
+   "bis-press": {
+    "taranan": 5,
+    "yeni": 3,
+    "gecen": 0
+   },
+   "fed-speeches": {
+    "taranan": 10,
+    "yeni": 9,
+    "gecen": 0
+   },
+   "boe-speeches": {
+    "taranan": 12,
+    "yeni": 11,
+    "gecen": 0
+   },
+   "boe-publications": {
+    "taranan": 10,
+    "yeni": 9,
+    "gecen": 0
+   },
+   "rbi-press": {
+    "taranan": 10,
+    "yeni": 10,
+    "gecen": 0
+   },
+   "rbi-speeches": {
+    "taranan": 8,
+    "yeni": 7,
+    "gecen": 0
+   },
+   "fsb": {
+    "taranan": 10,
+    "yeni": 9,
+    "gecen": 0
+   },
+   "fca-news": {
+    "taranan": 10,
+    "yeni": 7,
+    "gecen": 0
+   },
+   "gnews-kurumlar": {
+    "taranan": 66,
+    "yeni": 64,
+    "gecen": 0
+   },
+   "politico-eu": {
+    "taranan": 10,
+    "yeni": 10,
+    "gecen": 0
+   },
+   "cybersecuritydive": {
+    "taranan": 10,
+    "yeni": 6,
+    "gecen": 1
+   },
+   "bankingdive": {
+    "taranan": 10,
+    "yeni": 8,
+    "gecen": 0
+   },
+   "quantumcomputingreport": {
+    "taranan": 8,
+    "yeni": 8,
+    "gecen": 0
+   },
+   "techpolicypress": {
+    "taranan": 10,
+    "yeni": 10,
+    "gecen": 0
+   },
+   "techcrunch": {
+    "taranan": 12,
+    "yeni": 7,
+    "gecen": 0
+   },
+   "theverge-ai": {
+    "taranan": 10,
+    "yeni": 10,
+    "gecen": 2
+   },
+   "gnews-basin": {
+    "taranan": 123,
+    "yeni": 76,
+    "gecen": 5
+   },
+   "ncsc-uk": {
+    "taranan": 8,
+    "yeni": 5,
+    "gecen": 2
+   },
+   "nist-news": {
+    "taranan": 8,
+    "yeni": 6,
+    "gecen": 0
+   },
+   "cloudflare-blog": {
+    "taranan": 8,
+    "yeni": 8,
+    "gecen": 1
+   },
+   "gnews-guvenlik-kurumlari": {
+    "taranan": 14,
+    "yeni": 10,
+    "gecen": 0
+   },
+   "aa-bilim": {
+    "taranan": 10,
+    "yeni": 10,
+    "gecen": 0
+   },
+   "aa-ekonomi": {
+    "taranan": 10,
+    "yeni": 10,
+    "gecen": 0
+   },
+   "donanimhaber": {
+    "taranan": 15,
+    "yeni": 15,
+    "gecen": 1
+   },
+   "webrazzi": {
+    "taranan": 8,
+    "yeni": 7,
+    "gecen": 0
+   },
+   "gnews-turkiye-kurumlar": {
+    "taranan": 57,
+    "yeni": 48,
+    "gecen": 0
+   },
+   "techmeme": {
+    "taranan": 15,
+    "yeni": 15,
+    "gecen": 2
+   },
+   "hn-top": {
+    "taranan": 6,
+    "yeni": 6,
+    "gecen": 0
+   },
+   "openai-news": {
+    "taranan": 10,
+    "yeni": 10,
+    "gecen": 0
+   },
+   "deepmind": {
+    "taranan": 8,
+    "yeni": 8,
+    "gecen": 0
+   },
+   "google-ai": {
+    "taranan": 8,
+    "yeni": 8,
+    "gecen": 0
+   },
+   "ms-security": {
+    "taranan": 8,
+    "yeni": 6,
+    "gecen": 0
+   },
+   "aws-news": {
+    "taranan": 8,
+    "yeni": 7,
+    "gecen": 0
+   },
+   "nvidia": {
+    "taranan": 6,
+    "yeni": 6,
+    "gecen": 0
+   },
+   "huggingface": {
+    "taranan": 8,
+    "yeni": 8,
+    "gecen": 0
+   },
+   "gnews-gundem": {
+    "taranan": 12,
+    "yeni": 10,
+    "gecen": 1
+   },
+   "cisa-kev": {
+    "taranan": 14,
+    "yeni": 6,
+    "gecen": 4
+   }
+  }
  }
 ]
