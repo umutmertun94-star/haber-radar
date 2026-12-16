@@ -2,44 +2,48 @@
 
 ## Bülten sırası
 ### Yapay Zekâ
+- 🇨🇦 [AI brings new risks to financial stability - Bank of Canada](https://www.bankofcanada.ca/2026/12/ai-brings-new-risks-to-financial-stability/) — Bank of Canada, 2026-12-15
+- 🇨🇦 [Bank of Canada's Macklem warns AI poses risks to cyber, financial stability - CBC](https://www.cbc.ca/news/business/macklem-ai-risk-9.7462772) — CBC, 2026-12-15
+- 🇦🇺 [RBA puts banks and PSPs on notice over AI and quantum encryption threats - Banking Day](https://www.bankingday.com/rba-puts-banks-and-psps-on-notice-over-ai-and-quantum-encryption-threats) — Banking Day, 2026-12-14
 - 🇬🇧 [AI needs public trust to make a profit, Bank of England's Bailey says - Reuters](https://www.reuters.com/business/ai-needs-public-trust-make-profit-bank-englands-bailey-says-2026-12-14/) — Reuters, 2026-12-14
 - 🇫🇷 [Artificial Intelligence - opportunity, trust and digital sovereignty](https://www.bis.org/speeches/20261210-artificial-intelligence-opportunity-trust-and-digital-sovereignty) — bis-speeches, 2026-12-14
+- 🇨🇦 [Bank of Canada’s Macklem warns AI poses cyber, financial stability risks - CityNews Montreal](https://montreal.citynews.ca/2026/12/15/bank-of-canadas-macklem-warns-ai-poses-cyber-financial-stability-risks/) — CityNews Montreal, 2026-12-15
 - 🇬🇧 [BoE/Bailey: Yapay zekanın ekonomik getirisi kamu güvenine bağlı - Bloomberght](https://www.bloomberght.com/boebailey-yapay-zekanin-ekonomik-getirisi-kamu-guvenine-bagli-3797653) — Bloomberght, 2026-12-14
+- 🇨🇳 [China's top economic meeting and central bank flag AI investment risks - MLQ.ai](https://mlq.ai/news/chinas-top-economic-meeting-and-central-bank-flag-ai-investment-risks/) — MLQ.ai, 2026-12-13
 - 🇪🇺 [ECB to Launch Sweeping Review of AI Credit Exposure Next Year; €62 Billion Figure Seen Understating True Risk - BigGo Finance](https://finance.biggo.com/news/acca1620-cdaf-4879-9d40-d9ef39c57775) — BigGo Finance, 2026-12-10
+- 🇨🇦 [Financial stability in the age of AI - Bank of Canada](https://www.bankofcanada.ca/2026/12/financial-stability-in-the-age-of-ai/) — Bank of Canada, 2026-12-15
 - 🇮🇳 [India’s central bank unveils voluntary AI blueprint for financial sector - Retail Banker International](https://www.retailbankerinternational.com/news/india-financial-sector-ai-blueprint/) — Retail Banker International, 2026-12-14
 - 🇮🇳 [RBI Unveils New Ethical Framework for AI Adoption in India's Financial Sector - FF News](https://ffnews.com/news/rbi-unveils-new-ethical-framework-for-ai-adoption-in-india-s-1505b003) — FF News, 2026-12-11
-- 🇫🇷 [Innovation in payments and finance](https://www.bis.org/speeches/20261211-innovation-payments-and-finance) — bis-speeches, 2026-12-14
-- 🇰🇼 [Kuwait International Bank Gets Central Bank Approval For AI Deployment - Crowdfund Insider](https://www.crowdfundinsider.com/2026/12/329553-kuwait-international-bank-gets-central-bank-approval-for-ai-deployment/) — Crowdfund Insider, 2026-12-13
-- ▫️ [News & Views Podcast: From Copilot To Merlin: How CBD Is Putting AI To W](https://thefintechtimes.com/ai-ml/news-views-podcast-copilot-merlin-how-cbd-putting-ai-w) — fintechtimes, 2026-12-11
-- 🇺🇸 [Bowman, Modernizing Banking Supervision: A Shared Agenda for the Americas](https://www.federalreserve.gov/newsevents/speech/bowman20261125a.htm) — fed-speeches, 2026-11-25
-- 🇹🇷 [Türk yapay zekası BİLGE kullanıma açılıyor - Habertürk](https://www.haberturk.com/ekonomi/turk-yapay-zekasi-bilge-kullanima-aciliyor-3934123) — Habertürk, 2026-12-11
-- 🇹🇷 [Türkiye'nin Türkçe büyük dil modeli "Bilge" kullanıma sunuldu - TRT Haber](https://www.trthaber.com/haber/gundem/turkiyenin-turkce-buyuk-dil-modeli-bilge-kullanima-sunuldu-966236.html) — TRT Haber, 2026-12-11
-- 🇹🇷 [Türkiye'nin yerli yapay zekası BİLGE erişime açıldı: İşte öne çıkan özellikleri - İstanbul Ticaret Gazetesi](https://istanbulticaretgazetesi.com/turkiyenin-yerli-yapay-zekasi-bilge-erisime-acildi-iste-one-cikan-ozellikleri) — İstanbul Ticaret Gazetesi, 2026-12-12
-- 🌐 [AI misalignment and the limits of market discipline - Bank for International Settlements](https://www.bis.org/publications/working-paper-1405-ai-misalignment-and-limits-market-discipline) — Bank for International Settlements, 2026-12-11
+- 🇺🇦 [The NBU has approved seven principles for the use of AI in the financial sector - LIGA.net](https://finance.liga.net/en/bank/news/the-nbu-has-approved-seven-principles-for-the-use-of-ai-in-the-financial-sector) — LIGA.net, 2026-12-15
+- 🇨🇦 [Bank of Canada Warns of Risk Posed by Tech-Driven Selloff - Bloomberg](https://www.bloomberg.com/news/articles/2026-12-15/bank-of-canada-warns-of-risk-posed-by-tech-driven-selloff) — Bloomberg, 2026-12-15
+- 🇪🇺 [Dijital euro için 2029 hedefi: Avrupa siber saldırılara hazırlanıyor - CNBC-e](https://www.cnbce.com/haberler/dijital-euro-icin-2029-hedefi-avrupa-siber-saldirilara-hazirlaniyor-h44061) — CNBC-e, 2026-12-15
 
 ### Bilgi Teknolojileri
 - ▫️ [Meta, Microsoft Suffer Outages Across Services - WSJ](https://www.wsj.com/tech/microsoft-azure-outage-disrupts-cloud-storage-prompts-flight-cancellations-b78b512a) — WSJ, 2026-12-14
 - 🇺🇸 [NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 12) - Unit 42](https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/) — Unit 42, 2026-12-11
+- 🇮🇳 [AI Cryptography Breakthrough Puts Global Banking Security under Scrutiny; RBI Proposes 2029 Transition Deadline - Convergence Now](https://www.convergence-now.com/artificial-intelligence/ai-cryptography-breakthrough-puts-global-banking-security-under-scrutiny-rbi-proposes-2029-transition-deadline/) — Convergence Now, 2026-12-15
 - 🇪🇺 [Avrupa'da 72 saatlik kriz hazırlığı: Evde nakit para, bankada ikinci hesap - CNBC-e](https://www.cnbce.com/dunya/avrupada-72-saatlik-kriz-hazirligi-evde-nakit-para-bankada-ikinci-hesap-h43898) — CNBC-e, 2026-12-12
 - 🇪🇺 [ECB considers digital euro with cryptoagility to counter AI and quantum threats - TradingView](https://www.tradingview.com/news/cryptobriefing:672410ad6094b:0-ecb-considers-digital-euro-with-cryptoagility-to-counter-ai-and-quantum-threats/) — TradingView, 2026-12-12
+- 🇭🇰 [Hong Kong weighs move to post-quantum cryptography amid AI cyberthreat - South China Morning Post](https://www.scmp.com/news/hong-kong/society/article/3377884/hong-kong-weighs-move-post-quantum-cryptography-amid-ai-cyberthreat) — South China Morning Post, 2026-12-13
+- 🇮🇳 [India’s banks have three years to go quantum-safe, but most are yet to assess their exposure - The Economic Times](https://m.economictimes.com/tech/technology/indias-banks-have-three-years-to-go-quantum-safe-but-most-are-yet-to-assess-their-exposure/articleshow/136618417.cms) — The Economic Times, 2026-12-10
+- 🇮🇹 [Italian data centre prepares for hackers as Europe builds digital euro - Reuters](https://www.reuters.com/business/finance/italian-data-centre-prepares-hackers-europe-builds-digital-euro-2026-12-15/) — Reuters, 2026-12-15
 - 🇳🇿 [New Zealand central bank takes website offline over cyber threat — Anadolu - UA.NEWS](https://ua.news/en/dovkolo-svitu/tsentrobank-novoyi-zelandiyi-vidkliuchiv-sait-cherez-kiberzagrozu-anadolu) — UA.NEWS, 2026-12-11
 - 🇳🇿 [RBNZ Cyber Warning: Why Having a Second Bank is the New Resilience Standard - FF News](https://ffnews.com/news/nz-central-bank-urges-second-lender-ulys-f0946276) — FF News, 2026-12-13
 - 🇳🇿 [RBNZ Urges People to Consider Second Bank Account on Cyber Risks - Bloomberg.com](https://www.bloomberg.com/news/articles/2026-12-10/rbnz-urges-people-to-consider-second-bank-account-on-cyber-risks) — Bloomberg.com, 2026-12-10
 - 🇳🇿 [RBNZ advises New Zealanders to use two banks to mitigate outage risks - Beinsure](https://beinsure.com/news/rbnz-urges-new-zealanders-to-use-two-banks/) — Beinsure, 2026-12-13
 - 🇳🇿 [Reserve Bank pulls website offline amid Tasman cyberattack wave - NZ Advisor](https://www.mpamag.com/nz/news/general/reserve-bank-pulls-website-offline-amid-tasman-cyberattack-wave/600901) — NZ Advisor, 2026-12-11
-- 🇨🇦 [The Bank of Canada has chosen FAPI 2.0 as the security profile for the consumer-driven banking framework - Bank of Canada](https://www.bankofcanada.ca/2026/12/the-bank-of-canada-has-chosen-fapi-2-0-as-the-security-profile-for-the-consumer-driven-banking-framework/) — Bank of Canada, 2026-12-11
-- 🇹🇷 [Türkiye'den kuantum bilgisayar tehdidine karşı yeni yol haritası - Milliyet](https://www.milliyet.com.tr/teknoloji/turkiyeden-kuantum-bilgisayar-tehdidine-karsi-yeni-yol-haritasi-7721403) — Milliyet, 2026-12-14
-- 🇹🇷 [MİA Yapay Zeka Çağında Kriptografik Egemenlik Analizini Yayımladı - Tek Haber Ajansı](https://tekha.com.tr/mia-yapay-zeka-caginda-kriptografik-egemenlik-analizini-yayimladi) — Tek Haber Ajansı, 2026-12-14
-- 🇹🇷 [Siber Güvenlik Başkanlığından kritik güvenlik uyarısı - OGÜN Haber](https://www.ogunhaber.com/dunya/siber-guvenlik-baskanligindan-kritik-guvenlik-uyarisi-3004478h.html) — OGÜN Haber, 2026-12-10
-- 🇹🇷 [Kripto para piyasalarında ‘kuantum’ alarmı - İstanbul Ticaret Gazetesi](https://istanbulticaretgazetesi.com/kripto-para-piyasalarinda-kuantum-alarmi) — İstanbul Ticaret Gazetesi, 2026-12-11
-- 🇪🇺 [Dijital euro kuantum bilgisayarlara dayanıklı olacak mı? ECB'nin yanıtı - Pasquale Pillitteri](https://pasqualepillitteri.it/tr/news/42324/dijital-euro-kuantum-bilgisayarlar-ecb) — Pasquale Pillitteri, 2026-12-13
+- 🇬🇧 [Evaluation of the Bank’s approach to supervising Financial Market Infrastructure - EIN News](https://www.einnews.com/pr_news/962738003/evaluation-of-the-bank-s-approach-to-supervising-financial-market-infrastructure) — EIN News, 2026-12-15
 
 ### btgm radar
 - 🤖 [13 Kuantum Bilgisayar Bitcoin Anahtarını 21 Saniyede Kırabilir — Google - CoinMarketCap](https://coinmarketcap.com/academy/tr/article/google-quantum-computers-crack-bitcoin-key-21-seconds) — CoinMarketCap, 2026-12-09
 
 ## Yapay Zeka
 - [AI-Assisted Hacks Hit NASA, Energy Department And Nearly 80 Other Government Agencies, Report Says - Forbes](https://www.forbes.com/sites/saradorn/2026/12/14/ai-assisted-hacks-hit-nasa-energy-department-and-nearly-80-other-government-agencies-report-says/) — Forbes, 2026-12-14
+- [Allstate finally admits massive tech outage was caused by AI-driven cyberattacks](https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/) — techcrunch-ai, 2026-12-15
+- [Agentic Banking: Managing Risk & Building Trust in AI Agents - J.P. Morgan](https://www.jpmorgan.com/payments/newsroom/agentic-banking-ai-agents-trust) — J.P. Morgan, 2026-12-09
+- [Databricks launches specialized Financial Services AI agents - Blocks & Files](https://www.blocksandfiles.com/ai-ml/2026/12/11/databricks-launches-specialized-financial-services-ai-agents/5316161) — Blocks & Files, 2026-12-11
 - [ANALYSIS: How Banks Can Offset AI Payment Risks Next Year - Bloomberg Law News](https://news.bloomberglaw.com/bloomberg-law-analysis/analysis-how-banks-can-offset-ai-payment-risks-next-year) — Bloomberg Law News, 2026-12-14
+- [A new kind of cyberattack is targeting coding agents](https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/) — techcrunch-ai, 2026-12-15
 
 ## Siber Güvenlik
 - [Social Security Administration Cuts Off Some Computer Connections From States Amid Cyberattacks](https://www.securityweek.com/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks/) — securityweek, 2026-12-14
@@ -52,6 +56,11 @@
 - [AI-Powered Cyberattack Exposes 15.6 Million Financial Records in Just 54 Hours - GBHackers News](https://gbhackers.com/ai-powered-cyberattack-exposes-15-6-million-financial-records/) — GBHackers News, 2026-12-14
 - [Maryland Declares Emergency as Cyberattacks Disrupt Government Systems - Microsoft (NASDAQ:MSFT), JPMorga - Benzinga](https://www.benzinga.com/markets/tech/26/12/64101476/maryland-emergency-ai-assisted-cyberattacks-17-states) — Benzinga, 2026-12-12
 - [New Zealand central bank takes website offline over cyber threat — Anadolu - UA.NEWS](https://ua.news/en/dovkolo-svitu/tsentrobank-novoyi-zelandiyi-vidkliuchiv-sait-cherez-kiberzagrozu-anadolu) — UA.NEWS, 2026-12-11
+- [Yapay zekanın babası Hinton'dan bankacılık sistemi için korkutan uyarı - Bursa Saati Gazetesi](https://www.bursasaati.com.tr/yapay-zekanin-babasi-hintondan-bankacilik-sistemi-icin-korkutan-uyari) — Bursa Saati Gazetesi, 2026-12-15
+- [Global finance industry grapples with surge in cyberattacks - Reuters](https://www.reuters.com/legal/government/global-finance-industry-grapples-with-surge-cyberattacks-2026-12-14/) — Reuters, 2026-12-15
+- [Principal Financial cyberattack aftermath drags into second week - Cybersecurity Dive](https://news.google.com/rss/articles/CBMimwFBVV95cUxQWDhuWmJlcHZEMnh3SzVBN3p3LXNxMXpiY2owMW1mSXNiNzljOHViMDNXczJYaExIWXNZWkIwZ2ljaFk2akREWDQzZ2o5dUZKZjBaSmFEdGlGOVd2UjZRaTBKSGQ3cVBuLWExRk5GRkdEdG12SnVsaDJiaVV5Y0trdEhoQ2lHN2FNeElScE5MVW8xSnpNbzZyeXZNQQ?oc=5) — Cybersecurity Dive, 2026-12-14
+- [Insurer Athene Hacked in Another Cyber Hit to Financial Industry - WSJ](https://www.wsj.com/pro/cybersecurity/insurer-athene-hacked-in-another-cyber-hit-to-financial-industry-4ffc86e4) — WSJ, 2026-12-15
+- [Australia warns of ‘new era’ in cyberattacks as 11 companies affected and Woolworths site still down - Yahoo Finance Australia](https://au.finance.yahoo.com/news/australia-warns-era-cyberattacks-11-063913925.html) — Yahoo Finance Australia, 2026-12-10
 - [Medical Imaging Giant RadNet Discloses Multiple Cybersecurity Incidents](https://www.securityweek.com/medical-imaging-giant-radnet-discloses-multiple-cybersecurity-incidents/) — securityweek, 2026-12-14
 - [British Leader Says Russia was Behind a Cyberattack on the UK Energy Sector in June](https://www.securityweek.com/british-leader-says-russia-was-behind-a-cyberattack-on-the-uk-energy-sector-in-june/) — securityweek, 2026-12-14
 - [International law enforcement maneuver takes down Akira ransomware gang](https://therecord.media/akira-ransomware-takedown) — therecord, 2026-12-14
@@ -63,6 +72,20 @@
 - [States report payroll disruptions amid cyber threat avalanche - Axios](https://www.axios.com/2026/12/10/payroll-delays-states-cyber-incident) — Axios, 2026-12-10
 - [AI-powered cyberattacks expose 738K Visa and Mastercard card numbers - Beinsure](https://beinsure.com/news/ai-powered-cyberattacks-expose-visa-mastercard-card-numbers/) — Beinsure, 2026-12-13
 - [Agentic offensive framework used in software supply chain attack affecting hundreds](https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/) — ms-security, 2026-12-14
+- [19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes](https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html) — thehackernews, 2026-12-15
+- [Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication](https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html) — thehackernews, 2026-12-14
+- [Hackers breach Redsys payment gateway, 500,000 credit cards exposed](https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/) — bleepingcomputer, 2026-12-15
+- [AI-powered attack hijacked DEUTZ SerDia updates to push infostealer](https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/) — bleepingcomputer, 2026-12-15
+- [Avrupa ülkesinin en büyük ödeme platformuna siber saldırı: Yarım milyon kart çalındı - Sözcü Gazetesi](https://www.sozcu.com.tr/avrupa-ulkesinin-en-buyuk-odeme-platformuna-siber-saldiri-yarim-milyon-kart-calindi-p389710) — Sözcü Gazetesi, 2026-12-15
+- [Hargreaves Lansdown’da Siber Saldırı: Veriler Çalındı - İngiltere](https://by-tv.co.uk/hargreaves-lansdown-siber-saldiri-musteri-verileri/) — İngiltere, 2026-12-13
+- [Cyberattacks hit more states, disrupting key services - Stateline](https://stateline.org/2026/12/14/cyberattacks-hit-more-states-disrupting-key-services/) — Stateline, 2026-12-14
+- [Mass. accounting system offline after Canadian provider ‘suspects’ cyberattack - The Boston Globe](https://www.bostonglobe.com/2026/12/12/metro/accounting-system-offline-cyberattack-suspected/) — The Boston Globe, 2026-12-12
+- [Multistate outage hits Utah’s state employee payroll system after cyberattack - Utah News Dispatch](https://utahnewsdispatch.com/2026/12/14/utah-state-employee-payroll-system-outage-cyberattack/) — Utah News Dispatch, 2026-12-14
+- [Recordkeeper Cyberattacks Cause Widespread Retirement Service Disruptions - plansponsor](https://www.plansponsor.com/recordkeeper-cyberattacks-cause-widespread-retirement-service-disruptions/) — plansponsor, 2026-12-12
+- [From JPMorgan to Nestle: Tracking Cyberattacks and Outages - Claims Journal](https://news.google.com/rss/articles/CBMic0FVX3lxTE90ek13eFRDOGMzYWdhUnNWbUVUbm9aejBreVRQeXBMY2hzWDZHOFJMSG1QN0JJTzJmcFYxTUk1Rzc3YlNjckpyaUZFTzRCdUhTbC1GMjJwRmZ3RUJDYnBMX0E4QnRURFA1dEFwR0Z2M1dOSEk?oc=5) — Claims Journal, 2026-12-10
+- [Australian government says wave of cyberattacks to weigh on sentiment and economy - Yahoo](https://news.google.com/rss/articles/CBMimwFBVV95cUxQMno3amE5bXo3X2c2ME9LVTBKUFJOdnZmbFl5Tlk5M0FqYWhHaU1sUFIzUV9FZmZDYnp3V0p3THBXbWwydmRHeW1UcVdKS1lCdnBLX25Sd1FYa2lVRVRQTmozYTNRaVhpVDh6YzMtUV9mM2FoTzFzcEUyLUYtQ0JoNEhjZy02eE9oS0tjekRaU2V4OFFmSHRueTZacw?oc=5) — Yahoo, 2026-12-11
+- [Kansas unemployment system may not be restored until next week after AI-assisted cyberattack - KCTV](https://www.kctv5.com/2026/12/15/kansas-unemployment-system-may-not-be-restored-until-next-week-after-ai-assisted-cyberattack/) — KCTV, 2026-12-15
+- [TN man among three held by CBI for AI-enabled cyberattack on fintech firm - The Times of India](https://timesofindia.indiatimes.com/city/chennai/tn-man-among-three-held-by-cbi-for-ai-enabled-cyberattack-on-fintech-firm/articleshow/136689079.cms) — The Times of India, 2026-12-13
 - [Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown](https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html) — thehackernews, 2026-12-14
 - [Akira ransomware disrupted in global takedown of 300 servers, domains](https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/) — bleepingcomputer, 2026-12-14
 - [Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails](https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/) — bleepingcomputer, 2026-12-14
@@ -70,8 +93,16 @@
 - [F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability - The Hacker News](https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html) — The Hacker News, 2026-12-10
 - [Active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET - National Cyber Security Centre](https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet) — National Cyber Security Centre, 2026-12-09
 - [Australia faces wave of cyberattacks across retail, banking and healthcare - Beinsure](https://beinsure.com/news/australia-faces-wave-of-cyberattacks-across-retail-banking-and-healthcare/) — Beinsure, 2026-12-10
+- [Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack](https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html) — thehackernews, 2026-12-15
+- [Avrupa’da peş peşe uyarılar! Vatandaşlara nakit çağrısı - Trabzon Haber Sayfası - 61SAAT](https://www.61saat.com/avrupada-pes-pese-uyarilar-vatandaslara-nakit-cagrisi) — 61SAAT, 2026-12-12
+- [Kritik güvenlik açığı bulundu. Türkiye geneli tarama başlatıldı - Nefes Gazetesi](https://www.nefes.com.tr/siber-guvenlik-baskanligi-turkiye-geneli-tarama-baslatti-acil-bildirim-atildi-169979) — Nefes Gazetesi, 2026-12-09
+- [Cyberattack Wave Rocks Faith in UK’s £1.7 Trillion Wealth Sector - Bloomberg](https://news.google.com/rss/articles/CBMiswFBVV95cUxOWTZqTVhRUjRtVWFrbmxSMHE4Z1BYYnRWMDRSYlZpUkJoT0s5T2RTYXVER2FFa2NMOGIyN1hCQWNQWjl3MFR1UHFxUGV1YzFWTnhVVVo0R1RrNzlsTEh1WDk3ZEpuUkVrMjhDYnpuNDZFQU85UV94MVhwNUJXbkdoVnU2alV2YVVaOHl0Q2puczR0QnZ5ZThPMTRKV21XTGRwQW5xMFZ1SVprXzJJYnE4SlRFVQ?oc=5) — Bloomberg, 2026-12-15
+- [December 2026: Fifteen days of cyberattacks against digital money - Observatorio Blockchain](https://observatorioblockchain.com/en/cybersecurity/diciembre-2026-15-dias-de-ciberataques-contra-el-dinero-digital/) — Observatorio Blockchain, 2026-12-15
+- [US lags behind G7 peers on cyber aid to smaller businesses](https://www.cybersecuritydive.com/news/cybersecurity-small-business-support-us-g7/877347/) — cybersecuritydive, 2026-12-15
+- [Funding shortage severely limits EPA efforts to boost water cybersecurity](https://www.cybersecuritydive.com/news/epa-water-cybersecurity-grants-studies-iija-audit/877073/) — cybersecuritydive, 2026-12-11
 
 ## Kuantum
+- [AI Cryptography Breakthrough Puts Global Banking Security under Scrutiny; RBI Proposes 2029 Transition Deadline - Convergence Now](https://www.convergence-now.com/artificial-intelligence/ai-cryptography-breakthrough-puts-global-banking-security-under-scrutiny-rbi-proposes-2029-transition-deadline/) — Convergence Now, 2026-12-15
 - [UAE Cyber Security Council Partners with QuantumGate and CPX on PQC Migration](https://thequantuminsider.com/2026/12/14/uae-cyber-security-council-quantumgate-cpx-pqc-migration/) — quantuminsider, 2026-12-14
 - [Türkiye'den kuantum bilgisayar tehdidine karşı yeni yol haritası - Milliyet](https://www.milliyet.com.tr/teknoloji/turkiyeden-kuantum-bilgisayar-tehdidine-karsi-yeni-yol-haritasi-7721403) — Milliyet, 2026-12-14
 - [13 Kuantum Bilgisayar Bitcoin Anahtarını 21 Saniyede Kırabilir — Google - CoinMarketCap](https://coinmarketcap.com/academy/tr/article/google-quantum-computers-crack-bitcoin-key-21-seconds) — CoinMarketCap, 2026-12-09
@@ -80,22 +111,58 @@
 - [Regulators urge faster post-quantum migration planning - IT Brief UK](https://itbrief.co.uk/story/regulators-urge-faster-post-quantum-migration-planning) — IT Brief UK, 2026-12-14
 - [ECB considers digital euro with cryptoagility to counter AI and quantum threats - TradingView](https://www.tradingview.com/news/cryptobriefing:672410ad6094b:0-ecb-considers-digital-euro-with-cryptoagility-to-counter-ai-and-quantum-threats/) — TradingView, 2026-12-12
 - [Government’s first quantum strategy sets 2030 target for quantum-safe encryption on the way to wider migration by 2035 - EnterpriseAM](https://enterpriseam.com/egypt/2026/12/14/governments-first-quantum-strategy-sets-2030-target-for-quantum-safe-encryption-on-the-way-to-wider-migration-by-2035/) — EnterpriseAM, 2026-12-13
+- [Kuantum bilgisayar tehdidi nasıl aşılır? Türkiye için yol haritası - Nirvana Haber](https://nirvanahaber.com/haber/kuantum-bilgisayar-tehdidi-nasil-asilir-turkiye-icin-yol-haritasi) — Nirvana Haber, 2026-12-14
+- [MİA, Türkiye için kuantum dirençli kriptografi yol haritası önerdi - Kent Gazetesi](https://www.kentgazetesi.com/mia-turkiye-icin-kuantum-direncli-kriptografi-yol-haritasi-onerdi/) — Kent Gazetesi, 2026-12-14
+- [MİA’dan “Yapay Zeka Çağında Kriptografik Egemenlik ve Türkiye” analizi - Defensehere](https://defensehere.com/tr/miadan-yapay-zeka-caginda-kriptografik-egemenlik-ve-turkiye-analizi/) — Defensehere, 2026-12-14
+- [Ankara'daki Millî İstihbarat Akademisi, Kuantum Tehdidine Karşı Üç Aşamalı Geçiş Planı Sunuyor - Mersin Haber](https://www.mersinhaber.com/haber-ankaradaki-mill-istihbarat-akademisi-kuantum-tehdidine-karsi-uc-asamali-gecis-plani-sunuyor/876161) — Mersin Haber, 2026-12-14
+- [Millî İstihbarat Akademisinden kuantum tehdidine karşı üç aşamalı yol haritası - TREND - Mynet](https://www.mynet.com/trend/kuantum-tehdidi-bugun-ele-gecirilen-sifreli-bilgiler-gelecekte-cozulebilir-mill-istihbarat-akademisinden-uc-asamali-yol-haritasi-190101303910) — Mynet, 2026-12-14
+- [NYDFS urges regulated entities to prepare for post-quantum cryptography - JD Supra](https://www.jdsupra.com/legalnews/nydfs-urges-regulated-entities-to-3263808/) — JD Supra, 2026-12-14
+- [Hong Kong weighs move to post-quantum cryptography amid AI cyberthreat - South China Morning Post](https://www.scmp.com/news/hong-kong/society/article/3377884/hong-kong-weighs-move-post-quantum-cryptography-amid-ai-cyberthreat) — South China Morning Post, 2026-12-13
+- [Bank regulators give Sen. Warner no timeline for quantum-safe encryption - Crypto Briefing](https://cryptobriefing.com/bank-regulators-no-timeline-quantum-encryption/) — Crypto Briefing, 2026-12-15
+- [Federal Financial Regulators Set No Deadline for Quantum-Safe Upgrades - www.tokenpost.com](https://www.tokenpost.com/news/regulation/75814) — www.tokenpost.com, 2026-12-15
+- [India’s banks have three years to go quantum-safe, but most are yet to assess their exposure - The Economic Times](https://m.economictimes.com/tech/technology/indias-banks-have-three-years-to-go-quantum-safe-but-most-are-yet-to-assess-their-exposure/articleshow/136618417.cms) — The Economic Times, 2026-12-10
 - [MİA Yapay Zeka Çağında Kriptografik Egemenlik Analizini Yayımladı - Tek Haber Ajansı](https://tekha.com.tr/mia-yapay-zeka-caginda-kriptografik-egemenlik-analizini-yayimladi) — Tek Haber Ajansı, 2026-12-14
 - [Classiq Generalizes Integration Amplitude Loading as a Reusable Primitive for Quantum Monte Carlo in Finance](https://quantumcomputingreport.com/classiq-generalizes-integration-amplitude-loading-as-a-reusable-primitive-for-quantum-monte-carlo-in-finance/) — quantumcomputingreport, 2026-12-13
+- [Congruity360 launches qSIGHT to map network crypto for quantum threats](https://quantumzeitgeist.com/congruity360-qsight-map-network-crypto-quantum/) — quantumzeitgeist, 2026-12-15
+- [Zapata Quantum launches clock to track quantum threat to encryption](https://quantumzeitgeist.com/zapata-quantum-clock-track-threat-encryption/) — quantumzeitgeist, 2026-12-15
+- [The Post-Quantum Cryptography Timeline Just Broke - Communications of the ACM](https://cacm.acm.org/news/the-post-quantum-cryptography-timeline-just-broke/) — Communications of the ACM, 2026-12-15
+- [What NSA’s annoucement on post-quantum cryptography really means - SC Media](https://www.scworld.com/perspective/what-nsas-annoucement-on-post-quantum-cryptography-really-means) — SC Media, 2026-12-15
+- [AI Coding Agents Choose Quantum-Vulnerable Cryptography in 67% of Encryption Tests - OX Security](https://www.ox.security/blog/ai-coding-agents-choose-quantum-vulnerable-cryptography-in-67-of-encryption-tests/) — OX Security, 2026-12-10
+- [Jamie Dimon criticizes AI companies over banks’ cybersecurity defense bills - Superpower Daily](https://superpowerdaily.com/posts/jamie-dimon-criticizes-ai-companies-over-banks-cybersecurity-defense-bills) — Superpower Daily, 2026-12-13
+- [Post-Quantum Cryptography Shifts From Lab Theory to Enterprise Migration Target - Thailand Business News](https://www.thailand-business-news.com/tech/344932-apac-enterprises-face-2030-deadlines-to-audit-encryption) — Thailand Business News, 2026-12-11
+- [Telia Finland, Nokia, and QMill Demonstrate Hybrid Quantum-Powered IPsec Encryption on Commercial 5G Base Station](https://quantumcomputingreport.com/telia-finland-nokia-and-qmill-demonstrate-hybrid-quantum-powered-ipsec-encryption-on-commercial-5g-base-station/) — quantumcomputingreport, 2026-12-15
 - [Security leaders gain visibility on post-quantum exposure with Keyfactor](https://quantumzeitgeist.com/security-leaders-gain-visibility-post-keyfactor/) — quantumzeitgeist, 2026-12-14
 - [Utimaco says crypto agility and PQC migration are vital](https://quantumzeitgeist.com/pqc-migration-utimaco-crypto-agility/) — quantumzeitgeist, 2026-12-14
 - [Kripto para piyasalarında ‘kuantum’ alarmı - İstanbul Ticaret Gazetesi](https://istanbulticaretgazetesi.com/kripto-para-piyasalarinda-kuantum-alarmi) — İstanbul Ticaret Gazetesi, 2026-12-11
 - [Google: Kuantum Bilgisayarlar Bitcoin’i 21 Saniyede Kırabilir - CryptoPotato](https://cryptopotato.com/tr/google-kuantum-bilgisayarlar-bitcoini-21-saniyede-kirabilir/) — CryptoPotato, 2026-12-09
 - [The transition to post-quantum cryptography is urgent but confusing - The Verge](https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing) — The Verge, 2026-12-09
 - [Have you asked your bank about post-quantum security? Maybe you should, a cryptography pioneer says - Business Insider](https://www.businessinsider.com/ai-encryption-cybersecurity-quantum-computing-cryptography-nsa-interview-2026-12) — Business Insider, 2026-12-14
+- [RedStone to Deliver Post-Quantum-Signed Data to Ethereum, Starting With Securitize Tokenized Funds](https://thequantuminsider.com/2026/12/15/redstone-to-deliver-post-quantum-signed-data-to-ethereum-starting-with-securitize-tokenized-funds/) — quantuminsider, 2026-12-15
+- [Aviatrix 10.2 protects connections with hybrid post-quantum encryption](https://quantumzeitgeist.com/post-quantum-encryption-aviatrix-10-2-connections/) — quantumzeitgeist, 2026-12-15
+- [Post-quantum cryptography is not the finish line - CyberScoop](https://cyberscoop.com/post-quantum-cryptography-crypto-agility-virtru-op-ed/) — CyberScoop, 2026-12-09
+- [AI Has Accelerated the Race to Post-Quantum Cryptography - Boston Consulting Group](https://www.bcg.com/publications/2026/ai-accelerates-post-quantum-cryptography-migration) — Boston Consulting Group, 2026-12-15
+- [AI could make today’s encryption obsolete. What’s the risk and what comes next? - World Economic Forum](https://www.weforum.org/stories/cybersecurity/ai-encryption-risk-what-comes-next) — World Economic Forum, 2026-12-10
+- [Anthropic findings add urgency to post-quantum crypto migration plans - TechTarget](https://www.techtarget.com/news/anthropic-findings-add-urgency-to-post-quantum-crypto-migration-plans/885948/) — TechTarget, 2026-12-15
+- [Quantum Physics Can Verify a Person’s Location, NIST Researchers Show](https://www.nist.gov/news-events/news/2026/11/quantum-physics-can-verify-persons-location-nist-researchers-show) — nist-news, 2026-11-18
+- [NIST Project Aims to Accelerate Mobile Driver’s License Adoption](https://www.nist.gov/news-events/news/2026/11/nist-project-aims-accelerate-mobile-drivers-license-adoption) — nist-news, 2026-11-19
 
 ## AI Governance
 - [Yapay zekâ kaynaklı kayıpları müşterilere aktarma çabası, ABD'li büyük bankalara düzenleyici mercilerin dikkatini çekti - IDNFinancials](https://www.idnfinancials.com/tr/news/72862/yapay-zek%C3%A2-kaynakl%C4%B1-kay%C4%B1plar%C4%B1-m%C3%BC%C5%9Fterilere-aktarma-%C3%A7abas%C4%B1-abdli-b%C3%BCy%C3%BCk-bankalara-d%C3%BCzenleyici-mercilerin-dikkatini-%C3%A7ekti) — IDNFinancials, 2026-12-08
+- [DFSA puts Agentic AI to work at the heart of regulation - FinTech Global](https://news.google.com/rss/articles/CBMilAFBVV95cUxQdjBMRjI4TGtWNS1VV3k2NllkUktjb2VtdzZEVlBqSnlwbUViaWFuYXFDSWQwTEFjVmR5aE1OcUwwemZJZlJ2Z2l2aUI2enR6NHBFemlxQ3U2Tm5lTnp6akZSQUJwRHpULUo4czhNcXU2ZWVaaGg3S0ppSG1sZ2hTa2FJNXlramRLLUhrVEw1cnhKOGJS?oc=5) — FinTech Global, 2026-12-11
 - [Hong Kong government taps agentic AI to protect systems, critical infrastructure - South China Morning Post](https://www.scmp.com/news/hong-kong/society/article/3377542/hong-kong-government-adopts-agentic-ai-protect-systems-critical-infrastructure) — South China Morning Post, 2026-12-10
+- [Bessent's U.S. financial-stability council boosts AI, sees government itself as top threat - CoinDesk](https://www.coindesk.com/policy/2026/12/10/bessent-s-u-s-financial-stability-council-boosts-ai-sees-government-itself-as-top-threat) — CoinDesk, 2026-12-10
+- [NYDFS Seeks Input on Consumer-Facing Agentic AI - Cooley Finsights](https://finsights.cooley.com/nydfs-seeks-input-on-consumer-facing-agentic-ai/) — Cooley Finsights, 2026-12-14
+- [FINRA says a quarter of member firms report using generative AI and flags AI agents as a risk area - JD Supra](https://www.jdsupra.com/legalnews/finra-says-a-quarter-of-member-firms-9122398/) — JD Supra, 2026-12-10
+- [Tech firms risk regulatory action if AI products violate FS rules, warns UK’s FCA - Compliance Week](https://www.complianceweek.com/artificial-intelligence/tech-firms-risk-regulatory-action-if-ai-products-violate-fs-rules-warns-uks-fca/) — Compliance Week, 2026-12-15
 - [TRACE Act sunuldu, yapay zekâ modeli indirenler kayıt altına alınabilir - Pasquale Pillitteri](https://pasqualepillitteri.it/tr/news/41395/trace-act-sunuldu-yapay-zeka-modeli-kayit) — Pasquale Pillitteri, 2026-12-10
 - [FDIC cuts budget and staff, finalizes stablecoin rule - Banking Dive](https://www.bankingdive.com/news/fdic-budget-staff-cuts-stablecoin-hill-consolidation-large-bank-supervision/877109/) — Banking Dive, 2026-12-11
+- [Russia’s Elite Cybertroopers Attack Britain](https://cepa.org/article/russias-elite-cybertroopers-attack-britain/) — cepa, 2026-12-14
+- [Trump rejects global AI rules at G20 as Xi, Europeans urge cooperation - WKZO](https://wkzo.com/2026/12/15/trump-tells-world-leaders-us-rejects-over-regulation-of-ai/) — WKZO, 2026-12-15
+- [Banks shift AI agent risk to customers as identity gap grows - FinTech Global](https://fintech.global/2026/12/14/banks-shift-ai-agent-risk-to-customers-as-identity-gap-grows/) — FinTech Global, 2026-12-14
 
 ## Merkez Bankacılığı / Ödeme Sistemleri
+- [AI brings new risks to financial stability - Bank of Canada](https://www.bankofcanada.ca/2026/12/ai-brings-new-risks-to-financial-stability/) — Bank of Canada, 2026-12-15
+- [Bank of Canada's Macklem warns AI poses risks to cyber, financial stability - CBC](https://www.cbc.ca/news/business/macklem-ai-risk-9.7462772) — CBC, 2026-12-15
 - [AI misalignment and the limits of market discipline - Bank for International Settlements](https://www.bis.org/publications/working-paper-1405-ai-misalignment-and-limits-market-discipline) — Bank for International Settlements, 2026-12-11
 - [BoE/Bailey: Yapay zekanın ekonomik getirisi kamu güvenine bağlı - Bloomberght](https://www.bloomberght.com/boebailey-yapay-zekanin-ekonomik-getirisi-kamu-guvenine-bagli-3797653) — Bloomberght, 2026-12-14
 - [India’s central bank unveils voluntary AI blueprint for financial sector - Retail Banker International](https://www.retailbankerinternational.com/news/india-financial-sector-ai-blueprint/) — Retail Banker International, 2026-12-14
@@ -106,6 +173,12 @@
 - [ECB engaging with individual banks on cyber resilience plans, supervisor says - Reuters](https://www.reuters.com/business/finance/ecb-engaging-with-individual-banks-cyber-resilience-plans-supervisor-says-2026-12-10/) — Reuters, 2026-12-10
 - [AI needs public trust to make a profit, Bank of England's Bailey says - Reuters](https://www.reuters.com/business/ai-needs-public-trust-make-profit-bank-englands-bailey-says-2026-12-14/) — Reuters, 2026-12-14
 - [RBNZ Urges People to Consider Second Bank Account on Cyber Risks - Bloomberg.com](https://www.bloomberg.com/news/articles/2026-12-10/rbnz-urges-people-to-consider-second-bank-account-on-cyber-risks) — Bloomberg.com, 2026-12-10
+- [Nasdaq  AxiomSL integrates agentic AI capabilities for regulatory reporting](https://www.finextra.com/pressarticle/111968/nasdaq--axiomsl-integrates-agentic-ai-capabilities-for-regulatory-reporting?utm_medium=rssfinextra&utm_source=finextrafeed) — finextra, 2026-12-15
+- [Bank of Canada’s Macklem warns AI poses cyber, financial stability risks - CityNews Montreal](https://montreal.citynews.ca/2026/12/15/bank-of-canadas-macklem-warns-ai-poses-cyber-financial-stability-risks/) — CityNews Montreal, 2026-12-15
+- [Italian data centre prepares for hackers as Europe builds digital euro - Reuters](https://www.reuters.com/business/finance/italian-data-centre-prepares-hackers-europe-builds-digital-euro-2026-12-15/) — Reuters, 2026-12-15
+- [China's top economic meeting and central bank flag AI investment risks - MLQ.ai](https://mlq.ai/news/chinas-top-economic-meeting-and-central-bank-flag-ai-investment-risks/) — MLQ.ai, 2026-12-13
+- [The NBU has approved seven principles for the use of AI in the financial sector - LIGA.net](https://finance.liga.net/en/bank/news/the-nbu-has-approved-seven-principles-for-the-use-of-ai-in-the-financial-sector) — LIGA.net, 2026-12-15
+- [Financial stability in the age of AI - Bank of Canada](https://www.bankofcanada.ca/2026/12/financial-stability-in-the-age-of-ai/) — Bank of Canada, 2026-12-15
 - [News & Views Podcast: From Copilot To Merlin: How CBD Is Putting AI To W](https://thefintechtimes.com/ai-ml/news-views-podcast-copilot-merlin-how-cbd-putting-ai-w) — fintechtimes, 2026-12-11
 - [Databricks launches AI Genie platform for banks and insurers](https://thefintechtimes.com/ai-ml/databricks-launches-ai-genie-platform-banks-and-insurers) — fintechtimes, 2026-12-11
 - [Kuwait International Bank Gets Central Bank Approval For AI Deployment - Crowdfund Insider](https://www.crowdfundinsider.com/2026/12/329553-kuwait-international-bank-gets-central-bank-approval-for-ai-deployment/) — Crowdfund Insider, 2026-12-13
@@ -113,6 +186,13 @@
 - [FSB Chair Sets Out Work on AI & Stablecoins - Markets Media](https://www.marketsmedia.com/fsb-chair-sets-out-work-on-ai-stablecoins/) — Markets Media, 2026-12-10
 - [Innovation in payments and finance](https://www.bis.org/speeches/20261211-innovation-payments-and-finance) — bis-speeches, 2026-12-14
 - [Australian prime minister urges human control of AI amid wave of cyberattacks - Reuters](https://www.reuters.com/world/asia-pacific/australian-prime-minister-urges-human-control-ai-amid-wave-cyberattacks-2026-12-13/) — Reuters, 2026-12-14
+- [Go.AI partners Microsoft to bring private AI infrastructure to financial institutions](https://www.finextra.com/newsarticle/48900/goai-partners-microsoft-to-bring-private-ai-infrastructure-to-financial-institutions?utm_medium=rssfinextra&utm_source=finextrafeed) — finextra, 2026-12-15
+- [ESMA Urges EU Consumers to Pull Funds From Unlicensed Crypto Platforms](https://www.pymnts.com/cryptocurrency/2026/esma-urges-european-union-consumers-pull-funds-from-unlicensed-crypto-platforms/) — pymnts, 2026-12-15
+- [Dijital euro için 2029 hedefi: Avrupa siber saldırılara hazırlanıyor - CNBC-e](https://www.cnbce.com/haberler/dijital-euro-icin-2029-hedefi-avrupa-siber-saldirilara-hazirlaniyor-h44061) — CNBC-e, 2026-12-15
+- [Vulnerabilities in AI financing could amplify a market correction, says Bank of Canada - Reuters](https://www.reuters.com/world/americas/vulnerabilities-ai-financing-could-amplify-market-correction-says-bank-canada-2026-12-15/) — Reuters, 2026-12-15
+- [‘Nobody likes to lose money’: AI could hurt Canadian financial system if not managed properly, warns Bank of Canada - Yahoo! Finance Canada](https://ca.finance.yahoo.com/news/nobody-likes-lose-money-ai-203153976.html) — Yahoo! Finance Canada, 2026-12-15
+- [Bank of Canada Warns of Risk Posed by Tech-Driven Selloff - Bloomberg](https://www.bloomberg.com/news/articles/2026-12-15/bank-of-canada-warns-of-risk-posed-by-tech-driven-selloff) — Bloomberg, 2026-12-15
+- [Non-banks growing twice as fast as banks – FSB - Central Banking](https://www.centralbanking.com/central-banks/financial-stability/7978229/non-banks-growing-twice-as-fast-as-banks-fsb) — Central Banking, 2026-12-15
 - [UK Commons committee to probe stablecoins, tokenization, Britcoin ahead of 2027 regime](https://www.ledgerinsights.com/uk-commons-committee-to-probe-stablecoins-tokenization-britcoin-ahead-of-2027-regime/) — ledgerinsights, 2026-12-14
 - [FSB proposes metrics to track bond market leverage - Central Banking](https://www.centralbanking.com/central-banks/financial-stability/7978209/fsb-proposes-metrics-to-track-bond-market-leverage) — Central Banking, 2026-12-14
 - [Only half of euro zone workers find AI useful, ECB poll shows - Reuters](https://www.reuters.com/business/world-at-work/only-half-euro-zone-workers-find-ai-useful-ecb-poll-shows-2026-12-09/) — Reuters, 2026-12-09
@@ -120,24 +200,49 @@
 - [Bowman, Modernizing Banking Supervision: A Shared Agenda for the Americas](https://www.federalreserve.gov/newsevents/speech/bowman20261125a.htm) — fed-speeches, 2026-11-25
 - [The Bank of Canada has chosen FAPI 2.0 as the security profile for the consumer-driven banking framework - Bank of Canada](https://www.bankofcanada.ca/2026/12/the-bank-of-canada-has-chosen-fapi-2-0-as-the-security-profile-for-the-consumer-driven-banking-framework/) — Bank of Canada, 2026-12-11
 - [Control, not another pilot: why banks should build their own AI agents](https://www.bankingdive.com/spons/control-not-another-pilot-why-banks-should-build-their-own-ai-agents/876636/) — bankingdive, 2026-12-14
+- [Doppel Raises $150 Million to Defend Against Social Engineering Scams](https://www.pymnts.com/news/investment-tracker/2026/doppel-raises-150-million-to-defend-against-social-engineering-scams/) — pymnts, 2026-12-15
+- [Sharper focus, swifter action: strengthening risk-based supervisory culture - ECB Banking Supervision](https://www.bankingsupervision.europa.eu/press/blog/2026/html/ssm.blog20261211~2975c6efb7.en.html) — ECB Banking Supervision, 2026-12-11
+- [AI Cyberattacks Threaten Global Banking Infrastructure as Neural Network Pioneer Geoffrey Hinton Warns of Digital Security Crisis](https://www.crowdfundinsider.com/2026/12/329917-ai-cyberattacks-threaten-global-banking-infrastructure-as-neural-network-pioneer-geoffrey-hinton-warns-of-digital-security-crisis/) — crowdfundinsider, 2026-12-15
+- [RBA Note Warns of AI Spillover as US Rout Hits Australian Stocks - Bloomberg.com](https://www.bloomberg.com/news/articles/2026-12-11/rba-note-warns-of-ai-spillover-as-us-rout-hits-australian-stocks) — Bloomberg.com, 2026-12-11
+- [China Warns of AI Investment Risks as U.S. Bubble Threatens Exports - 조선일보](https://www.chosun.com/english/industry-en/2026/12/14/XBYNRODHOBDH3IAR46GFVWGW6Y/) — 조선일보, 2026-12-14
+- [Divided Fed helps to finalise bank capital rules - Central Banking](https://www.centralbanking.com/central-banks/financial-stability/macro-prudential/7978200/divided-fed-helps-to-finalise-bank-capital-rules) — Central Banking, 2026-12-11
+- [Australian regulators urge financial firms to bolster cyber defences as attacks mount - Reuters](https://www.reuters.com/legal/government/australian-regulators-urge-financial-firms-bolster-cyber-defences-attacks-mount-2026-12-15/) — Reuters, 2026-12-15
 
 ## İş Sürekliliği
+- [RBA puts banks and PSPs on notice over AI and quantum encryption threats - Banking Day](https://www.bankingday.com/rba-puts-banks-and-psps-on-notice-over-ai-and-quantum-encryption-threats) — Banking Day, 2026-12-14
 - [RBNZ Cyber Warning: Why Having a Second Bank is the New Resilience Standard - FF News](https://ffnews.com/news/nz-central-bank-urges-second-lender-ulys-f0946276) — FF News, 2026-12-13
 - [RBNZ advises New Zealanders to use two banks to mitigate outage risks - Beinsure](https://beinsure.com/news/rbnz-urges-new-zealanders-to-use-two-banks/) — Beinsure, 2026-12-13
 - [ECB Warns of AI-Driven Cyber Risks and Third-Party Reliance in European Banking - FF News](https://ffnews.com/news/interview-with-milano-finanza-f67ca7f8) — FF News, 2026-12-11
+- [Kotak Mahindra Bank's cloud disruption raises questions over operational resilience - bfsi.economictimes.indiatimes.com](https://bfsi.economictimes.indiatimes.com/articles/kotak-mahindra-banks-cloud-disruption-raises-questions-over-operational-resilience/136744500) — bfsi.economictimes.indiatimes.com, 2026-12-15
+- [Evaluation of the Bank’s approach to supervising Financial Market Infrastructure - EIN News](https://www.einnews.com/pr_news/962738003/evaluation-of-the-bank-s-approach-to-supervising-financial-market-infrastructure) — EIN News, 2026-12-15
+- [BRED Breach and 165% Deepfake Surge Rattle Finance - FinanceX Magazine](https://www.financexmagazine.com/post/a-french-bank-165-more-deepfakes-and-a-regulator-running-out-of-patience) — FinanceX Magazine, 2026-12-11
+- [Investors face new challenge in pricing bank cyber risks - InvestorDaily](https://news.google.com/rss/articles/CBMilAFBVV95cUxObkg1TWV2N2FXenJEMmlyelBLb0J2OVBmdHAzOFZSOElTQjFwR1NSWDNZVHJ1QmQtQVhlQTZQd0tKd2hLWGUtczF3cV9Nd25iZlhtUHBXNHB3Q2x3RVpyR1Jjd3B0R1JFa2hfZGp1QVUwdG1uQk5zdXlNblZwbFQ0cHNrcHFyY1cwR2VXSDFMUVJlSTlB?oc=5) — InvestorDaily, 2026-12-14
+- [Commonwealth Bank Restores App and NetBank After Saturday Evening Outage, Rules Out Cyberattack - BigGo Finance](https://finance.biggo.com/news/d30e9599-89a1-494d-bee9-8969659123b1) — BigGo Finance, 2026-12-12
+- [NAB Restores Online Banking After DDoS Attack Knocks Services Offline - BigGo Finance](https://finance.biggo.com/news/09b43c2c-8b39-4dfb-ad31-8e32b059c345) — BigGo Finance, 2026-12-09
 
 ## Türkiye
+- [Türkiye’nin Yerli Yapay Zeka Modeli BİLGE Kullanıma Sunuldu - Para Analiz](https://www.paraanaliz.com/haberler/turkiye-nin-yerli-yapay-zeka-modeli-bilge-kullanima-sunuldu) — Para Analiz, 2026-12-11
 - [Türk yapay zekası BİLGE kullanıma açılıyor - Habertürk](https://www.haberturk.com/ekonomi/turk-yapay-zekasi-bilge-kullanima-aciliyor-3934123) — Habertürk, 2026-12-11
 - [Türkiye'nin yerli yapay zekası BİLGE erişime açıldı: İşte öne çıkan özellikleri - İstanbul Ticaret Gazetesi](https://istanbulticaretgazetesi.com/turkiyenin-yerli-yapay-zekasi-bilge-erisime-acildi-iste-one-cikan-ozellikleri) — İstanbul Ticaret Gazetesi, 2026-12-12
 - [Türkiye'nin Türkçe büyük dil modeli "Bilge" kullanıma sunuldu - TRT Haber](https://www.trthaber.com/haber/gundem/turkiyenin-turkce-buyuk-dil-modeli-bilge-kullanima-sunuldu-966236.html) — TRT Haber, 2026-12-11
+- [2026-89.pdf - SPK - SPK](https://spk.gov.tr/data/6b184c3d8f95db33a42eca8c/2026-89.pdf) — SPK, 2026-12-15
+- [Anthropic, OpenAI ve Meta, Rus ağının yapay zeka destekli yabancı asker alımını tespit etti](https://www.aa.com.tr/tr/rusya-ukrayna-savasi/anthropic-openai-ve-meta-rus-aginin-yapay-zeka-destekli-yabanci-asker-alimini-tespit-etti/4160463) — aa-bilim, 2026-12-15
 
 ## Genel BT
 - [What happens when encryption expires before our secrets do?](https://www.computerweekly.com/news/366655895/What-happens-when-encryption-expires-before-our-secrets-do) — computerweekly, 2026-12-14
 - [Meta, Microsoft Suffer Outages Across Services - WSJ](https://www.wsj.com/tech/microsoft-azure-outage-disrupts-cloud-storage-prompts-flight-cancellations-b78b512a) — WSJ, 2026-12-14
+- [Canonical Working To Bring Post-Quantum Cryptography To Ubuntu 24.04 LTS](https://news.slashdot.org/story/26/12/15/2121207/canonical-working-to-bring-post-quantum-cryptography-to-ubuntu-2404-lts?utm_source=rss1.0mainlinkanon&utm_medium=feed) — slashdot, 2026-12-15
+- [Hackers Exploit Microsoft Flaw to Target Federal, State and Local Agencies](https://it.slashdot.org/story/26/12/15/1730213/hackers-exploit-microsoft-flaw-to-target-federal-state-and-local-agencies?utm_source=rss1.0mainlinkanon&utm_medium=feed) — slashdot, 2026-12-15
 - [NATO's Mark Rutte says AI could threaten the alliance's encryption 'even sooner' than quantum computers - Fortune](https://fortune.com/2026/12/13/nato-rutte-ai-encryption-quantum-threat/) — Fortune, 2026-12-13
+- [Microsoft, Meta outages underscore ongoing system woes](https://www.ciodive.com/news/microsoft-meta-outages-underscore-ongoing-system-woes/877278/) — ciodive, 2026-12-14
+- [Russian Firm Used AI to Lure Foreign Men to Fight in Ukraine, AI Companies Say](https://www.themoscowtimes.com/2026/12/15/russian-firm-used-ai-to-lure-foreign-men-to-fight-in-ukraine-ai-companies-say-a812536) — moscowtimes, 2026-12-15
 - [UK DIY chains pull websites offline after apparent cyber attack](https://www.computerweekly.com/news/366655838/UK-DIY-chains-pull-websites-offline-after-apparent-cyber-attack) — computerweekly, 2026-12-11
 - [Trump signs memo to boost use of AI to protect federal networks - The Peninsula Qatar](https://thepeninsulaqatar.com/article/12/12/2026/trump-signs-memo-to-boost-use-of-ai-to-protect-federal-networks) — The Peninsula Qatar, 2026-12-12
 - [Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium](https://blog.cloudflare.com/1111-withdrawal-from-belgium/) — cloudflare-blog, 2026-12-10
+- [Trump memo stresses lagging cyber defenses amid AI-fueled attack surge](https://www.ciodive.com/news/trump-memo-stresses-unmet-cyber-defenses-amid-ai-fueled-attack-surge/877281/) — ciodive, 2026-12-14
+- [Sainsbury’s latest UK business caught in Christmas cyber chaos](https://www.computerweekly.com/news/366655973/Sainsburys-latest-UK-business-caught-in-Christmas-cyber-chaos) — computerweekly, 2026-12-15
 
 ## Teknoloji Gündemi
 - [The UK CMA imposes an interim order requiring Meta to keep rival AI agents on WhatsApp as it probes whether the company is favoring its own AI tools on the app (Unnamalai L/Reuters)](https://www.techmeme.com/261214/p41#a261214p41) — techmeme, 2026-12-14
+- [The draft US SAFE AI Act would make developers liable for foreseeable harm from frontier models and let CAISI block open-weight releases over safety issues (Bruno Ferreira/Tom's Hardware)](https://www.techmeme.com/261215/p46#a261215p46) — techmeme, 2026-12-15
+- [Dynamic Weird Machine Programming](https://openai.com/index/dynamic-weird-machine-programming) — openai-news, 2026-12-15
