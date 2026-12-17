@@ -1,5 +1,1783 @@
 [
  {
+  "id": "7da7c475165dd3f5",
+  "title": "Lloyds and Ordnance Survey test AI to match property addresses",
+  "url": "https://www.finextra.com/newsarticle/48899/lloyds-and-ordnance-survey-test-ai-to-match-property-addresses?utm_medium=rssfinextra&utm_source=finextrafeed",
+  "category": "merkez-bankaciligi",
+  "source": "finextra",
+  "site": null,
+  "published": "2026-12-15",
+  "ozet_ham": "Lloyds Banking Group has teamed up with UK mapping agency Ordnance Survey to develop an AI-powered property address matching system designed to smooth mortgage applications and customer onboarding.",
+  "first_seen": "2026-12-17",
+  "yanki_siteler": [
+   "finextra"
+  ],
+  "yanki": 1,
+  "relevance": 6,
+  "ozne": "sirket",
+  "ulke": "GB",
+  "bolum": "yz",
+  "buyuk_gelisme": false
+ },
+ {
+  "id": "ba2d3eb5f39c9384",
+  "title": "Google launches Titanium, its first dedicated frontier cyber model",
+  "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+  "category": "yapay-zeka",
+  "source": "techcrunch-ai",
+  "site": null,
+  "published": "2026-12-16",
+  "ozet_ham": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
+  "first_seen": "2026-12-17",
+  "yanki_siteler": [
+   "techcrunch-ai",
+   "techcrunch",
+   "donanimhaber",
+   "hn-top",
+   "deepmind"
+  ],
+  "yanki": 5,
+  "relevance": 8,
+  "neden": "Google siber modeli; sıfır gün açıklarını keşfetmede kritik sistem yardımı",
+  "ozne": "sirket",
+  "ulke": "US",
+  "bolum": "yz",
+  "buyuk_gelisme": true
+ },
+ {
+  "id": "9768270245030f43",
+  "title": "State AGs say they don’t need new laws to rein in frontier AI",
+  "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+  "category": "yapay-zeka",
+  "source": "techcrunch-ai",
+  "site": null,
+  "published": "2026-12-16",
+  "ozet_ham": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+  "first_seen": "2026-12-17",
+  "yanki_siteler": [
+   "techcrunch-ai",
+   "techcrunch"
+  ],
+  "yanki": 2,
+  "relevance": 6,
+  "neden": "Devlet başsavcıları frontier yapay zeka düzenlemesi için mevcut yasaları kullanıyor",
+  "ozne": "kamu",
+  "ulke": "US",
+  "bolum": "yz",
+  "buyuk_gelisme": false
+ },
+ {
+  "id": "ee6900f7d5c851a0",
+  "title": "The Banco de España and the Banco de Portugal launch a portal to facilitate the financial sector’s coordinated transition to post-quantum cryptography - Banco de España",
+  "url": "https://www.bde.es/wbe/en/noticias-eventos/actualidad-banco-espana/portal-transicion-poscuantica.html",
+  "category": "merkez-bankaciligi",
+  "source": "gnews-oncelik1",
+  "site": "Banco de España",
+  "published": "2026-12-16",
+  "ozet_ham": "The Banco de España and the Banco de Portugal launch a portal to facilitate the financial sector’s coordinated transition to post-quantum cryptography Banco de España",
+  "first_seen": "2026-12-17",
+  "yanki_siteler": [
+   "Banco de España"
+  ],
+  "yanki": 1,
+  "relevance": 9,
+  "neden": "Merkez bankaları PQC portal, koordine geçiş — kritik düzenleme.",
+  "ozne": "merkez-bankasi",
+  "ulke": "ES",
+  "bolum": "bt",
+  "buyuk_gelisme": false,
+  "gn_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQWxObFpILVk1cE9ac3pWTE5ULUpyLW5XVjlzV2hGS0ZQd1NLRDA4NFBkQ1oxVEdLcHEyU1FPVzlaVHp1a3BaTk54UHJZUnZSRm5KcDIzX3JpazFld3pJSndKTEkzN1RrNUdmWVFOVVpzempDaXB2Qkt4cTgyQklXODFuMWVWeXRaaTJ5QnFNNFB5WElIVjcyTkJXMktXV1FXWThR?oc=5"
+ },
+ {
+  "id": "1576d34d15507292",
+  "title": "Cyberattacks could disrupt banking access, warns Burnham - National Technology News",
+  "url": "https://nationaltechnology.co.uk/Cyberattacks_Could_Disrupt_Banking_Access_Warns_Burnham.php",
+  "category": "genel-bt",
+  "source": "gnews-oncelik1",
+  "site": "National Technology News",
+  "published": "2026-12-16",
+  "ozet_ham": "Cyberattacks could disrupt banking access, warns Burnham National Technology News",
+  "first_seen": "2026-12-17",
+  "yanki_siteler": [
+   "National Technology News"
+  ],
+  "yanki": 1,
+  "relevance": 7,
+  "neden": "Siber saldırılar bankacılık erişimini engelleyebilir uyarısı.",
+  "ozne": "diger",
+  "ulke": "GB",
+  "bolum": "bt",
+  "buyuk_gelisme": false,
+  "gn_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNM2M2a2cxRm43aFd1S21kSENuSW12eDE5NXJROGY3VUhKSHZFYnFRTjFjWFJqdGJWWS1NY2lYV0hQNDF6bHFKajN3YlVRRW83UnpFOXJmRW01TU9Pcnc0UFNiQlZJMFB6ZDBtRUJvenhFY095TGllNG5ZN3ZkYWQzc3YwRnA2WVluaXl4emw5X3VGaGo4RkE0?oc=5"
+ },
+ {
+  "id": "92494e3551cfceec",
+  "title": "CoinRoutes to mandate post-quantum encryption for institutional trading",
+  "url": "https://thefintechtimes.com/crypto-digital-assets/coinroutes-mandate-post-quantum-encryption-institutional-trading",
+  "category": "merkez-bankaciligi",
+  "source": "fintechtimes",
+  "site": null,
+  "published": "2026-12-16",
+  "ozet_ham": "CoinRoutes to mandate post-quantum encryption for institutional trading ai_editor Wed, 16 Dec 2026 - 05:30",
+  "first_seen": "2026-12-17",
+  "yanki_siteler": [
+   "fintechtimes"
+  ],
+  "yanki": 1,
+  "relevance": 6,
+  "neden": "PQC finansal ticaret altyapısı — düzenleme boyutu önemli.",
+  "ozne": "sirket",
+  "ulke": "US",
+  "bolum": "bt",
+  "buyuk_gelisme": false
+ },
+ {
+  "id": "1c46b98729b2fe64",
+  "title": "How Hackers Are Stealing Your Deepest Secrets",
+  "url": "https://www.nytimes.com/2026/12/16/technology/hackers-ai-cyberattack-ransom.html",
+  "category": "yapay-zeka",
+  "source": "nyt-tech",
+  "site": null,
+  "published": "2026-12-16",
+  "ozet_ham": "They are using artificial intelligence to find easy targets, extract compromising information, and shake down patients and consumers.",
+  "first_seen": "2026-12-17",
+  "yanki_siteler": [
+   "nyt-tech"
+  ],
+  "yanki": 1,
+  "relevance": 7,
+  "neden": "AI-destekli saldırılar finansal hedefleri tehdit ediyor.",
+  "ozne": "diger",
+  "ulke": "US",
+  "bolum": "yz",
+  "buyuk_gelisme": false
+ },
+ {
+  "id": "98b69f1233e6723b",
+  "title": "Australian PM seeks AI companies' help against surge in cyberattacks - MLex",
+  "url": "https://www.mlex.com/mlex/artificial-intelligence/articles/2567092/australian-pm-seeks-ai-companies-help-against-surge-in-cyberattacks",
+  "category": "ai-governance",
+  "source": "gnews-oncelik3",
+  "site": "MLex",
+  "published": "2026-12-15",
+  "ozet_ham": "Australian PM seeks AI companies' help against surge in cyberattacks MLex",
+  "first_seen": "2026-12-17",
+  "yanki_siteler": [
+   "MLex"
+  ],
+  "yanki": 1,
+  "relevance": 6,
+  "neden": "Avustralya hükümetinin AI siber saldırı yardımı talep etmesi",
+  "ozne": "kamu",
+  "ulke": "AU",
+  "bolum": "yz",
+  "buyuk_gelisme": false,
+  "gn_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPM1VRejA2NEZVMTk4TnpVdEc0ZGY1SGdvRmFXYkxKV1F0OHFYLVRBamg0Z2l1c2M2dVd2aUc3V2lERGlrYVFaMy01U3ZlOW56TDBCMjNIdjlBSmdQNEFDalNEVFhkdUZoZk1qWFRzR0UzMUREUEhWSHFxWkFheVU5SnlER3pKMzlFdzJKQTFEOEc2eXJ5bWZVM3VtbjBlQWZOUnNGVHhjcXQ0aHppZFhZSnRQVjR5bk9XSGhncjZMYm1UTGcwamxjaGN4QXlhX03SAVpBVV95cUxORHJyRkdEMEZsU3ltd3c1VWJYV2kwcUdPdmhMWHB0Wk1kS0ZRNDRsaXJacjFuR2VjbW9oNENfLS1GT2dDYU9NSUVzenM4cThUdzNjaVJ0Wm1KU0E?oc=5"
+ },
+ {
+  "id": "0c8c4b2386ab7761",
+  "title": "South Korea expects surge in AI-assisted cyberattacks in 2027 - MLex",
+  "url": "https://www.mlex.com/mlex/artificial-intelligence/articles/2567704/south-korea-expects-surge-in-ai-assisted-cyberattacks-in-2027",
+  "category": "ai-governance",
+  "source": "gnews-oncelik3",
+  "site": "MLex",
+  "published": "2026-12-16",
+  "ozet_ham": "South Korea expects surge in AI-assisted cyberattacks in 2027 MLex",
+  "first_seen": "2026-12-17",
+  "yanki_siteler": [
+   "MLex"
+  ],
+  "yanki": 1,
+  "relevance": 7,
+  "neden": "Güney Kore 2027'de AI destekli siber saldırı beklentisi — düzenleme uyarısı",
+  "ozne": "kamu",
+  "ulke": "KR",
+  "bolum": "yz",
+  "buyuk_gelisme": false,
+  "gn_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQeHNMZnd2MFlxSGVZSFhHY1dOb0FETTk4ekVCQlJSd1VQeVhfa2hlVnFaVGFHSlA3ZHNuU3VkOG5oSDdnT2ZHa0w0dUgwWFBYTmpnZGxEbXo0OXRMa0xSelF6VDU1UVJhV05feHplME9qdHBNRjVDcVZkVnAxUkZTdGxNUjhKbXpzbERLT0hfN0ZCUnlDVGttZnkwNHF2WnpoTzNwXy1pZHZWblpySUdJZF9BNDQ5OFJQTnNCZXJMMUJHWFVsc0pn0gFaQVVfeXFMUDFITnV0aGpsVTdIUVZ0bjlZcVd4N0dzMHZ5em5JRkc0OFZJU0xic2kwdGZDYnJsWWo0cWtxSGt4WExnMVFzcUt6aW1mWC1MNkZ4UmY5a1N2YjF3?oc=5"
+ },
+ {
+  "id": "813f107da71ff993",
+  "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
+  "url": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
+  "category": "siber-guvenlik",
+  "source": "thehackernews",
+  "site": null,
+  "published": "2026-12-17",
+  "ozet_ham": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release. The security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2",
+  "first_seen": "2026-12-17",
+  "yanki_siteler": [
+   "thehackernews"
+  ],
+  "yanki": 1,
+  "relevance": 8,
+  "neden": "PHP kritik güvenlik açığı; tüm kurumlar etkilenebilir.",
+  "ozne": "diger",
+  "ulke": null,
+  "bolum": "bt",
+  "buyuk_gelisme": false
+ },
+ {
+  "id": "1926c817bc183e0d",
+  "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
+  "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
+  "category": "siber-guvenlik",
+  "source": "thehackernews",
+  "site": null,
+  "published": "2026-12-17",
+  "ozet_ham": "Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterday. The appliances filt",
+  "first_seen": "2026-12-17",
+  "yanki_siteler": [
+   "thehackernews"
+  ],
+  "yanki": 1,
+  "relevance": 6,
+  "neden": "Finansal kuruluşları etkileyen email güvenlik açığı.",
+  "ozne": "diger",
+  "ulke": null,
+  "bolum": "bt",
+  "buyuk_gelisme": false
+ },
+ {
+  "id": "bf2f09a40f84d007",
+  "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
+  "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
+  "category": "siber-guvenlik",
+  "source": "thehackernews",
+  "site": null,
+  "published": "2026-12-17",
+  "ozet_ham": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident. Files copied from the system's databases ar",
+  "first_seen": "2026-12-17",
+  "yanki_siteler": [
+   "thehackernews"
+  ],
+  "yanki": 1,
+  "relevance": 8,
+  "ozne": "kamu",
+  "ulke": "US",
+  "bolum": "bt",
+  "buyuk_gelisme": false
+ },
+ {
+  "id": "3899f157512d3383",
+  "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+  "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+  "category": "siber-guvenlik",
+  "source": "thehackernews",
+  "site": null,
+  "published": "2026-12-17",
+  "ozet_ham": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday. The module gives applications a web interface to site cont",
+  "first_seen": "2026-12-17",
+  "yanki_siteler": [
+   "thehackernews"
+  ],
+  "yanki": 1,
+  "relevance": 6,
+  "neden": "Drupal açığı; web altyapısı ve veri maruziyeti riski.",
+  "ozne": "diger",
+  "ulke": null,
+  "bolum": "bt",
+  "buyuk_gelisme": false
+ },
+ {
+  "id": "0549797a1387bba5",
+  "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+  "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+  "category": "siber-guvenlik",
+  "source": "thehackernews",
+  "site": null,
+  "published": "2026-12-17",
+  "ozet_ham": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a path traversal flaw in the G",
+  "first_seen": "2026-12-17",
+  "yanki_siteler": [
+   "thehackernews",
+   "securityweek"
+  ],
+  "yanki": 2,
+  "relevance": 7,
+  "ozne": "diger",
+  "ulke": null,
+  "bolum": "bt",
+  "buyuk_gelisme": false
+ },
+ {
+  "id": "ef871f6cf0e72c6c",
+  "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+  "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+  "category": "siber-guvenlik",
+  "source": "thehackernews",
+  "site": null,
+  "published": "2026-12-16",
+  "ozet_ham": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host unde",
+  "first_seen": "2026-12-17",
+  "yanki_siteler": [
+   "thehackernews"
+  ],
+  "yanki": 1,
+  "relevance": 8,
+  "neden": "Linux kernel kritik açığı; tüm sunucu altyapısını tehdit ediyor.",
+  "ozne": "diger",
+  "ulke": null,
+  "bolum": "bt",
+  "buyuk_gelisme": false
+ },
+ {
+  "id": "5d6a6f7e93118732",
+  "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+  "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+  "category": "siber-guvenlik",
+  "source": "thehackernews",
+  "site": null,
+  "published": "2026-12-16",
+  "ozet_ham": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login acc",
+  "first_seen": "2026-12-17",
+  "yanki_siteler": [
+   "thehackernews",
+   "securityweek",
+   "donanimhaber",
+   "CISA KEV"
+  ],
+  "yanki": 4,
+  "relevance": 9,
+  "neden": "Cisco güvenlik duvarı CVSS 10.0 RCE; finansal kurumlar hedef.",
+  "ozne": "diger",
+  "ulke": null,
+  "bolum": "bt",
+  "buyuk_gelisme": true
+ },
+ {
+  "id": "014eedf94a3fa1ab",
+  "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
+  "url": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
+  "category": "siber-guvenlik",
+  "source": "thehackernews",
+  "site": null,
+  "published": "2026-12-16",
+  "ozet_ham": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed",
+  "first_seen": "2026-12-17",
+  "yanki_siteler": [
+   "thehackernews"
+  ],
+  "yanki": 1,
+  "relevance": 6,
+  "neden": "CI/CD sistemine saldırı; yazılım tedarik zinciri riski.",
+  "ozne": "diger",
+  "ulke": null,
+  "bolum": "bt",
+  "buyuk_gelisme": false
+ },
+ {
+  "id": "e8a70fd6dd093a9e",
+  "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+  "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+  "category": "siber-guvenlik",
+  "source": "bleepingcomputer",
+  "site": null,
+  "published": "2026-12-17",
+  "ozet_ham": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]",
+  "first_seen": "2026-12-17",
+  "yanki_siteler": [
+   "bleepingcomputer"
+  ],
+  "yanki": 1,
+  "relevance": 8,
+  "ozne": "kamu",
+  "ulke": "US",
+  "bolum": "bt",
+  "buyuk_gelisme": false
+ },
+ {
+  "id": "a0277010d20ae99b",
+  "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+  "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+  "category": "siber-guvenlik",
+  "source": "bleepingcomputer",
+  "site": null,
+  "published": "2026-12-16",
+  "ozet_ham": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications. [...]",
+  "first_seen": "2026-12-17",
+  "yanki_siteler": [
+   "bleepingcomputer"
+  ],
+  "yanki": 1,
+  "relevance": 7,
+  "ozne": "diger",
+  "ulke": null,
+  "bolum": "bt",
+  "buyuk_gelisme": false
+ },
+ {
+  "id": "5779ca9ebe986724",
+  "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+  "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+  "category": "siber-guvenlik",
+  "source": "bleepingcomputer",
+  "site": null,
+  "published": "2026-12-16",
+  "ozet_ham": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devices",
+  "first_seen": "2026-12-17",
+  "yanki_siteler": [
+   "bleepingcomputer"
+  ],
+  "yanki": 1,
+  "relevance": 9,
+  "ozne": "diger",
+  "ulke": "US",
+  "bolum": "bt",
+  "buyuk_gelisme": false
+ },
+ {
+  "id": "1b70da9f31fc0b9d",
+  "title": "Oracle Patches 797 Vulnerabilities With December 2026 CSPU",
+  "url": "https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/",
+  "category": "siber-guvenlik",
+  "source": "securityweek",
+  "site": null,
+  "published": "2026-12-16",
+  "ozet_ham": "Oracle rolled out 305 new security patches, including one for Oracle24Shell, a critical Database flaw lingering for 24 years. The post Oracle Patches 797 Vulnerabilities With December 2026 CSPU appeared first on Security",
+  "first_seen": "2026-12-17",
+  "yanki_siteler": [
+   "securityweek"
+  ],
+  "yanki": 1,
+  "relevance": 8,
+  "neden": "Oracle Database 24 yıllık kritik açık, finans kurumlarının veritabanı altyapısını tehdidi.",
+  "ozne": "sirket",
+  "ulke": "US",
+  "bolum": "bt",
+  "buyuk_gelisme": false
+ },
+ {
+  "id": "cd743875202b4d49",
+  "title": "Trend Micro Hacked via NemesIIS Vulnerability",
+  "url": "https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/",
+  "category": "siber-guvenlik",
+  "source": "securityweek",
+  "site": null,
+  "published": "2026-12-16",
+  "ozet_ham": "Attackers exploited NemesIIS on one of Trend Micro’s IIS servers to steal partner portal usernames, passwords and contact details. The post Trend Micro Hacked via NemesIIS Vulnerability appeared first on SecurityWeek .",
+  "first_seen": "2026-12-17",
+  "yanki_siteler": [
+   "securityweek"
+  ],
+  "yanki": 1,
+  "relevance": 7,
+  "neden": "NemesIIS açığı finans kurumlarında ransomware istismarı, siber tehdit olayı.",
+  "ozne": "sirket",
+  "ulke": "US",
+  "bolum": "bt",
+  "buyuk_gelisme": false
+ },
+ {
+  "id": "1f97fa3ef500b5df",
+  "title": "CISA, cyber researchers warn of ransomware gangs using ‘NemesIIS’ bug",
+  "url": "https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS",
+  "category": "siber-guvenlik",
+  "source": "therecord",
+  "site": null,
+  "published": "2026-12-16",
+  "ozet_ham": "Cybersecurity researchers said they've found hacking groups that have been able to deploy ransomware within a minute of their initial intrusion by exploiting the NemesIIS bug.",
+  "first_seen": "2026-12-17",
+  "yanki_siteler": [
+   "therecord",
+   "cybersecuritydive"
+  ],
+  "yanki": 2,
+  "relevance": 8,
+  "neden": "NemesIIS açığı ransomware istismarı, CISA uyarısı, finans sistemleri hedefli.",
+  "ozne": "duzenleyici",
+  "ulke": "US",
+  "bolum": "bt",
+  "buyuk_gelisme": false
+ },
+ {
+  "id": "f646131f8d4d689f",
+  "title": "Australia grapples with dozens of cyberattacks as PM blames AI",
+  "url": "https://therecord.media/australia-grapples-with-cyberattacks-as-pm-blames-ai",
+  "category": "siber-guvenlik",
+  "source": "therecord",
+  "site": null,
+  "published": "2026-12-16",
+  "ozet_ham": "A national cabinet meeting that will be convened next week will involve discussions about artificial intelligence and the recent cyber incidents, the prime minister said.",
+  "first_seen": "2026-12-17",
+  "yanki_siteler": [
+   "therecord"
+  ],
+  "yanki": 1,
+  "relevance": 7,
+  "neden": "Avustralya siber saldırı dalgası, yapay zekâ boyutu, kamu/finans kurumları etkilenmiş.",
+  "ozne": "kamu",
+  "ulke": "AU",
+  "bolum": "yz",
+  "buyuk_gelisme": false
+ },
+ {
+  "id": "3374f497fa1c96ae",
+  "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+  "url": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+  "category": "siber-guvenlik",
+  "source": "cisa-advisories",
+  "site": null,
+  "published": "2026-12-16",
+  "ozet_ham": "CISA has added 22 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2022-0342 Zyxel Multiple Firewalls Improper Authentication Vulnerability CVE-2022",
+  "first_seen": "2026-12-17",
+  "yanki_siteler": [
+   "cisa-advisories"
+  ],
+  "yanki": 1,
+  "relevance": 6,
+  "neden": "CISA KEV kataloğu, 22 kritik açık, finans altyapısını ilgilendirebilir.",
+  "ozne": "duzenleyici",
+  "ulke": "US",
+  "bolum": "bt",
+  "buyuk_gelisme": false
+ },
+ {
+  "id": "60996a785350cbd3",
+  "title": "CISA and FBI Issue Alerts on Malicious Use of Agentic AI Frameworks - Inside Privacy",
+  "url": "https://www.insideprivacy.com/artificial-intelligence/cisa-and-fbi-issue-alerts-on-malicious-use-of-agentic-ai-frameworks/",
+  "category": "siber-guvenlik",
+  "source": "gnews-siber",
+  "site": "Inside Privacy",
+  "published": "2026-12-15",
+  "ozet_ham": "CISA and FBI Issue Alerts on Malicious Use of Agentic AI Frameworks Inside Privacy",
+  "first_seen": "2026-12-17",
+  "yanki_siteler": [
+   "Inside Privacy"
+  ],
+  "yanki": 1,
+  "relevance": 8,
+  "neden": "CISA ve FBI agentic AI çerçevelerinin kötüye kullanımını uyarıyor",
+  "ozne": "duzenleyici",
+  "ulke": "US",
+  "bolum": "yz",
+  "buyuk_gelisme": false,
+  "gn_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcGdVTHJuWGpBT3BIaVRaTjlnWXQyTW5QRmw4V2wxV3Rqc3R5STFmUl9YZ1h4d1JobjdDOXdaVEdMZm1BYkdkMG4tNng5Y3ZGZ1NDU3RldVN0UF9RX2ptRzZLaWppa3NHZ2NUY1NEVEVhOWZoVEpqTHlVeGxZTjRYMENQMzBONnFLd29LNFNXaGswa0NEeFhlS2xrbnJ3OG9mMmthUHIyeDFBUHRMV1lhNlVyYkZPbmhlM1Y0Z0N6MA?oc=5"
+ },
+ {
+  "id": "b10c00d4ed8df94a",
+  "title": "White House Issues New Cybersecurity Memorandum Addressing AI-Enabled Threats - Akin Gump Strauss Hauer & Feld LLP",
+  "url": "https://www.akingump.com/en/insights/alerts/white-house-issues-new-cybersecurity-memorandum-addressing-ai-enabled-threats",
+  "category": "siber-guvenlik",
+  "source": "gnews-siber",
+  "site": "Akin Gump Strauss Hauer & Feld LLP",
+  "published": "2026-12-15",
+  "ozet_ham": "White House Issues New Cybersecurity Memorandum Addressing AI-Enabled Threats Akin Gump Strauss Hauer & Feld LLP",
+  "first_seen": "2026-12-17",
+  "yanki_siteler": [
+   "Akin Gump Strauss Hauer & Feld LLP"
+  ],
+  "yanki": 1,
+  "relevance": 8,
+  "neden": "Beyaz Saray AI destekli siber tehditleri ele alan yeni politika",
+  "ozne": "kamu",
+  "ulke": "US",
+  "bolum": "yz",
+  "buyuk_gelisme": false,
+  "gn_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNV2pybE84bHdlSzJaNS1GRFU2bWxhNjZCenBadDhlVkpwRGRDOGZieVIyTXRZTXoxZURaU2R6em5UWmwxRUF3dXpuNGZQR0RQMXdqRGVzWWRjOXhLOWctQWN3aDFsSk94WFkxLXpncE85eGtISXE3WlE3Skg0LUQ3OXJVeEpMaWJaSkNMVHI4eldDQVVpVTlIWVQtNHl5MGVSWk9wVUFtVGdIbGVPQzhuR1o1ME42Slo0eVRSV0l3?oc=5"
+ },
+ {
+  "id": "12650f960fd3c5d9",
+  "title": "Microsoft Outage Affects Cloud Services, a Month After Major Disruption - The New York Times",
+  "url": "https://www.nytimes.com/2026/12/14/technology/microsoft-azure-outage-meta-instagram-down.html",
+  "category": "genel-bt",
+  "source": "gnews-siber",
+  "site": "The New York Times",
+  "published": "2026-12-15",
+  "ozet_ham": "Microsoft Outage Affects Cloud Services, a Month After Major Disruption The New York Times",
+  "first_seen": "2026-12-17",
+  "yanki_siteler": [
+   "The New York Times",
+   "Reuters",
+   "infoq.com",
+   "Nasdaq"
+  ],
+  "yanki": 4,
+  "relevance": 8,
+  "neden": "Kritik bulut altyapı kesintisi finansal sistem riskini ortaya koymakta",
+  "ozne": "sirket",
+  "ulke": "US",
+  "bolum": "bt",
+  "buyuk_gelisme": true,
+  "gn_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZ3RFVmU4MUNVQTgxaHBPb2gwajZqZldxaDRfenp1bUFsZnJ5Rjk2dnNGdzNWSFVGdDNYX0NvSnUyZkJQNHNGcEZUdHdXWm1nZ1RtTWRsNmFLRC1TTEpSLWtPY0YwOUdxY2s5ckNTWGdtV1JRZTFoTkJMOGsteDhIYktlemJLaUh4T1ZjaWw0TVFSZkEybEkwTw?oc=5"
+ },
+ {
+  "id": "fff33c43cd5686bb",
+  "title": "Bilişim altyapılarındaki güvenlik açığı tehdidi yapay zekayla büyüyor - Anadolu Ajansı",
+  "url": "https://www.aa.com.tr/tr/bilim-teknoloji/bilisim-altyapilarindaki-guvenlik-acigi-tehdidi-yapay-zekayla-buyuyor/4155418",
+  "category": "siber-guvenlik",
+  "source": "gnews-siber-tr",
+  "site": "Anadolu Ajansı",
+  "published": "2026-12-11",
+  "ozet_ham": "Bilişim altyapılarındaki güvenlik açığı tehdidi yapay zekayla büyüyor Anadolu Ajansı",
+  "first_seen": "2026-12-17",
+  "yanki_siteler": [
+   "Anadolu Ajansı"
+  ],
+  "yanki": 1,
+  "relevance": 8,
+  "neden": "Bilişim altyapılarının yapay zeka destekli güvenlik tehditleri artıyor",
+  "ozne": "kamu",
+  "ulke": "TR",
+  "bolum": "yz",
+  "buyuk_gelisme": false,
+  "gn_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVDhUVUJpZkVLWVgwYVlZX2xDMUFBNC0xZkF5RzcxelhDcU1feUktUXZYU3ZrVVdsTy1nQ1EzbURUU1VzLVhzRWlpUTlBdUJ1cVZHbmlCSWs2VEhmWlhnTkNzYnJ6MG9HQW5MS09ZVl9qQm01S3FXeEhsdS11eDdjWGMyREsyS1NCZW1SRDZPQVhxSWZtZlVRMExGLWJvWVVfMDJtRnpSSGlvNUNIZExxOVlPUFNlRENBQnc?oc=5"
+ },
+ {
+  "id": "903ebd7fe629c4a5",
+  "title": "Wi-Fi şifrelerini devre dışı bırakan kritik güvenlik açığı keşfedildi! - Technopat",
+  "url": "https://www.technopat.net/2026/12/14/wi-fi-sifrelerini-devre-disi-birakan-guvenlik-acigi/",
+  "category": "siber-guvenlik",
+  "source": "gnews-siber-tr",
+  "site": "Technopat",
+  "published": "2026-12-14",
+  "ozet_ham": "Wi-Fi şifrelerini devre dışı bırakan kritik güvenlik açığı keşfedildi! Technopat",
+  "first_seen": "2026-12-17",
+  "yanki_siteler": [
+   "Technopat"
+  ],
+  "yanki": 1,
+  "relevance": 6,
+  "neden": "Wi-Fi altyapısını etkileyen kritik açık, ancak finansal sistem bağlantısı zayıf",
+  "ozne": "diger",
+  "ulke": null,
+  "bolum": "bt",
+  "buyuk_gelisme": false,
+  "gn_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUVNqZXFDMlB0RmtwREFoczdiMFV1RExQQk4zN0dGenVUWHBiLWd0LW5Ua25ZZDFMMzVUS2VnbW5xdFZBNEJVaEltOE4xWm1RNHZ5Z3p4UW4wU1Fib3BaZTZMUmx6b2RrdlVfNkcwMS00OGVsSU5oelNDQW10SVFRMldleDJvdTBVazQyTzk2U3V0Q2fSAZgBQVVfeXFMUFQwbGh5Ti0xcGViRTFYZGdSdEtQVDRNMmoweUh0WllMcmVhS2RwVEQ1T25kaVU0QjZOMlNtdldKdTF3cmgtbEVxaTRXX2FhS25MSXZualNEdVdwSDdZTFJTdUZWNUJMM3VFaEV5Mkg1ZDFVMGZRTUxvYU5xUFBlaXdBMXFsTjdSVWNnREZheXZvQ3pmNkFYUlo?oc=5"
+ },
+ {
+  "id": "ec70f0898344c686",
+  "title": "Acil: Microsoft, Aktif Olarak İstismar Edilen Kritik IIS Açığı İçin Acil OOB Yayımladı - ÇözümPark",
+  "url": "https://www.cozumpark.com/acil-microsoft-aktif-olarak-istismar-edilen-kritik-iis-acigi-icin-olagan-disi-guncelleme-yayimladi/",
+  "category": "siber-guvenlik",
+  "source": "gnews-siber-tr",
+  "site": "ÇözümPark",
+  "published": "2026-12-10",
+  "ozet_ham": "Acil: Microsoft, Aktif Olarak İstismar Edilen Kritik IIS Açığı İçin Acil OOB Yayımladı ÇözümPark",
+  "first_seen": "2026-12-17",
+  "yanki_siteler": [
+   "ÇözümPark"
+  ],
+  "yanki": 1,
+  "relevance": 8,
+  "neden": "Microsoft IIS kritik açığı, aktif istismar, acil OOB yaması",
+  "ozne": "duzenleyici",
+  "ulke": "US",
+  "bolum": "bt",
+  "buyuk_gelisme": false,
+  "gn_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQV1llT3Y0U2tTbE5BblBHOG1jbExtWHZ4QW9Yd2ZtcTFJMEpuZU9FZGFTWWtQMEM1VWRxZ3JqWGZfalEtQWlmbFRGT0h0Xy13dEhNcXFhdlNUUGtRSzJaZVZ5RjhWMThRYXIwLVBIeDlLRXRiU1RDdkJuWVB2LXM3WjdidEE4eDg0dmo5LWE0VURwRy14cTUyUThJNThaejltTHMzbGtEUlVHU18yRTdEVV85bERHS2pCS21ySWJITFZoLWs?oc=5"
+ },
+ {
+  "id": "b63cf1dedc3c8b8d",
+  "title": "Microsoft Sunucularında Kritik Güvenlik Açığı: Türkiye’de Siber Alarm - Çevre Gazetesi",
+  "url": "https://yalovacevre.com/microsoft-sunucularinda-kritik-guvenlik-acigi-turkiyede-siber-alarm/",
+  "category": "siber-guvenlik",
+  "source": "gnews-siber-tr",
+  "site": "Çevre Gazetesi",
+  "published": "2026-12-14",
+  "ozet_ham": "Microsoft Sunucularında Kritik Güvenlik Açığı: Türkiye’de Siber Alarm Çevre Gazetesi",
+  "first_seen": "2026-12-17",
+  "yanki_siteler": [
+   "Çevre Gazetesi"
+  ],
+  "yanki": 1,
+  "relevance": 7,
+  "neden": "Microsoft sunucu açığı, Türkiye'de alarm; E107 ile aynı olay",
+  "ozne": "duzenleyici",
+  "ulke": "TR",
+  "bolum": "bt",
+  "buyuk_gelisme": false,
+  "gn_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTlZuMjZfSGFXcTBMdUF3LUpNWDRfOGFGTE01SXdZZkxBbXoyeV9kUjRYay1pb0dWc21CbHhYNXU0aTFnV1VMc0lwaXE4LUZOekJ0a19LeWFQS1JVaDlUbkVjNk9aNUl5dnhybVVHcTh0SEVpUklqdGVEZ252VDZvZm9MTWM3cVNBQTdxOTdvVXpwVFMxM25z?oc=5"
+ },
+ {
+  "id": "79e8c55447a2e189",
+  "title": "G20 Zirvesi'nde yapay zeka: Dünya liderleri ne söyledi? - Anadolu Ajansı",
+  "url": "https://www.aa.com.tr/tr/teyithatti/aktuel/g20-zirvesinde-yapay-zeka-dunya-liderleri-ne-soyledi/1820876",
+  "category": "ai-governance",
+  "source": "gnews-kesif-tr",
+  "site": "Anadolu Ajansı",
+  "published": "2026-12-15",
+  "ozet_ham": "G20 Zirvesi'nde yapay zeka: Dünya liderleri ne söyledi? Anadolu Ajansı",
+  "first_seen": "2026-12-17",
+  "yanki_siteler": [
+   "Anadolu Ajansı"
+  ],
+  "yanki": 1,
+  "relevance": 6,
+  "neden": "G20 YZ konuşmaları; E100 bağlamında izlenebilir ama başlık fark gösterir",
+  "ozne": "uluslararasi-kurulus",
+  "ulke": "INT",
+  "bolum": "yz",
+  "buyuk_gelisme": false,
+  "gn_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQb0NsLWtBSERmYmMyOFVtN3Q1Z3hSa2x2VUROUjNmQmtvd1gxWGRlM2tUM29sVndfX3gxY3Fkd1U3QVNiUThpSE1ERVA4c0ZzSEQ4dWpvYlJkUlFtbFJxWDRlTlJ1OUc3YXVVSWRSaUYxemxaX1lKYXI5OXd2TDVadzRjTjlYMDlNa2V1SE1hNEdJT2E3YTJxOC1laERoT2VHUnlVY1pR?oc=5"
+ },
+ {
+  "id": "6e57c28848476c66",
+  "title": "Güney Kore, Gündelik Kullanıma Yönelik Ücretsiz Ülke Çapında Yapay Zekâ Hizmetlerini Tanıttı - Unite.AI",
+  "url": "https://www.unite.ai/tr/south-korea-unveils-free-nationwide-ai-services-for-everyday-use/",
+  "category": "ai-governance",
+  "source": "gnews-kesif-tr",
+  "site": "Unite.AI",
+  "published": "2026-12-14",
+  "ozet_ham": "Güney Kore, Gündelik Kullanıma Yönelik Ücretsiz Ülke Çapında Yapay Zekâ Hizmetlerini Tanıttı Unite.AI",
+  "first_seen": "2026-12-17",
+  "yanki_siteler": [
+   "Unite.AI"
+  ],
+  "yanki": 1,
+  "relevance": 6,
+  "ozne": "kamu",
+  "ulke": "KR",
+  "bolum": "yz",
+  "buyuk_gelisme": false,
+  "gn_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRGhpeWRfSjZabTQyVmZDelVRa1ZVbEtfakhtVy1OSmZkN1RTdDJTWkE1aHoxZFdXMmtXUE5YT2dzRWJaN2hZYkJmYkZBS29Kamx0TnFydXBDWmNQMnhBbEF2amRqOE44dl9DMkhjN2pnNUxzM21FbVlLZnh2Tk52MjhUOThHbG1aYTN2Q1oyU0otRm8?oc=5"
+ },
+ {
+  "id": "ebc36358671293c2",
+  "title": "Yapay zeka borçlanması küresel tahvil piyasasında dengeleri değiştiriyor - Ekonomim",
+  "url": "https://www.ekonomim.com/finans/haberler/yapay-zeka-borclanmasi-kuresel-tahvil-piyasasinda-dengeleri-degistiriyor-haberi-936853",
+  "category": "merkez-bankaciligi",
+  "source": "gnews-kesif-tr",
+  "site": "Ekonomim",
+  "published": "2026-12-11",
+  "ozet_ham": "Yapay zeka borçlanması küresel tahvil piyasasında dengeleri değiştiriyor Ekonomim",
+  "first_seen": "2026-12-17",
+  "yanki_siteler": [
+   "Ekonomim"
+  ],
+  "yanki": 1,
+  "relevance": 6,
+  "ozne": "diger",
+  "ulke": null,
+  "bolum": "yz",
+  "buyuk_gelisme": false,
+  "gn_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPM2dEZVpkZFltSlJpWC1lbkR0cGJXc2RhRWlEOENNOXF3bmpMaVJheHpBcTNkZ3k4VzYycDMzZzZOS1RkUjlJZmtESGlCTVhkVDZvakJERnNaTlQwRFNhcHhvdVNZSlhMZ2Z1Zk0xdUFyN3JMVjZQUWlpUmUtOTVJbXRPWWk0YjY5NEVSUklQLWFFR21vUVhzeFZUM0pGQm0wTUZ6OTBydWlkU25YRU1CWHBqdnZkOTRGMzJnVWVtaktqOW9rOHc?oc=5"
+ },
+ {
+  "id": "45002011dfe18d59",
+  "title": "Avrupa'da siber saldırı riskiyle nakit ve ikinci hesap tavsiyesi - etvturkiye.com",
+  "url": "https://etvturkiye.com/avrupada-siber-saldiri-riskiyle-nakit-ve-ikinci-hesap-tavsiyesi/12328",
+  "category": "siber-guvenlik",
+  "source": "gnews-kesif-tr",
+  "site": "etvturkiye.com",
+  "published": "2026-12-12",
+  "ozet_ham": "Avrupa'da siber saldırı riskiyle nakit ve ikinci hesap tavsiyesi etvturkiye.com",
+  "first_seen": "2026-12-17",
+  "yanki_siteler": [
+   "etvturkiye.com"
+  ],
+  "yanki": 1,
+  "relevance": 6,
+  "ozne": "diger",
+  "ulke": "EU",
+  "bolum": "bt",
+  "buyuk_gelisme": false,
+  "gn_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYlM0cTN4RkpuX0dzX3ZGemN6UVp4dzhpSEFJbldNWF9KSlJncDlJeWNyQ1ZlcHE5MFFvbnAxLV9Hbzg0cEUxaTZHQ2xjb0paWGZ1SzRjY28zSEM3N0tPaFVZSWdMcmZxNVA2eEZvWkxEdnctUmdCZEJsWTZWUXZDd01BNTZVcWg5WmZtUHFkemZtUUFwUFFN?oc=5"
+ },
+ {
+  "id": "c9c9dae784b62ec1",
+  "title": "Coinbase ve PayPal, kuantum güvenliği yol haritalarını yayımlamayı taahhüt eden kripto şirketleri arasında - CoinDesk",
+  "url": "https://www.coindesk.com/tr/business/2026/12/10/coinbase-paypal-among-crypto-firms-pledging-to-publish-quantum-security-roadmaps",
+  "category": "kuantum",
+  "source": "gnews-kesif-tr",
+  "site": "CoinDesk",
+  "published": "2026-12-10",
+  "ozet_ham": "Coinbase ve PayPal, kuantum güvenliği yol haritalarını yayımlamayı taahhüt eden kripto şirketleri arasında CoinDesk",
+  "first_seen": "2026-12-17",
+  "yanki_siteler": [
+   "CoinDesk"
+  ],
+  "yanki": 1,
+  "relevance": 6,
+  "neden": "PQC taahhüdü finansal kurumlar için önemli gelişme",
+  "ozne": "sirket",
+  "ulke": "US",
+  "bolum": "bt",
+  "buyuk_gelisme": false,
+  "gn_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYTVYU1pqbXlfbHROckt3NHFBZHNBaFJ6M3ktOU44Snh3V1JjamxERHV3WkZDb3JNNlFaSVo4YjluYkNSODhBQXduZFVqVi1HT2F6QTNYVHN0elRDbWdPT19iR3poaV9XZjJyWW9PODdMY0ZrZ0VYcklRUENSbHQxUlc0VDBSTmJRY01BWjQtVElQSGNhYm9GVzF2MTJoUHRhYmVLZ0ZBSmlQT3RBaWNQZUVIcnJXV1h1SDFSMmRMb3VENVJqbG53?oc=5"
+ },
+ {
+  "id": "bea2ab4b6b9aba06",
+  "title": "Yerli yapay zeka BİLGE’nin 'Çin' cevabı sosyal medyayı karıştırdı! İşin aslını uzmanı açıkladı - Türkiye Gazetesi",
+  "url": "https://www.turkiyegazetesi.com.tr/gundem/yerli-yapay-zeka-bilge-neden-ben-deep-seekim-dedi-uzmanlar-acikladi-1835361",
+  "category": "turkiye",
+  "source": "gnews-kesif-tr",
+  "site": "Türkiye Gazetesi",
+  "published": "2026-12-12",
+  "ozet_ham": "Yerli yapay zeka BİLGE’nin 'Çin' cevabı sosyal medyayı karıştırdı! İşin aslını uzmanı açıkladı Türkiye Gazetesi",
+  "first_seen": "2026-12-17",
+  "yanki_siteler": [
+   "Türkiye Gazetesi"
+  ],
+  "yanki": 1,
+  "relevance": 6,
+  "neden": "Yerli AI BİLGE sosyal medya; ürün haberi ancak TÜBİTAK öznesi.",
+  "ozne": "kamu",
+  "ulke": "TR",
+  "bolum": "yz",
+  "buyuk_gelisme": false,
+  "gn_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYWZwSlM0Y1BoWjcwMWlPcDVja0xUeTNVd0doY0dPeHNnbklSajg5QWtiem9rRTVRNlVuM18wbUM3ZEdmbEw4aDRlMnU1VzZ6Ymw5TzEtclhfVmo4cFl4M0x2RE9HMDJDdUlDRnNXUGl3bzlkWThzekdsdWxJSFVhLURHR3NqNUliVW14NUo5dTZGdjE2RmZtai1UTFFLSy1oSkM0RzY5N0d6VVlkM1pZR3BNanQ2Z2dK?oc=5"
+ },
+ {
+  "id": "25eaf6a6ba091182",
+  "title": "TÜBİTAK’ın Geliştirdiği Yerli Büyük Dil Modeli “Bilge” Erişime Açıldı - TÜBİTAK Bilim Genç",
+  "url": "https://bilimgenc.tubitak.gov.tr/makale/tubitakin-gelistirdigi-yerli-buyuk-dil-modeli-bilge-erisime-acildi",
+  "category": "turkiye",
+  "source": "gnews-kesif-tr",
+  "site": "TÜBİTAK Bilim Genç",
+  "published": "2026-12-11",
+  "ozet_ham": "TÜBİTAK’ın Geliştirdiği Yerli Büyük Dil Modeli “Bilge” Erişime Açıldı TÜBİTAK Bilim Genç",
+  "first_seen": "2026-12-17",
+  "yanki_siteler": [
+   "TÜBİTAK Bilim Genç",
+   "Technopat",
+   "A Haber",
+   "İşte Kocaeli",
+   "Haberton",
+   "Kastamonu Güncel",
+   "Webrazzi"
+  ],
+  "yanki": 7,
+  "relevance": 8,
+  "neden": "TÜBİTAK yerli büyük dil modeli Bilge açılış; Türkiye önsürü.",
+  "ozne": "kamu",
+  "ulke": "TR",
+  "bolum": "yz",
+  "buyuk_gelisme": false,
+  "gn_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWVlyeEJEOGE2OEt4dUw4MmpYOEtvOEpLTVlrQlY5UlVGVVBvNlMtQ05pN2hLUTBNOFplOFFkYXBYYU9hSkZBRnMtUmc3NW9aVXk4aHQxZGVxdXQ5QmFoMVNsanR0QWsxMWJoNF9kZmZaSUd3cm1xZ1Y0Y0hibUFGbTktMlZxQThWSkxkbDl3VmVhOUZjaUxGMV9LWnBRRHRYQTVDVlFWNmxkdw?oc=5"
+ },
+ {
+  "id": "19556b13e2e16df4",
+  "title": "Trump, Sivil Kurumlara Siber Güvenlikte SI Kullanma Talimatı Verdi - Unite.AI",
+  "url": "https://www.unite.ai/tr/trump-orders-civilian-agencies-to-use-si-for-cybersecurity/",
+  "category": "siber-guvenlik",
+  "source": "gnews-kesif-tr",
+  "site": "Unite.AI",
+  "published": "2026-12-12",
+  "ozet_ham": "Trump, Sivil Kurumlara Siber Güvenlikte SI Kullanma Talimatı Verdi Unite.AI",
+  "first_seen": "2026-12-17",
+  "yanki_siteler": [
+   "Unite.AI"
+  ],
+  "yanki": 1,
+  "relevance": 7,
+  "neden": "Trump'ın sivil kurumlarına siber güvenlikte AI kullanımı direktifi",
+  "ozne": "kamu",
+  "ulke": "US",
+  "bolum": "bt",
+  "buyuk_gelisme": false,
+  "gn_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQWVLeFhjc3F5cjRPQWZYc1Rpd05TSjFudHRBUHBFbHhjeERHb2RRSVVCQ3JEUzFHYTRVWE5mVktOdmpKbTFCWEZISVFMUGhMb3ItN1ZEWUpoNXR4T0sxUHRWaXdVLTNkY2lBVDNuVloxY2Nrd0hycTAzTmotSUgwSFV0LVJRWGZSaXYw?oc=5"
+ },
+ {
+  "id": "e3b6a5e6d596568a",
+  "title": "Trump'tan siber güvenlikte yapay zeka hamlesi: Kurumlara 90 gün süre! - CNBC-e",
+  "url": "https://www.cnbce.com/teknoloji/trumptan-siber-guvenlikte-yapay-zeka-hamlesi-kurumlara-90-gun-sure-h43879",
+  "category": "siber-guvenlik",
+  "source": "gnews-kesif-tr",
+  "site": "CNBC-e",
+  "published": "2026-12-12",
+  "ozet_ham": "Trump'tan siber güvenlikte yapay zeka hamlesi: Kurumlara 90 gün süre! CNBC-e",
+  "first_seen": "2026-12-17",
+  "yanki_siteler": [
+   "CNBC-e",
+   "Paratic Haber",
+   "Doviz.com"
+  ],
+  "yanki": 3,
+  "buyuk_gelisme": false,
+  "relevance": 7,
+  "neden": "Trump'ın kurumlarına 90 gün siber güvenlik AI hamlesi direktifi",
+  "ozne": "kamu",
+  "ulke": "US",
+  "bolum": "bt",
+  "gn_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORlhYSDdwTnVuMlN4NXVDNGJrUTU4clVleDIzc1BZUF82RDN3Z043RERCTUNkUXozaW1DUmMycDRfZG5Ub0FlSmVJVXdQcFhxMzR2NEh6XzcyVndYQWJCaHU2VlV2b3ZpaVhqVEJ4SmZsSVNMYzJLT215X2FGXy1mTk5iX0pnTUpNN1dBS1FnWWJsOEtFU1Itb3QtSTdhR3h0S19VZnB6Y2s?oc=5"
+ },
+ {
+  "id": "fe95f4ccb7d74102",
+  "title": "MİA'dan \"kriptografik egemenlik\" analizi ve yol haritası - TRT Haber",
+  "url": "https://www.trthaber.com/haber/gundem/miadan-kriptografik-egemenlik-analizi-ve-yol-haritasi-966493.html",
+  "category": "kuantum",
+  "source": "gnews-kesif-tr",
+  "site": "TRT Haber",
+  "published": "2026-12-14",
+  "ozet_ham": "MİA'dan \"kriptografik egemenlik\" analizi ve yol haritası TRT Haber",
+  "first_seen": "2026-12-17",
+  "yanki_siteler": [
+   "TRT Haber"
+  ],
+  "yanki": 1,
+  "relevance": 8,
+  "neden": "MİA'dan kriptografik egemenlik ve kuantum dirençli şifreleme yol haritası",
+  "ozne": "kamu",
+  "ulke": "TR",
+  "bolum": "bt",
+  "buyuk_gelisme": false,
+  "gn_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMnhmOUMzdEVkY3dfbmZCcHNwUVNVTUQ2azY5bi1xMGdQSFNueUR2a0FNTmUtNUotamtxNlFnRXc3TDRqaFE4RkM2c0lnRFJYVWRhaF92RU92SmVncHhJVDVvQzc2WnRUSWtoVmRfWXZyRE9CdzJidkFZdFJ4YzIzUV84WU5FRFJhS0paaU9CYlpkTnIydFVUazRjem1vMWpNOW1VSkt3?oc=5"
+ },
+ {
+  "id": "dcfd9aacecad3951",
+  "title": "Fed’s bank regulator says preventing AI cyberattacks is ‘top of our focus’ - NBC News",
+  "url": "https://www.nbcnews.com/business/economy/fed-bowman-preventing-ai-cyber-attacks-top-focus-rcna614908",
+  "category": "merkez-bankaciligi",
+  "source": "gnews-kesif-en",
+  "site": "NBC News",
+  "published": "2026-12-16",
+  "ozet_ham": "Fed’s bank regulator says preventing AI cyberattacks is ‘top of our focus’ NBC News",
+  "first_seen": "2026-12-17",
+  "yanki_siteler": [
+   "NBC News"
+  ],
+  "yanki": 1,
+  "relevance": 8,
+  "neden": "Federal Reserve regülatörü AI siber saldırılarını önceliklendiriyor",
+  "ozne": "duzenleyici",
+  "ulke": "US",
+  "bolum": "yz",
+  "buyuk_gelisme": false,
+  "gn_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcmJKTTZhV0JrWU5RRmdFbGM0Z20zV3pGWHNPT2JCVEg2RGhkUzc1S0hjSjdhSjVXU21QNlZzdWlDTVFMUW52dmhMY0oyLTlhekhBQkRWX3FkamFHZ1hqQjRQcFM1ak5SRU5ZVDl1TU9iVXpBZnJ4djF4Z28zN3BSeXZrcUdFbDlzQ25QbXljYUFaNjFHUy0zbmJyenUtbjNNZkE?oc=5"
+ },
+ {
+  "id": "a7c378bee106f9c7",
+  "title": "Central Banks Urge Citizens to Keep Cash Amid AI Cyber Threats - 조선일보",
+  "url": "https://www.chosun.com/english/industry-en/2026/12/16/5ARHFYVISRF2BMZ5BDLWD5AEIU/",
+  "category": "merkez-bankaciligi",
+  "source": "gnews-kesif-en",
+  "site": "조선일보",
+  "published": "2026-12-16",
+  "ozet_ham": "Central Banks Urge Citizens to Keep Cash Amid AI Cyber Threats 조선일보",
+  "first_seen": "2026-12-17",
+  "yanki_siteler": [
+   "조선일보"
+  ],
+  "yanki": 1,
+  "relevance": 8,
+  "neden": "Merkez bankaları AI siber tehditlerine karşı nakit tutulması uyarısı",
+  "ozne": "merkez-bankasi",
+  "ulke": null,
+  "bolum": "yz",
+  "buyuk_gelisme": false,
+  "gn_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdXNFaXhpZzA0NDM5dHA2YmxFclpaUEdGUnVodUxySWFYUXp0VXpYNmYwa2N2RVUwcE5vZ0VsOXhuUjhPb3ZWbkx1c0szZlBVNVRNVEU0eWpfc2lSRU9LbWlzb3NSXzB2RHlwemJkbTBHSlU0UTk3a3hYZDBaQWFuWG1ITmVweVda?oc=5"
+ },
+ {
+  "id": "25dea32299f43697",
+  "title": "Bank of England has no specific plans for an AI bubble pop - POLITICO.eu",
+  "url": "https://www.politico.eu/article/uk-bank-of-england-no-specific-plans-ai-bubble-pop/",
+  "category": "merkez-bankaciligi",
+  "source": "gnews-kesif-en",
+  "site": "POLITICO.eu",
+  "published": "2026-12-15",
+  "ozet_ham": "Bank of England has no specific plans for an AI bubble pop POLITICO.eu",
+  "first_seen": "2026-12-17",
+  "yanki_siteler": [
+   "POLITICO.eu"
+  ],
+  "yanki": 1,
+  "relevance": 6,
+  "ozne": "merkez-bankasi",
+  "ulke": "GB",
+  "bolum": "yz",
+  "buyuk_gelisme": false,
+  "gn_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeGZaLXFOV1RwWGZqcFRUQnppejBHNVlJeTEyQnBPWGdkeGlodTk4ZkFJMENtel91c3RyWElpZElldkVCTjF4dVd0bE4wQTl2OGpJbUJ0NmtEb3F2Ym83blpnLTJRbmVkMXBSVS1jYXd0S2JQQk8ycU5JWk1sOG54OG5vNmtwXzk4Mzg0?oc=5"
+ },
+ {
+  "id": "41fe52b4f212e4ae",
+  "title": "‘Flashing yellow light’: AI poses risk to financial system if not managed properly, warns Bank of Canada - Yahoo! Finance Canada",
+  "url": "https://ca.finance.yahoo.com/news/nobody-likes-lose-money-ai-203153976.html",
+  "category": "merkez-bankaciligi",
+  "source": "gnews-kesif-en",
+  "site": "Yahoo! Finance Canada",
+  "published": "2026-12-15",
+  "ozet_ham": "‘Flashing yellow light’: AI poses risk to financial system if not managed properly, warns Bank of Canada Yahoo! Finance Canada",
+  "first_seen": "2026-12-17",
+  "yanki_siteler": [
+   "Yahoo! Finance Canada"
+  ],
+  "yanki": 1,
+  "relevance": 8,
+  "ozne": "merkez-bankasi",
+  "ulke": "CA",
+  "bolum": "yz",
+  "buyuk_gelisme": false,
+  "gn_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPR2VtRWJMLUYtanRJRFhvTnFnUEUxYi1GWFJaU1ZHRTgxbko0YmJRaHFIdTUtaXM5NXlqaWJIX3ZXNFRqaWs2VzJPcUlsYmNHaWZZT2RHenBuLTlhaGNWLUhEOE85VW51Q1U5emYxX0lEYV9SSWNNNzd5YVlRbnFnVw?oc=5"
+ },
+ {
+  "id": "5e45d7096a334de2",
+  "title": "ECB Details AI’s Impact On Bank Competition, Balance Sheets, Operations - Quantum Zeitgeist",
+  "url": "https://quantumzeitgeist.com/balance-sheets-ecb-details-impact-bank/",
+  "category": "merkez-bankaciligi",
+  "source": "gnews-kesif-en",
+  "site": "Quantum Zeitgeist",
+  "published": "2026-12-15",
+  "ozet_ham": "ECB Details AI’s Impact On Bank Competition, Balance Sheets, Operations Quantum Zeitgeist",
+  "first_seen": "2026-12-17",
+  "yanki_siteler": [
+   "Quantum Zeitgeist"
+  ],
+  "yanki": 1,
+  "relevance": 8,
+  "neden": "ECB kurumsal yapay zeka etkisi analizi — merkez bankası öznesi",
+  "ozne": "uluslararasi-kurulus",
+  "ulke": "EU",
+  "bolum": "yz",
+  "buyuk_gelisme": false,
+  "gn_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4yRUNGYlVLSDNRdXFMUWpRemJ1MHVrUXNRMlhfM3J0N1pZWWZRZ2VUb3lYLVF0SkthSXdXSnRISzB4WUQ5Um5ObWFYd05UZktZVnFUcmV6MWwzVmx3Xzl6bXgxaFBTLTZoTklXa2dZbE1vVk5qY1pV?oc=5"
+ },
+ {
+  "id": "ddf243d6de3de39a",
+  "title": "What NSA’s announcement on post-quantum cryptography really means - SC Media",
+  "url": "https://www.scworld.com/perspective/what-nsas-annoucement-on-post-quantum-cryptography-really-means",
+  "category": "kuantum",
+  "source": "gnews-kesif-en",
+  "site": "SC Media",
+  "published": "2026-12-15",
+  "ozet_ham": "What NSA’s announcement on post-quantum cryptography really means SC Media",
+  "first_seen": "2026-12-17",
+  "yanki_siteler": [
+   "SC Media"
+  ],
+  "yanki": 1,
+  "relevance": 7,
+  "neden": "NSA PQC uyarısının finansal sistem bağlamı",
+  "ozne": "duzenleyici",
+  "ulke": "US",
+  "bolum": "bt",
+  "buyuk_gelisme": false,
+  "gn_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcmVKekhhTXl3cHI5TXgtUVN0RGRaQ19DMkd5dFRtSHg3N2tKNktPeGU3VGFhU1VKZFZGRzhIRFhzcndUNGVPdzNhTFBnWDVucGthMHlRd3ZIbXBOb01CNTctUy01a0s0Y2J0TktqLXFIX3A0dDI0bGZoS1hadkx0aWRNSHlpQUkzcU5OZjVGUUh5a2t5SFBfbEp4SXVXZ0Uw?oc=5"
+ },
+ {
+  "id": "97750338503951bb",
+  "title": "Building collective resilience: A policy agenda for the post-quantum transition - The Mozilla Blog",
+  "url": "https://blog.mozilla.org/en/mozilla/internet-policy/post-quantum-transition-policy-agenda/",
+  "category": "kuantum",
+  "source": "gnews-kesif-en",
+  "site": "The Mozilla Blog",
+  "published": "2026-12-16",
+  "ozet_ham": "Building collective resilience: A policy agenda for the post-quantum transition The Mozilla Blog",
+  "first_seen": "2026-12-17",
+  "yanki_siteler": [
+   "The Mozilla Blog"
+  ],
+  "yanki": 1,
+  "relevance": 6,
+  "ozne": "diger",
+  "ulke": "INT",
+  "bolum": "bt",
+  "buyuk_gelisme": false,
+  "gn_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZFEyNURnazBKRUVRZm5WQkFFNDgzZm9RR3Q4SFpna0taYkxxUW5LYm5EeGZDdjJoV0xJQ2F4VmNGa2gtd083Q2NTcS1QcnV2TFZYTXEwZ1FFSlB5VmYxcEthOVBZbHZleU95LU5zbkV0YTRPeWRwZklJUlpqRlB6eEo0bnRvSUJycmRaazcwVndtQmpt?oc=5"
+ },
+ {
+  "id": "134013d26939eafd",
+  "title": "EU Faces Quantum Cryptography Wake-Up Call After US AI Disclosures - Tech Policy Press",
+  "url": "https://www.techpolicy.press/eu-faces-quantum-cryptography-wakeup-call-after-us-ai-disclosures/",
+  "category": "kuantum",
+  "source": "gnews-kesif-en",
+  "site": "Tech Policy Press",
+  "published": "2026-12-16",
+  "ozet_ham": "EU Faces Quantum Cryptography Wake-Up Call After US AI Disclosures Tech Policy Press",
+  "first_seen": "2026-12-17",
+  "yanki_siteler": [
+   "Tech Policy Press",
+   "techpolicypress"
+  ],
+  "yanki": 2,
+  "relevance": 8,
+  "neden": "AB'nin kuantum kriptografi acil geçiş takvimi — düzenleyici politika",
+  "ozne": "duzenleyici",
+  "ulke": "EU",
+  "bolum": "bt",
+  "buyuk_gelisme": false,
+  "gn_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVnFhR0tINkh6X29MNFJUazRYdTRENDd2anRhcVBXdVRxQkZaQlJxVFF2SmRrV24zUXpaV0tya2g4alpCdms2eFV5a1RKdHdFY2d3UDUxRG1yYTVrZDBza1R3S1prUHdBV0V1WnMteUxBZlJNRlVmWVFFYWNDaUpSZENLdWx3YnI4bkZOY0dzQS13OEg1eXJ6dHVnWQ?oc=5"
+ },
+ {
+  "id": "e27802a6ad366956",
+  "title": "Trump, Xi and Europeans differ over global AI rules - Reuters",
+  "url": "https://www.reuters.com/world/us/trump-tells-world-leaders-us-rejects-over-regulation-of-ai-2026-12-15/",
+  "category": "ai-governance",
+  "source": "gnews-kesif-en",
+  "site": "Reuters",
+  "published": "2026-12-15",
+  "ozet_ham": "Trump, Xi and Europeans differ over global AI rules Reuters",
+  "first_seen": "2026-12-17",
+  "yanki_siteler": [
+   "Reuters",
+   "WKZO",
+   "The Guardian"
+  ],
+  "yanki": 3,
+  "relevance": 6,
+  "ozne": "diger",
+  "ulke": "INT",
+  "bolum": "yz",
+  "buyuk_gelisme": false,
+  "gn_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPb081NWRjeV9RZzBUT0tiRU12Q0hoc1V6Zm5Qd3NXOEdPdkhoQkRwUERncXdQUEptQTFiTWdsdDlSQ19zRVMxOV9hLTJLdHpPb3ROREpZZkNfMEZSaXlJdnB6bGVfa01rUWRmdVozdjVhNmdUc25ST3d1MUYyUV9aNElHdG0xSUVXTUU2Uk8xUURkS2V6UzV1QU8yUnVtdjAyRXMwNjNn?oc=5"
+ },
+ {
+  "id": "05aa9557a239c519",
+  "title": "Woori Bank hit by suspected AI-powered cyberattack, over 14,000 data records exposed - The Korea Herald",
+  "url": "https://www.koreaherald.com/article/10972833",
+  "category": "siber-guvenlik",
+  "source": "gnews-kesif-en",
+  "site": "The Korea Herald",
+  "published": "2026-12-17",
+  "ozet_ham": "Woori Bank hit by suspected AI-powered cyberattack, over 14,000 data records exposed The Korea Herald",
+  "first_seen": "2026-12-17",
+  "yanki_siteler": [
+   "The Korea Herald"
+  ],
+  "yanki": 1,
+  "relevance": 8,
+  "neden": "AI-destekli siber saldırı, finans kurumu, veri ihlali.",
+  "ozne": "sirket",
+  "ulke": "KR",
+  "bolum": "bt",
+  "buyuk_gelisme": false,
+  "gn_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBmVy1pTGprSXRKd3oyd3BsRlNEQnQ4eTN1bnhwMEUwclkxNmpCR0E2UWdpeWhGek4xRFFGbFhuUENHVm5UZU8yWm9fQ1hSbkJhWVFzbENmQQ?oc=5"
+ },
+ {
+  "id": "6e179e3527279512",
+  "title": "Cyberattack at Linxo, a Crédit Agricole subsidiary: bank data stolen - FrenchBreaches",
+  "url": "https://frenchbreaches.com/en/blog/linxo-credit-agricole-cyberattack-bank-data-leak",
+  "category": "siber-guvenlik",
+  "source": "gnews-kesif-en",
+  "site": "FrenchBreaches",
+  "published": "2026-12-16",
+  "ozet_ham": "Cyberattack at Linxo, a Crédit Agricole subsidiary: bank data stolen FrenchBreaches",
+  "first_seen": "2026-12-17",
+  "yanki_siteler": [
+   "FrenchBreaches"
+  ],
+  "yanki": 1,
+  "relevance": 7,
+  "ozne": "sirket",
+  "ulke": "FR",
+  "bolum": "bt",
+  "buyuk_gelisme": false,
+  "gn_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNM2kxTlYwSGd2cXIxSjlrME5CdE00Nm5lX1FBT200M2h5bmVCNXlTejJXX0hnUzJZVVJJZXZQVERVM3JFVHJFUDhkQU8tOUdDUGVPYkZvZEVUc3dLUDRzLUhFSzdwQWJHdENvQnprM2w2ODd6ZEJVS1owek5yWXNDOGN6Uzg3MXZBSTdr?oc=5"
+ },
+ {
+  "id": "2c7d6501120c7348",
+  "title": "Burnham warns AI cyberattacks could disrupt access to bank accounts - FStech",
+  "url": "https://www.fstech.co.uk/fst/Burnham_Warns_AI_Cyberattacks_Could_Disrupt_Access_To_Bank_Accounts.php",
+  "category": "siber-guvenlik",
+  "source": "gnews-kesif-en",
+  "site": "FStech",
+  "published": "2026-12-16",
+  "ozet_ham": "Burnham warns AI cyberattacks could disrupt access to bank accounts FStech",
+  "first_seen": "2026-12-17",
+  "yanki_siteler": [
+   "FStech"
+  ],
+  "yanki": 1,
+  "relevance": 8,
+  "neden": "UK yönetici, AI siber saldırı uyarısı, finans sistemine dokunuş.",
+  "ozne": "kamu",
+  "ulke": "GB",
+  "bolum": "bt",
+  "buyuk_gelisme": false,
+  "gn_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZ2xvbThSWmVmc0NPX0p1N2VObnJfamNiaXk3NFJNVTNqYkY4YVd3SlI2ZVQxdEFoSHRJQUI3b0JFSzFSNmtla29YdXQ5Q0J4YV9pN1VpNE9TNEVKUi1SYVJ6UFZncTViYTd4eGYydkM2b0Q3aUNORkNGNEVibGl0aUt2eS1wbndiYTNqVHpWUzBuWXJFRW9DbGp0eDRxUTF0S3c?oc=5"
+ },
+ {
+  "id": "ba9a8f3332b50cda",
+  "title": "UK Prime Minister warns AI-enabled cyberattacks could disrupt banking services - Intelligent CISO",
+  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZ0F1UnBwY2pKbXhXNk52dHVKcU1UbEJyaEl6TkwxUnhsNEhEVGxSSllBVUpNRDlNS1hhYmgwbmo3ak1hRjFxUmhYMGdUSlNzSWdxVnpDXzQxQURTSWNfY3JUeG1lNUpMZlk3MVVPUk50V1ZvTXE2VEVBNy1yc25nZ3BKZkYwaldzSWQxWDZkNnI3T3I0Z2kweEdrMEJIbWFsVFBKak1MUzhCRzdFYzJNdG5SVC15ejZhaHh3UU40Zw?oc=5",
+  "category": "siber-guvenlik",
+  "source": "gnews-kesif-en",
+  "site": "Intelligent CISO",
+  "published": "2026-12-16",
+  "ozet_ham": "UK Prime Minister warns AI-enabled cyberattacks could disrupt banking services Intelligent CISO",
+  "first_seen": "2026-12-17",
+  "yanki_siteler": [
+   "Intelligent CISO"
+  ],
+  "yanki": 1,
+  "relevance": 8,
+  "ozne": "kamu",
+  "ulke": "GB",
+  "bolum": "bt",
+  "buyuk_gelisme": false
+ },
+ {
+  "id": "e4043eb70ebd3a4e",
+  "title": "AJ Bell latest UK financial platform hit by suspected cyberattack - Insurance Business",
+  "url": "https://www.insurancebusinessmag.com/uk/news/cyber/aj-bell-latest-uk-financial-platform-hit-by-suspected-cyberattack-601115.aspx",
+  "category": "siber-guvenlik",
+  "source": "gnews-kesif-en",
+  "site": "Insurance Business",
+  "published": "2026-12-15",
+  "ozet_ham": "AJ Bell latest UK financial platform hit by suspected cyberattack Insurance Business",
+  "first_seen": "2026-12-17",
+  "yanki_siteler": [
+   "Insurance Business"
+  ],
+  "yanki": 1,
+  "relevance": 6,
+  "ozne": "sirket",
+  "ulke": "GB",
+  "bolum": "bt",
+  "buyuk_gelisme": false,
+  "gn_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVTJrN3poTVg4dDBON1NidHMwSVJLOVF6YVg5RzlzbnluckhUMXhaYnU1eThoMDhWZk43RkYzcnFwZVlPMkNib2lzaHdTS2JBaGFyd0RGakQ1U214UE54T1JtMFZzU1JrQTZYY2tXZ1VaN1lscXRHNVkyakN1WjJpSWNwLWRLTTlJdUxsX3l6TjhBZUkteEhFbl9hSVlpbDVNa0ZiLWN2UWhNV1puVkNFX3phSlpUNm9GQ1NKREtVQ2Q3aGotMlQ4?oc=5"
+ },
+ {
+  "id": "5fdd13def4ac2ca3",
+  "title": "PA warns cyberattack on one provider could affect multiple financial institutions - Moonstone Information Refinery",
+  "url": "https://www.moonstone.co.za/pa-warns-cyberattack-on-one-provider-could-affect-multiple-financial-institutions/",
+  "category": "siber-guvenlik",
+  "source": "gnews-kesif-en",
+  "site": "Moonstone Information Refinery",
+  "published": "2026-12-17",
+  "ozet_ham": "PA warns cyberattack on one provider could affect multiple financial institutions Moonstone Information Refinery",
+  "first_seen": "2026-12-17",
+  "yanki_siteler": [
+   "Moonstone Information Refinery"
+  ],
+  "yanki": 1,
+  "relevance": 7,
+  "ozne": "duzenleyici",
+  "ulke": "GB",
+  "bolum": "bt",
+  "buyuk_gelisme": false,
+  "gn_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQmxkNHVlZlB3X2V2U19OMXdfYVd4RkZoU28tZ3hXS1IxTmFwTDlrNWZBdThqVHNVTEl4U0FQT28wYmhSOTJHQWo4Rm5HR0RkcE1oeVhVbDUyZ0RBOElLcmJJOXNOT3NZQ1dlbFJXa2tZTUdyaFlZZVJPNGdackh5LU9hbnA5bHM1T1puZTF5OWFTaV9rWTlnNW9VTGlJeW1odlE1VHM1YnBJWTd4azc0?oc=5"
+ },
+ {
+  "id": "191e72ed1b473e3f",
+  "title": "The Bank of Spain calls for six measures for banks to protect customers affected by the cyberattack on Redsys. - Demócrata",
+  "url": "https://www.democrata.es/en/economy/the-bank-of-spain-calls-for-six-measures-for-banks-to-protect-customers-affected-by-the-cyberattack-on-redsys/",
+  "category": "is-surekliligi",
+  "source": "gnews-kesif-en",
+  "site": "Demócrata",
+  "published": "2026-12-16",
+  "ozet_ham": "The Bank of Spain calls for six measures for banks to protect customers affected by the cyberattack on Redsys. Demócrata",
+  "first_seen": "2026-12-17",
+  "yanki_siteler": [
+   "Demócrata"
+  ],
+  "yanki": 1,
+  "relevance": 7,
+  "neden": "Bank of Spain Redsys siber saldırısı; düzenleyici uyarı",
+  "ozne": "merkez-bankasi",
+  "ulke": "ES",
+  "bolum": "bt",
+  "buyuk_gelisme": false,
+  "gn_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPcWxPTnBMdGkzVUx6bC1ZOTM4UEdsQVVpV1g4bXdsVENuRTRNZEJrdXdhLVZlcHliYmN3N2VHdjBjXzVlcGNiSnRIaTdQR2pCZ2wxR0tqM21EVHp2dExJU25BbU1IUnlhSFVnR3pYd244VUhiYndUdnFfNHdsSFNaNlZvUHZqZlZhU3V6RWVZSlQwZGZISEZVZkxGeC16WkxXQWltTDVaNEZOX3pWa01iRVpLS2hvQmRzUDNiazFMamdFb2xYS2djdS1Vb1cyTl9ia0ZPRXM3MzY1UkQzc1NN0gHkAUFVX3lxTE5YcDJnSmpHcFZrRHp3SXdkUFptdDJjYzN0MkRZUWpDYjMyMmI0SUVub3hMUERGMk5rYnFMNmVYbTdqOHJVcDZJZnRVeFhhMFRsQ3FZZHhCakxPN2lpRTV2X0VLVmFGRFBBU2ROVFkyRUN4MkM3VzRYVnhtUWFEQWNrNFAwMW0wcmlEcXRiRGhkY2tpZi1TUVo0blJRTHJpaDJmdy1kTFVBdTB3ZjdFSGNrSUdRSVBxS2xVbTBuYXRrNE9YMEkzYzFyM05GdnpzNFAtSDRMcDZlOGlWTVpXUndyQ3lyNQ?oc=5"
+ },
+ {
+  "id": "5316dad362a73779",
+  "title": "Bank of Canada’s Macklem warns of financial stability risks posed by AI - The Globe and Mail",
+  "url": "https://www.theglobeandmail.com/business/article-tiff-macklem-ai-risks-financial-services-cybersecurity-bank-of-canada/",
+  "category": "merkez-bankaciligi",
+  "source": "gnews-kesif-en",
+  "site": "The Globe and Mail",
+  "published": "2026-12-15",
+  "ozet_ham": "Bank of Canada’s Macklem warns of financial stability risks posed by AI The Globe and Mail",
+  "first_seen": "2026-12-17",
+  "yanki_siteler": [
+   "The Globe and Mail",
+   "BigGo Finance",
+   "Culture Alberta"
+  ],
+  "yanki": 3,
+  "relevance": 9,
+  "neden": "Merkez bankası başkanı yapay zeka finansal stabilite uyarısı.",
+  "ozne": "merkez-bankasi",
+  "ulke": "CA",
+  "bolum": "yz",
+  "buyuk_gelisme": false,
+  "gn_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbHVMN0VYdDQxNk83Q0FJcUpKSjUtcWstUU53cTd2N2Y3ZzBYVWp5WkdSTURoRGxTMmVWYUVEMGsydS1CMUdRdVh6d3l6c011MTZscDNpQmVraHF3VXVfbzAtbU1BYjFiQUh5OUpnSERDdHJ1ZC1xOWdid0J5Uk1qUGVNZWRQcWRSNllKa2RwbjhIQkZRVy1vV2tTWS0zMmFtdHNGakwyTEIxd19yMWtremZuc082dXFjeERZ?oc=5"
+ },
+ {
+  "id": "41f7da63968a0816",
+  "title": "Fed's Bowman says circular AI data center financing may threaten financial stability - Startup Fortune",
+  "url": "https://startupfortune.com/feds-bowman-says-circular-ai-data-center-financing-may-threaten-financial-stability/",
+  "category": "merkez-bankaciligi",
+  "source": "gnews-kesif-en",
+  "site": "Startup Fortune",
+  "published": "2026-12-16",
+  "ozet_ham": "Fed's Bowman says circular AI data center financing may threaten financial stability Startup Fortune",
+  "first_seen": "2026-12-17",
+  "yanki_siteler": [
+   "Startup Fortune"
+  ],
+  "yanki": 1,
+  "relevance": 8,
+  "neden": "Fed üst düzey yönetici AI veri merkezi finansman riskine karşı uyarı yapıyor.",
+  "ozne": "merkez-bankasi",
+  "ulke": "US",
+  "bolum": "yz",
+  "buyuk_gelisme": false,
+  "gn_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQmJSc3ZkU1liNzF4YzV3NmNnYmg3QW1OOXFLQlRyQTZPdFdUaFBlc1d0Rmp6WjFqS1RucV92aVlqa25yYkdfa2RQTThXVDlONlZ4TllybHVwam4zTXN0bEYxbDFTNXhsTkZRQ1hsRzJMU1hydWpyWXhkdjI1YzhnWjB6ck9JWDhUN3IzSTVXUTFxZXFIQmxOeEZZV3dacFJNRFJoUnl1T2VrZVFURDBQZA?oc=5"
+ },
+ {
+  "id": "91b15153a30dc4c8",
+  "title": "Fed's Bowman won't commit to 2027 rate cuts, warns of AI data-center financing risks - CEO Economy",
+  "url": "https://ceoeconomy.com/article/feds-bowman-won-t-commit-to-2027-rate-cuts-warns-of-ai-data-center-fin",
+  "category": "merkez-bankaciligi",
+  "source": "gnews-kesif-en",
+  "site": "CEO Economy",
+  "published": "2026-12-16",
+  "ozet_ham": "Fed's Bowman won't commit to 2027 rate cuts, warns of AI data-center financing risks CEO Economy",
+  "first_seen": "2026-12-17",
+  "yanki_siteler": [
+   "CEO Economy"
+  ],
+  "yanki": 1,
+  "relevance": 8,
+  "neden": "Fed üst düzey yönetici AI veri merkezi finansman riskine karşı uyarı yapıyor.",
+  "ozne": "merkez-bankasi",
+  "ulke": "US",
+  "bolum": "yz",
+  "buyuk_gelisme": false,
+  "gn_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdzlXYmoxbGo4dG41NmJRUEtvME1EeC1CaUttR0xrYzJsZXFNbVZLMXFzdXh5Qzd4dEhmZmtmakF1LUw4aHdnMDZaSzFXY0V2LS1NZVc5d1lsME5MNEtvRjc4alRndk9SNjVfZnlMZERVcDFKZUkwR2FOVDRLYVhyUDFXS1o5eWd6ejhINzdGZlloWTBrR0VIZnlOMjBZWms5MnlF?oc=5"
+ },
+ {
+  "id": "674ae67ad2bea19c",
+  "title": "Fed Vice Chair Warns AI Data Center Debt Could Trigger Stock Selloff, Credit Crunch - BigGo Finance",
+  "url": "https://finance.biggo.com/news/b886a3d3-9d1d-4757-bce2-98ae2475d5d8",
+  "category": "merkez-bankaciligi",
+  "source": "gnews-kesif-en",
+  "site": "BigGo Finance",
+  "published": "2026-12-17",
+  "ozet_ham": "Fed Vice Chair Warns AI Data Center Debt Could Trigger Stock Selloff, Credit Crunch BigGo Finance",
+  "first_seen": "2026-12-17",
+  "yanki_siteler": [
+   "BigGo Finance"
+  ],
+  "yanki": 1,
+  "relevance": 8,
+  "neden": "Fed üst düzey yönetici AI veri merkezi finansman riskine karşı uyarı yapıyor.",
+  "ozne": "merkez-bankasi",
+  "ulke": "US",
+  "bolum": "yz",
+  "buyuk_gelisme": false,
+  "gn_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1uSXFfSzZKTExjN2JxdFRJTHRMYUZPeXhaLWpuS3BEOTZ6dHRIcGpncFdPckJUclJKOGQ1MWs1dEljUkQzZTNqdjVmNENSREp3Q0N4QVktLTlRbTB5V2lUWlFWb3lXTW44TVRoUDBZUmJVQ3NpNnc?oc=5"
+ },
+ {
+  "id": "b51cc53bd75d40bd",
+  "title": "UK PM Andy Burnham Sounds Alarm on AI-Assisted Cyberattacks - BankInfoSecurity",
+  "url": "https://www.bankinfosecurity.com/uk-pm-andy-burnham-sounds-alarm-on-ai-assisted-cyberattacks-a-33729",
+  "category": "siber-guvenlik",
+  "source": "gnews-kesif-en",
+  "site": "BankInfoSecurity",
+  "published": "2026-12-16",
+  "ozet_ham": "UK PM Andy Burnham Sounds Alarm on AI-Assisted Cyberattacks BankInfoSecurity",
+  "first_seen": "2026-12-17",
+  "yanki_siteler": [
+   "BankInfoSecurity"
+  ],
+  "yanki": 1,
+  "relevance": 8,
+  "neden": "Hükümet başkanı AI destekli siber saldırıların finansal sistemi tehdit ettiğini uyarıyor.",
+  "ozne": "kamu",
+  "ulke": "GB",
+  "bolum": "bt",
+  "buyuk_gelisme": false,
+  "gn_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVklQSnM0Y2JTU2ZsUkhwV1NqejhHTldjUUZZUlo1aEFuY25RVkNmV3NlTm9uMFZaT2NGV1RnczY4NWJNakRmUG9nMnBWTHJBT2paMzBPUjg0d09vZkNjWGdvNDJ1MThRcjh1eTNNYzdMZkUwQ0dzcUZSeWpWWVhoaHNvNGV5QUlNdi1LNUFiTkxsQV9IaHVWVzEzazNNMDN2b2c?oc=5"
+ },
+ {
+  "id": "3734a5657284b2e7",
+  "title": "The Drumbeat of Banking Cyberattack Warnings Is Getting Louder - Business Insider",
+  "url": "https://www.businessinsider.com/banks-cybersecurity-ai-warnings-2026-12",
+  "category": "siber-guvenlik",
+  "source": "gnews-kesif-en",
+  "site": "Business Insider",
+  "published": "2026-12-16",
+  "ozet_ham": "The Drumbeat of Banking Cyberattack Warnings Is Getting Louder Business Insider",
+  "first_seen": "2026-12-17",
+  "yanki_siteler": [
+   "Business Insider"
+  ],
+  "yanki": 1,
+  "relevance": 7,
+  "neden": "Finansal sistem siber saldırı uyarılarının yoğunlaşması, düzenleme ilgisi.",
+  "ozne": "diger",
+  "ulke": "US",
+  "bolum": "bt",
+  "buyuk_gelisme": false,
+  "gn_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9ieWd5MGZyWnhQelFhMWNUUmJwVWZfMDQtR3h1bzhCQXIyR25GOFNBWGRQUlJPLVVYYm52SXJ5V3M2WG8wQW51cktNQmFkT1NwdV83V1BIdHlPM1c2a0U0aE1ydUVJZ09YOUtRYWhCdmN3aG5TTVBOM2UwVQ?oc=5"
+ },
+ {
+  "id": "6264ee9323936b62",
+  "title": "UK PM Warns AI-Assisted Cyberattack Could Disrupt Bank Cash Withdrawals - AAstocks",
+  "url": "https://www.aastocks.com/en/mobile/news.aspx?newsid=NOW.1559927&newstype=71&newssource=AAFN",
+  "category": "siber-guvenlik",
+  "source": "gnews-kesif-en",
+  "site": "AAstocks",
+  "published": "2026-12-16",
+  "ozet_ham": "UK PM Warns AI-Assisted Cyberattack Could Disrupt Bank Cash Withdrawals AAstocks",
+  "first_seen": "2026-12-17",
+  "yanki_siteler": [
+   "AAstocks"
+  ],
+  "yanki": 1,
+  "relevance": 8,
+  "neden": "Hükümet başkanı AI destekli siber saldırıların finansal sistemi tehdit ettiğini uyarıyor.",
+  "ozne": "kamu",
+  "ulke": "GB",
+  "bolum": "bt",
+  "buyuk_gelisme": false,
+  "gn_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeU93a2lrb09QZDRzODNvWFhWbXRyMWwwZWdWRDVYTklYb0VhdXlxdXBXbVdvZkl6S0tnbEF1YlJ4QzdFaEZEZExQVEo2Ni1QS1U3elJJY2stNWlDTEE5NDh3UGpqWVlHdmZqbU9lUWxTcThxTFR3Tm4wdElGcndURlpjV1BQdUMwMUE5QndCZEZFUmxUY3c?oc=5"
+ },
+ {
+  "id": "64fea2bd831f26cd",
+  "title": "CERT-In BFSI Cyber Drill Tests 400+ Firms on AI, Quantum Risks - Elets BFSI",
+  "url": "https://bfsi.eletsonline.com/cert-in-bfsi-cyber-drill/",
+  "category": "kuantum",
+  "source": "gnews-kesif-en",
+  "site": "Elets BFSI",
+  "published": "2026-12-16",
+  "ozet_ham": "CERT-In BFSI Cyber Drill Tests 400+ Firms on AI, Quantum Risks Elets BFSI",
+  "first_seen": "2026-12-17",
+  "yanki_siteler": [
+   "Elets BFSI"
+  ],
+  "yanki": 1,
+  "relevance": 8,
+  "neden": "Hindistan finansal sektörü AI ve kuantum riskleri simülasyon tatbikatı.",
+  "ozne": "kamu",
+  "ulke": "IN",
+  "bolum": "bt",
+  "buyuk_gelisme": false,
+  "gn_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9qTTRrdUhEQVc3TmlQYkpzMkZLNDktNVZsWXMxMEY2SUhjM0g3Z1ZmSVRWc2ltZFJSeWdCS3BKVTluc1hVSnVRLVR2NDcwY3VQMHBNZlZBUzViaW5vcW1MNUk0OW4?oc=5"
+ },
+ {
+  "id": "52d2c4d07fa2950b",
+  "title": "A quantum-safe road map for Jamaica — Part 2 - Jamaica Observer",
+  "url": "https://www.jamaicaobserver.com/2026/12/13/quantum-safe-road-map-jamaica-part-2/",
+  "category": "kuantum",
+  "source": "gnews-kesif-en",
+  "site": "Jamaica Observer",
+  "published": "2026-12-13",
+  "ozet_ham": "A quantum-safe road map for Jamaica — Part 2 Jamaica Observer",
+  "first_seen": "2026-12-17",
+  "yanki_siteler": [
+   "Jamaica Observer"
+  ],
+  "yanki": 1,
+  "relevance": 6,
+  "neden": "Jamaika kuantum güvenliği yol haritası, düşük merkez bankası ülke profili.",
+  "ozne": "kamu",
+  "ulke": "JM",
+  "bolum": "bt",
+  "buyuk_gelisme": false,
+  "gn_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQU0U2blA0SjVlc1VLcV93eXozSG5OWHJqRUtqMWJ2dTlkTVZjSDlHSHhRNzA4Rm9ZWTFidDdjaWVMVFItaVBOVWtZcE9nM193S0wtRzlaWW0xdm00YThDUkJhRF9JS29UUUtVQzhJS2lLVmtGcjFVZ1VJUEpNY3VGQk5ZMlNSUHc?oc=5"
+ },
+ {
+  "id": "8d7a80246ceb5cc0",
+  "title": "Canada urges households to prepare for cyberattacks and banking disruptions - Beinsure",
+  "url": "https://beinsure.com/news/canada-urges-households-prepare-for-cyberattacks-banking-disruptions/",
+  "category": "is-surekliligi",
+  "source": "gnews-kesif-en",
+  "site": "Beinsure",
+  "published": "2026-12-16",
+  "ozet_ham": "Canada urges households to prepare for cyberattacks and banking disruptions Beinsure",
+  "first_seen": "2026-12-17",
+  "yanki_siteler": [
+   "Beinsure"
+  ],
+  "yanki": 1,
+  "relevance": 7,
+  "neden": "Kanada'dan siber ve bankacılık kesintisi uyarısı",
+  "ozne": "kamu",
+  "ulke": "CA",
+  "bolum": "bt",
+  "buyuk_gelisme": false,
+  "gn_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdFg3eTdpcEdZbW1lWDFLdXJKRXU1dENLNWhiX1ZMaVhYb2lYZkpzamQ2Q2V1WVBSZ2RFYTVFXzE0VXJ5XzFSNDhhYi11VWR4bFc2WWtXbkx4c3dOTUhBXy1EQ1FpUlFQamZnNktJd2RMNWNwd1RSVjNaSDE5QUJxLXMxd0lmZEJrZF82eUtvYlF0b3hkaHZpNFBiTQ?oc=5"
+ },
+ {
+  "id": "f6d461f5a0feacf9",
+  "title": "Canada Issues Digital Blackout Guide as UK Warns Cyberattacks Could Leave People Unable to Withdraw Cash - www.techtimes.co.uk",
+  "url": "https://www.techtimes.co.uk/canada-emergency-cash-cyber-disruption-guidance-1811189",
+  "category": "is-surekliligi",
+  "source": "gnews-kesif-en",
+  "site": "www.techtimes.co.uk",
+  "published": "2026-12-17",
+  "ozet_ham": "Canada Issues Digital Blackout Guide as UK Warns Cyberattacks Could Leave People Unable to Withdraw Cash www.techtimes.co.uk",
+  "first_seen": "2026-12-17",
+  "yanki_siteler": [
+   "www.techtimes.co.uk"
+  ],
+  "yanki": 1,
+  "relevance": 7,
+  "neden": "İngiltere PM'den siber saldırı ve banka erişimi uyarısı",
+  "ozne": "kamu",
+  "ulke": "GB",
+  "bolum": "bt",
+  "buyuk_gelisme": false,
+  "gn_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcFQxajNpcDEyMnMxMVVVUjAtLWRQMTJ6cXpxemZFSjVhcTl3WUlvT3J6eHNpbkNxM3FBTWRTcVhwbGpqLWR6YVdyOUJ2dHpySHNYVGZaeFpYdERZeGtGQ2dLMzBLcE5uZHlfRkVMaTNIb2loMEYxaGRLY01aSko0VFJJQXB4SGZ3NWlj?oc=5"
+ },
+ {
+  "id": "2dedb19840cb83e9",
+  "title": "FSB: Nonbank leveraged trading strategies in sovereign bond markets: metrics for financial stability monitoring - CMS.law",
+  "url": "https://cms.law/en/fra/legal-updates/fsb-nonbank-leveraged-trading-strategies-in-sovereign-bond-markets-metrics-for-financial-stability-monitoring",
+  "category": "merkez-bankaciligi",
+  "source": "gnews-kesif-en",
+  "site": "CMS.law",
+  "published": "2026-12-15",
+  "ozet_ham": "FSB: Nonbank leveraged trading strategies in sovereign bond markets: metrics for financial stability monitoring CMS.law",
+  "first_seen": "2026-12-17",
+  "yanki_siteler": [
+   "CMS.law"
+  ],
+  "yanki": 1,
+  "relevance": 6,
+  "neden": "FSB finansal istikrar raporu, kredi piyasası risklerine odak",
+  "ozne": "uluslararasi-kurulus",
+  "ulke": "INT",
+  "bolum": "bt",
+  "buyuk_gelisme": false,
+  "gn_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPR1BIMWVXajR1ZnIwR1M5VHJQVzRzbE0ybDZ4ajZUcFNDTDlhQWxNdm9qNlNpaXJQekJDRTVqb0JqcUN2X0psV092Njh1eUcwbDljc05HRnBJdElrWTcwOVpSVGd4dlFTSkk4V3dBMS1SVFlITk1aeGVfS3VvaHpJc05RdUpMaENqWkV2dEp2TkJMQUtUZC1pTzZJYXNpYXhvalV3RV9UNS1yMVVRcDJuakVha21xc3E4NnV3V1pQMmx1YzRoblBKZTUtSUNYS19HR2tjdUxXeUpNVC0zQTFz?oc=5"
+ },
+ {
+  "id": "d28946fa4f5e7ba6",
+  "title": "FSB reports rise in nonbank financial intermediation to $298.1 trillion in 2025",
+  "url": "https://www.fsb.org/2026/12/fsb-reports-rise-in-nonbank-financial-intermediation-to-298-1-trillion-in-2025/",
+  "category": "merkez-bankaciligi",
+  "source": "fsb",
+  "site": null,
+  "published": "2026-12-15",
+  "ozet_ham": "Nonbank financial intermediation assets hit a record share of global financial assets in 2025.",
+  "first_seen": "2026-12-17",
+  "yanki_siteler": [
+   "fsb"
+  ],
+  "yanki": 1,
+  "relevance": 6,
+  "ozne": "uluslararasi-kurulus",
+  "ulke": "INT",
+  "bolum": "bt",
+  "buyuk_gelisme": false
+ },
+ {
+  "id": "332c0ae55db4e48d",
+  "title": "Akira ransomware group disrupted in sweeping global crackdown",
+  "url": "https://www.cybersecuritydive.com/news/akira-ransomware-disruption/877323/",
+  "category": "siber-guvenlik",
+  "source": "cybersecuritydive",
+  "site": null,
+  "published": "2026-12-14",
+  "ozet_ham": "Authorities seized hundreds of servers, more than $3 million in cryptocurrency and arrested a suspect in Romania.",
+  "first_seen": "2026-12-17",
+  "yanki_siteler": [
+   "cybersecuritydive"
+  ],
+  "yanki": 1,
+  "relevance": 7,
+  "neden": "Küresel ölçekte ransomware grubunun baskınlanması ve finansal sistem güvenliği.",
+  "ozne": "duzenleyici",
+  "ulke": "INT",
+  "bolum": "bt",
+  "buyuk_gelisme": false
+ },
+ {
+  "id": "8f061c4a5f1b12cd",
+  "title": "U.S. Bureau of Industry and Security Implements Worldwide Export Controls on Four Quantum and Semiconductor Technologies",
+  "url": "https://quantumcomputingreport.com/u-s-bureau-of-industry-and-security-implements-worldwide-export-controls-on-four-quantum-and-semiconductor-technologies/",
+  "category": "kuantum",
+  "source": "quantumcomputingreport",
+  "site": null,
+  "published": "2026-12-17",
+  "ozet_ham": "The U.S. Department of Commerce’s Bureau of Industry and Security (BIS) has published an interim final rule amending 15 CFR Parts 736, 740, 742, 772, and 774 to establish worldwide export, reexport, and in-country transf",
+  "first_seen": "2026-12-17",
+  "yanki_siteler": [
+   "quantumcomputingreport"
+  ],
+  "yanki": 1,
+  "relevance": 6,
+  "neden": "Kuantum: ulusal politika ve araştırma programı",
+  "ozne": "kamu",
+  "ulke": "GB",
+  "bolum": "bt",
+  "buyuk_gelisme": false
+ },
+ {
+  "id": "83976cbbf42202d4",
+  "title": "QuantumCT Enters $15 Million Purchase Agreement for D-Wave Dual-Rail Gate-Model Quantum Computer",
+  "url": "https://quantumcomputingreport.com/quantumct-enters-15-million-purchase-agreement-for-d-wave-dual-rail-gate-model-quantum-computer/",
+  "category": "kuantum",
+  "source": "quantumcomputingreport",
+  "site": null,
+  "published": "2026-12-17",
+  "ozet_ham": "QuantumCT, a Connecticut-based public-private partnership supported by the University of Connecticut, Yale University, and the Connecticut Department of Economic and Community Development, entered a $15 million purchase",
+  "first_seen": "2026-12-17",
+  "yanki_siteler": [
+   "quantumcomputingreport"
+  ],
+  "yanki": 1,
+  "relevance": 7,
+  "neden": "ABD ulusal güvenlik: kuantum teknoloji ihraç kontrolleri",
+  "ozne": "duzenleyici",
+  "ulke": "US",
+  "bolum": "bt",
+  "buyuk_gelisme": false
+ },
+ {
+  "id": "d2f31959bd8ab7ab",
+  "title": "Top Federal Reserve official warns of threat to financial stability from AI boom - Financial Times",
+  "url": "https://www.ft.com/content/23ab4256-96d2-4321-b0ef-de661412e14e?syn-25a6b1a6=1",
+  "category": "merkez-bankaciligi",
+  "source": "gnews-basin",
+  "site": "Financial Times",
+  "published": "2026-12-16",
+  "ozet_ham": "Top Federal Reserve official warns of threat to financial stability from AI boom Financial Times",
+  "first_seen": "2026-12-17",
+  "yanki_siteler": [
+   "Financial Times"
+  ],
+  "yanki": 1,
+  "relevance": 8,
+  "neden": "Fed yöneticisi yapay zeka patlamasının finansal istikrara tehdidini uyarıyor.",
+  "ozne": "merkez-bankasi",
+  "ulke": "US",
+  "bolum": "yz",
+  "buyuk_gelisme": false,
+  "gn_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNDVFdEllVHljdS11YnZlb2lLSXg1RXhxRXZNV2RjeXFXWnJkeVFsemJWSUtfVGVvdDhjVXVkdm5pVzE1VmRsdkx3b3lpWl9WN1BMcG11VHY5NHF6NWQtT2ttdWNkMTNyQjVmRHQwbndnMURiZnBKN0FkY0ZEYmhyNl8yQVE?oc=5"
+ },
+ {
+  "id": "9c4dc0e0c606ef36",
+  "title": "Verify AI outputs: Kazakhstan rolls out standard for market specialists - Kursiv Media",
+  "url": "https://kz.kursiv.media/en/2026-12-17/engk-yeri-verify-ai-outputs-kazakhstan-rolls-out-standard-for-market-specialists/",
+  "category": "merkez-bankaciligi",
+  "source": "gnews-basin",
+  "site": "Kursiv Media",
+  "published": "2026-12-16",
+  "ozet_ham": "Verify AI outputs: Kazakhstan rolls out standard for market specialists Kursiv Media",
+  "first_seen": "2026-12-17",
+  "yanki_siteler": [
+   "Kursiv Media"
+  ],
+  "yanki": 1,
+  "relevance": 7,
+  "neden": "Merkez bankası yapay zeka çıktı doğrulama standardı",
+  "ozne": "merkez-bankasi",
+  "ulke": "KZ",
+  "bolum": "yz",
+  "buyuk_gelisme": false,
+  "gn_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYVZCdkhRT2pDcHA0X1hDSHFRbmtFRE8ydzNaTTZNbGphSTh6UEowWV9sQ1VQZ2NjTWFuUDVLZktESjBqMFFMRUUxSklENjE5STcxYjVUNWlvWDByZkVpYjJ0Mllpck9HNWdJS3JyWDQ2NUw1cUJYR1d3b3lYd0JNMUxLT2VMcmNXMFdlX0lzYnNUbWw0TmpVMVBpVjZsSU1aUm4wanJzcE1raWZ1UDBVMmE1R2FFMWNiNWcw?oc=5"
+ },
+ {
+  "id": "a5e0e0cc7b682dea",
+  "title": "ABD'de 4 eyalet güvenlik endişeleri nedeniyle önde gelen yapay zeka şirketlerine dava açtı",
+  "url": "https://www.aa.com.tr/tr/bilim-teknoloji/abdde-4-eyalet-guvenlik-endiseleri-nedeniyle-onde-gelen-yapay-zeka-sirketlerine-dava-acti/4161324",
+  "category": "turkiye",
+  "source": "aa-bilim",
+  "site": null,
+  "published": "2026-12-16",
+  "ozet_ham": "ABD'de 4 eyalet, önde gelen yapay zeka şirketlerine güvenli olmayan ürünleri kasıtlı geliştirdikleri ve piyasaya sürülmemiş modellerin güvenlik önlemlerini atlatabildiği gerekçesiyle dava açtı.",
+  "first_seen": "2026-12-17",
+  "yanki_siteler": [
+   "aa-bilim"
+  ],
+  "yanki": 1,
+  "relevance": 7,
+  "neden": "ABD eyaletleri yapay zeka güvenliği için dava açtı; E3'teki SAFE AI Act ile aynı politika çerçevesi",
+  "ozne": "kamu",
+  "ulke": "US",
+  "bolum": "yz",
+  "buyuk_gelisme": false
+ },
+ {
+  "id": "6e2accd254cf6a6d",
+  "title": "ASUS, Xiaomi ve TP-Link router modelleri tehlikede: Şifre olmadan ağa girilebiliyor",
+  "url": "https://www.donanimhaber.com/asus-xiaomi-ve-tp-link-router-modelleri-tehlikede--214306",
+  "category": "turkiye",
+  "source": "donanimhaber",
+  "site": null,
+  "published": "2026-12-17",
+  "ozet_ham": "MediaTek'in Wi-Fi sürücüsünde bulunan kritik açıklar ASUS, Xiaomi ve TP-Link gibi markaların bazı router modellerinde şifre olmadan ağa erişilmesine imkan tanıyor.",
+  "first_seen": "2026-12-17",
+  "yanki_siteler": [
+   "donanimhaber"
+  ],
+  "yanki": 1,
+  "relevance": 7,
+  "ozne": "sirket",
+  "ulke": "US",
+  "bolum": "bt",
+  "buyuk_gelisme": false
+ },
+ {
+  "id": "81e6ed16da1e1320",
+  "title": "İki Redis mühendisinin GitHub hesapları hacklendi: Kritik anahtarlar hedef alındı",
+  "url": "https://www.donanimhaber.com/redis-e-siber-saldiri-kritik-anahtarlar-hedef-alindi--214301",
+  "category": "turkiye",
+  "source": "donanimhaber",
+  "site": null,
+  "published": "2026-12-16",
+  "ozet_ham": "Redis'e ait iki mühendisin GitHub hesaplarını ele geçiren saldırganlar, dokuz kod deposuna gizli bilgileri toplamaya yönelik zararlı iş akışları ekledi.",
+  "first_seen": "2026-12-17",
+  "yanki_siteler": [
+   "donanimhaber"
+  ],
+  "yanki": 1,
+  "relevance": 8,
+  "ozne": "sirket",
+  "ulke": "US",
+  "bolum": "bt",
+  "buyuk_gelisme": false
+ },
+ {
+  "id": "0a494476a8027010",
+  "title": "Yeni bir bilgisayar virüsü türünün ilk izleri ortaya çıktı",
+  "url": "https://www.donanimhaber.com/yeni-bir-bilgisayar-virusu-turunun-ilk-izleri-ortaya-cikti--214297",
+  "category": "turkiye",
+  "source": "donanimhaber",
+  "site": null,
+  "published": "2026-12-16",
+  "ozet_ham": "Yapay zeka kodlama ajanlarını hedef alan yeni AI-Hulud virüsü ortaya çıktı. Henüz sınırlı bir alana ulaşsa da kullandığı yöntem, yeni nesil siber saldırıların habercisi olabilir.",
+  "first_seen": "2026-12-17",
+  "yanki_siteler": [
+   "donanimhaber"
+  ],
+  "yanki": 1,
+  "relevance": 6,
+  "neden": "AI-hedef yazılım virüsü; sektör güvenliği için yeni tehdit.",
+  "ozne": "diger",
+  "ulke": null,
+  "bolum": "bt",
+  "buyuk_gelisme": false
+ },
+ {
+  "id": "044faf9c1acc1ad2",
+  "title": "Interviews with representatives of 21 hacking groups reveal that 14 groups used AI for hacking, as AI makes cyberattacks more efficient by automating tasks (New York Times)",
+  "url": "https://www.techmeme.com/261217/p12#a261217p12",
+  "category": "gundem",
+  "source": "techmeme",
+  "site": null,
+  "published": "2026-12-17",
+  "ozet_ham": "New York Times : Interviews with representatives of 21 hacking groups reveal that 14 groups used AI for hacking, as AI makes cyberattacks more efficient by automating tasks &mdash; They are using artificial intelligence",
+  "first_seen": "2026-12-17",
+  "yanki_siteler": [
+   "techmeme"
+  ],
+  "yanki": 1,
+  "relevance": 8,
+  "neden": "14 hacking grubu AI kullanarak siber saldırı yapıyor; düzenleyici alarması.",
+  "ozne": "diger",
+  "ulke": null,
+  "bolum": "yz",
+  "buyuk_gelisme": false
+ },
+ {
+  "id": "bb98322d12d06bc6",
+  "title": "Linux privilege escalation on every kernel from v4.20",
+  "url": "https://seclists.org/oss-sec/2026/q4/1214",
+  "category": "gundem",
+  "source": "hn-top",
+  "site": null,
+  "published": "2026-12-17",
+  "ozet_ham": "https://agus.red/DirtyWrap Comments URL: https://news.ycombinator.com/item?id=50928210 Points: 444 # Comments: 163",
+  "first_seen": "2026-12-17",
+  "yanki_siteler": [
+   "hn-top"
+  ],
+  "yanki": 1,
+  "relevance": 8,
+  "neden": "Kritik Linux çekirdeği açığı; aktif istismar, tüm kurumları ilgilendirir.",
+  "ozne": "diger",
+  "ulke": null,
+  "bolum": "bt",
+  "buyuk_gelisme": false
+ },
+ {
   "id": "ee14743fc6b2f1d4",
   "title": "Dijital euro için 2029 hedefi: Avrupa siber saldırılara hazırlanıyor - CNBC-e",
   "url": "https://www.cnbce.com/haberler/dijital-euro-icin-2029-hedefi-avrupa-siber-saldirilara-hazirlaniyor-h44061",
@@ -10,9 +1788,10 @@
   "ozet_ham": "Dijital euro için 2029 hedefi: Avrupa siber saldırılara hazırlanıyor CNBC-e",
   "first_seen": "2026-12-16",
   "yanki_siteler": [
-   "CNBC-e"
+   "CNBC-e",
+   "ecb-press"
   ],
-  "yanki": 1,
+  "yanki": 2,
   "relevance": 7,
   "neden": "ECB dijital euro için siber ve kuantum tehditlerine hazırlık",
   "ozne": "merkez-bankasi",
@@ -1056,9 +2835,10 @@
   "first_seen": "2026-12-16",
   "yanki_siteler": [
    "CityNews Montreal",
-   "The Globe and Mail"
+   "The Globe and Mail",
+   "CityNews Edmonton"
   ],
-  "yanki": 2,
+  "yanki": 3,
   "relevance": 8,
   "neden": "Merkez bankası başkanından yapay zeka ve siber risk uyarısı",
   "ozne": "merkez-bankasi",
@@ -1521,9 +3301,10 @@
   "ozet_ham": "Financial stability in the age of AI Bank of Canada",
   "first_seen": "2026-12-16",
   "yanki_siteler": [
-   "Bank of Canada"
+   "Bank of Canada",
+   "bis-speeches"
   ],
-  "yanki": 1,
+  "yanki": 2,
   "relevance": 8,
   "neden": "Merkez bankasından yapay zeka ve finansal istikrar konuşması",
   "ozne": "merkez-bankasi",
@@ -1712,9 +3493,10 @@
   "first_seen": "2026-12-16",
   "yanki_siteler": [
    "aa-bilim",
-   "donanimhaber"
+   "donanimhaber",
+   "Patronlar Dünyası"
   ],
-  "yanki": 2,
+  "yanki": 3,
   "relevance": 7,
   "ozne": "sirket",
   "ulke": "TR",
@@ -1753,9 +3535,10 @@
   "ozet_ham": "Bruno Ferreira / Tom's Hardware : The draft US SAFE AI Act would make developers liable for foreseeable harm from frontier models and let CAISI block open-weight releases over safety issues &mdash; Downloading open weigh",
   "first_seen": "2026-12-16",
   "yanki_siteler": [
-   "techmeme"
+   "techmeme",
+   "CASRAI"
   ],
-  "yanki": 1,
+  "yanki": 2,
   "relevance": 6,
   "ozne": "kamu",
   "ulke": "US",
@@ -1837,15 +3620,17 @@
   "first_seen": "2026-12-16",
   "yanki_siteler": [
    "Forbes",
-   "Reuters"
+   "Reuters",
+   "ciodive",
+   "hn-top"
   ],
-  "yanki": 2,
-  "relevance": 7,
+  "yanki": 4,
+  "relevance": 8,
   "neden": "AI-destekli siber saldırı; finansal kuruluş etkilenmesi",
   "ozne": "sirket",
   "ulke": "US",
   "bolum": "yz",
-  "buyuk_gelisme": false,
+  "buyuk_gelisme": true,
   "gn_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTmQ2MFMycHBmbkVmWWNOcTlMYWZrdXhJVkdOd2dpMTNncjBKZzl5ZjRfeTItajNkSkhFeUVrM1hSV0tYelJ1SmF0NzlMUmh2TjNMam5FNEJ5RXZNZGxJbEk5dFlheWVYTGM0YS1YOTNnN0EtSEx5WTNtYXcxdHhOM1NTdnJGaUJMMGdtWXpKeEpmTmdLSllZRU9oUHR3ZTJLcnRNN2RGR1Bsbml1SEN6eC1JaHBoelNQMjhfc25HM0lFek9LR1lwQ1loNW9mZHE4Y1dJYTJDejM?oc=5"
  },
  {
@@ -1859,9 +3644,11 @@
   "ozet_ham": "The Bank of England has published its finalized regulatory framework for sterling-denominated systemic stablecoins, locking in a temporary £40 billion issuance ceiling per coin and maintaining strict reserve composition",
   "first_seen": "2026-12-16",
   "yanki_siteler": [
-   "crowdfundinsider"
+   "crowdfundinsider",
+   "Central Banking",
+   "Bank of England"
   ],
-  "yanki": 1,
+  "yanki": 3,
   "relevance": 7,
   "neden": "Merkez bankası stablecoin düzenlemesi, resmi çerçeve yayını.",
   "ozne": "merkez-bankasi",
@@ -1965,9 +3752,10 @@
   "ozet_ham": "Threat actors are actively exploiting a now-patched, maximum-severity security flaw impacting the SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis. The vulnerability in question is CVE-2026-120017 (CVSS scor",
   "first_seen": "2026-12-16",
   "yanki_siteler": [
-   "thehackernews"
+   "thehackernews",
+   "CISA KEV"
   ],
-  "yanki": 1,
+  "yanki": 2,
   "relevance": 6,
   "neden": "SAP NetWeaver CVSS 10.0 açığı, aktif istismar, kurumsal etki.",
   "ozne": "sirket",
@@ -1986,9 +3774,10 @@
   "ozet_ham": "A flaw in Oracle Database allows an attacker to run operating-system commands on the server that hosts it, with network access to the database but no account on the database. Oracle fixed the flaw yesterday in its monthl",
   "first_seen": "2026-12-16",
   "yanki_siteler": [
-   "thehackernews"
+   "thehackernews",
+   "bleepingcomputer"
   ],
-  "yanki": 1,
+  "yanki": 2,
   "relevance": 6,
   "neden": "Oracle Database kritik açığı, oturumsuz sunucu komutu yürütme.",
   "ozne": "sirket",
@@ -2008,15 +3797,17 @@
   "first_seen": "2026-12-16",
   "yanki_siteler": [
    "thehackernews",
-   "CISA KEV"
+   "CISA KEV",
+   "bleepingcomputer",
+   "securityweek"
   ],
-  "yanki": 2,
+  "yanki": 4,
   "relevance": 8,
   "neden": "CISA KEV, VMware vCenter ve ONLYOFFICE, gerçek saldırı istismarı.",
   "ozne": "duzenleyici",
   "ulke": "US",
   "bolum": "bt",
-  "buyuk_gelisme": false
+  "buyuk_gelisme": true
  },
  {
   "id": "81eea45888cd7cd4",
@@ -2049,9 +3840,10 @@
   "ozet_ham": "Three major US insurers revealed intrusions this week, with MetLife and Athene reporting data exposure and Allstate blaming AI. The post Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents a",
   "first_seen": "2026-12-16",
   "yanki_siteler": [
-   "securityweek"
+   "securityweek",
+   "cybersecuritydive"
   ],
-  "yanki": 1,
+  "yanki": 2,
   "relevance": 7,
   "neden": "Finansal sektöre AI-destekli siber saldırı dalgası.",
   "ozne": "diger",
@@ -2071,9 +3863,10 @@
   "first_seen": "2026-12-16",
   "yanki_siteler": [
    "Intelligent CISO",
-   "Nasdaq"
+   "Nasdaq",
+   "techmeme"
   ],
-  "yanki": 2,
+  "yanki": 3,
   "buyuk_gelisme": false,
   "relevance": 8,
   "neden": "Küresel bulut kesintisi, finans sektörünü doğrudan etkiler.",
@@ -2218,9 +4011,10 @@
    "İletişim Başkanlığı",
    "BBC",
    "Tabya Dijital",
-   "Milliyet"
+   "Milliyet",
+   "Stratejik Düşünce Enstitüsü"
   ],
-  "yanki": 12,
+  "yanki": 13,
   "relevance": 8,
   "neden": "TÜBİTAK yerli büyük dil modeli BİLGE yeni versiyonu.",
   "ozne": "kamu",
@@ -2254,9 +4048,15 @@
    "Unite.AI",
    "Cumhuriyet",
    "Takvim",
-   "Besni Ekspres"
+   "Besni Ekspres",
+   "İletişim Başkanlığı",
+   "BBC",
+   "KARAR",
+   "Tabya Dijital",
+   "Odatv",
+   "Manşet Haber"
   ],
-  "yanki": 15,
+  "yanki": 21,
   "relevance": 8,
   "neden": "Türkiye'nin yerli açık ağırlıklı büyük dil modeli TÜBİTAK tarafından genel kullanıma açıldı.",
   "ozne": "kamu",
@@ -2410,15 +4210,17 @@
   "yanki_siteler": [
    "BBC",
    "Startup Fortune",
-   "AAstocks"
+   "AAstocks",
+   "finextra",
+   "Invezz"
   ],
-  "yanki": 3,
+  "yanki": 5,
   "relevance": 8,
   "neden": "Yapay zeka destekli siber saldırıların banka hesaplarını tehdit etmesi",
   "ozne": "diger",
   "ulke": "GB",
   "bolum": "bt",
-  "buyuk_gelisme": false,
+  "buyuk_gelisme": true,
   "gn_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3WE9WaFpRMjIxbjNseDlxNndTaDdZWVRnYVJCd0k1Rkg4M1Z3X3lXX2E1TFFNMktmTGcxNG9SRWRBLS0yVEJ2dWtQbUQtdnY0R0tFbF9sYmFISFU?oc=5"
  },
  {
@@ -2475,9 +4277,10 @@
   "ozet_ham": "Principal's 401(k) outage has lasted almost two weeks. Cybersecurity pros say that's the new normal. Business Insider",
   "first_seen": "2026-12-16",
   "yanki_siteler": [
-   "Business Insider"
+   "Business Insider",
+   "cybersecuritydive"
   ],
-  "yanki": 1,
+  "yanki": 2,
   "relevance": 6,
   "ozne": "sirket",
   "ulke": "US",
@@ -2496,9 +4299,10 @@
   "ozet_ham": "Burnham warns AI cyberattack risks locking customers out of banks City AM",
   "first_seen": "2026-12-16",
   "yanki_siteler": [
-   "City AM"
+   "City AM",
+   "Fortune"
   ],
-  "yanki": 1,
+  "yanki": 2,
   "relevance": 8,
   "ozne": "diger",
   "ulke": "GB",
@@ -2562,9 +4366,10 @@
   "ozet_ham": "Europe is building the digital euro inside a fortified Italian data centre The Next Web",
   "first_seen": "2026-12-16",
   "yanki_siteler": [
-   "The Next Web"
+   "The Next Web",
+   "Electronic Payments International"
   ],
-  "yanki": 1,
+  "yanki": 2,
   "relevance": 8,
   "neden": "ECB dijital euro için veri merkezi güvenliği kararı",
   "ozne": "uluslararasi-kurulus",
@@ -2584,9 +4389,12 @@
   "ozet_ham": "Europe Builds Digital Euro in Fortified Italian Data Centre as 2029 Launch Target Takes Shape Convergence Now",
   "first_seen": "2026-12-16",
   "yanki_siteler": [
-   "Convergence Now"
+   "Convergence Now",
+   "FinanceFeeds",
+   "Newswav",
+   "FF News"
   ],
-  "yanki": 1,
+  "yanki": 4,
   "relevance": 8,
   "neden": "ECB dijital euro veri merkezi güvenliği kararı",
   "ozne": "uluslararasi-kurulus",
@@ -2826,9 +4634,10 @@
   "ozet_ham": "ECB Weighs Digital Euro Encryption Design To Counter Cyber Threats Forbes Middle East",
   "first_seen": "2026-12-16",
   "yanki_siteler": [
-   "Forbes Middle East"
+   "Forbes Middle East",
+   "The News International"
   ],
-  "yanki": 1,
+  "yanki": 2,
   "relevance": 7,
   "neden": "ECB dijital euro için kuantuma karşı şifreleme tasarımı değerlendiriyor.",
   "ozne": "uluslararasi-kurulus",
@@ -2870,9 +4679,10 @@
   "ozet_ham": "G20 \"Doral Declaration\" Leaves AI Regulation to Individual Nations; U.S. and China Discuss Safeguards Only BigGo Finance",
   "first_seen": "2026-12-16",
   "yanki_siteler": [
-   "BigGo Finance"
+   "BigGo Finance",
+   "Gulf News"
   ],
-  "yanki": 1,
+  "yanki": 2,
   "relevance": 6,
   "neden": "G20 AI düzenlemesi; bireysel ülkelere bırakma kararı politika düzeyinde",
   "ozne": "uluslararasi-kurulus",
@@ -2959,9 +4769,11 @@
   "ozet_ham": "In this speech, Michelle W. Bowman, Chair of the FSB Standing Committee on Supervisory and Regulatory Cooperation, discusses modernisation in the FSB context and why it matters.",
   "first_seen": "2026-12-16",
   "yanki_siteler": [
-   "fsb"
+   "fsb",
+   "bis-speeches",
+   "fed-speeches"
   ],
-  "yanki": 1,
+  "yanki": 3,
   "relevance": 6,
   "neden": "FSB modernization consultation; medium governance relevance.",
   "ozne": "uluslararasi-kurulus",
@@ -3025,9 +4837,10 @@
   "ozet_ham": "Cybersecurity Alert – Critical Vulnerability in Microsoft’s .NET Framework, including Microsoft IIS Servers (CVE-2026-142748) DFS.NY.gov",
   "first_seen": "2026-12-16",
   "yanki_siteler": [
-   "DFS.NY.gov"
+   "DFS.NY.gov",
+   "İndigo Dergisi"
   ],
-  "yanki": 1,
+  "yanki": 2,
   "relevance": 7,
   "neden": "Finansal düzenleyici NYDFS'ten kritik CVE uyarısı; kurumlar etkilenmiş.",
   "ozne": "duzenleyici",
@@ -3174,9 +4987,10 @@
   "ozet_ham": "Regulators Tell Congress Consumers’ Money Is Safe Amid Rising Cyber Risks Insurance Journal",
   "first_seen": "2026-12-16",
   "yanki_siteler": [
-   "Insurance Journal"
+   "Insurance Journal",
+   "Reuters"
   ],
-  "yanki": 1,
+  "yanki": 2,
   "relevance": 7,
   "neden": "ABD düzenleyicileri kongrede siber risklere karşı finansal güvenlik taahhüdü",
   "ozne": "duzenleyici",
@@ -3196,9 +5010,11 @@
   "ozet_ham": "Chinese-speaking AI-assisted hackers breach NASA, Energy Department and dozens of public agencies Insurance Business",
   "first_seen": "2026-12-16",
   "yanki_siteler": [
-   "Insurance Business"
+   "Insurance Business",
+   "crowdfundinsider",
+   "cybersecuritydive"
   ],
-  "yanki": 1,
+  "yanki": 3,
   "relevance": 8,
   "neden": "Yapay zeka destekli saldırı; federal ve kamu ajanslarını hedef aldı",
   "ozne": "diger",
@@ -3437,9 +5253,10 @@
    "techcrunch-ai",
    "techcrunch",
    "Insurance Journal",
-   "bleepingcomputer"
+   "bleepingcomputer",
+   "TechCrunch"
   ],
-  "yanki": 4,
+  "yanki": 5,
   "relevance": 8,
   "neden": "Sigorta şirketine yapay zekâ destekli siber saldırı; finansal kurum etkilemesi",
   "ozne": "sirket",
@@ -10363,9 +12180,10 @@
    "Bloomberg.com",
    "FF News",
    "IndexBox",
-   "The Business Times"
+   "The Business Times",
+   "Bloomberg"
   ],
-  "yanki": 4,
+  "yanki": 5,
   "relevance": 8,
   "neden": "ECB bankaların AI ve kuantum hazırlığı araştırması",
   "ozne": "uluslararasi-kurulus",
@@ -16584,8 +18402,12 @@
   "published": "2026-12-03",
   "first_seen": "2026-12-07",
   "relevance": 8,
-  "yanki": 0,
-  "buyuk_gelisme": false
+  "yanki": 2,
+  "buyuk_gelisme": false,
+  "yanki_siteler": [
+   "Central Banking",
+   "Nasdaq"
+  ]
  },
  {
   "id": "1200a4510ae27d54",
